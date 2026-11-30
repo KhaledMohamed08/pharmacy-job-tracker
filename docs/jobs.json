@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:55:24Z",
+ "updated": "2026-11-30T16:30:16Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -11,7 +11,7 @@
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 16
+   "count": 15
   },
   "Jobicy": {
    "ok": true,
@@ -31,7 +31,7 @@
   },
   "Health companies": {
    "ok": true,
-   "count": 1028
+   "count": 1030
   },
   "Boehringer Ingelheim": {
    "ok": true,
@@ -39,19 +39,23 @@
   },
   "IOM": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "UNHCR, WFP": {
    "ok": true,
    "count": 1
   },
-  "Pharma companies": {
-   "ok": true,
-   "count": 34
-  },
   "UN Careers": {
    "ok": true,
-   "count": 451
+   "count": 466
+  },
+  "Pharma companies": {
+   "ok": true,
+   "count": 33
+  },
+  "Himalayas": {
+   "ok": true,
+   "count": 158
   },
   "UNDP": {
    "ok": true,
@@ -61,17 +65,13 @@
    "ok": true,
    "count": 0
   },
-  "Himalayas": {
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
   "CROs": {
    "ok": true,
-   "count": 105
+   "count": 109
   },
   "Impactpool": {
    "ok": true,
-   "count": 67
+   "count": 66
   }
  },
  "jobs": [
@@ -88,7 +88,7 @@
    "intl": false,
    "pharma": true,
    "deadline": "2026-12-05T00:00:00Z",
-   "posted": "2026-11-26T13:55:24Z",
+   "posted": "2026-11-26T16:30:16Z",
    "score": 100,
    "reasons": [
     "Pharmacy role",
@@ -119,7 +119,7 @@
    "intl": false,
    "pharma": true,
    "deadline": "2026-12-09T00:00:00Z",
-   "posted": "2026-11-24T13:55:24Z",
+   "posted": "2026-11-24T16:30:16Z",
    "score": 100,
    "reasons": [
     "Pharmacy role",
@@ -187,7 +187,7 @@
    "intl": false,
    "pharma": true,
    "deadline": "2026-12-01T00:00:00Z",
-   "posted": "2026-10-30T13:55:24Z",
+   "posted": "2026-10-31T16:30:16Z",
    "score": 81,
    "reasons": [
     "Pharmacy role",
@@ -220,7 +220,7 @@
    "intl": false,
    "pharma": true,
    "deadline": "2026-12-04T00:00:00Z",
-   "posted": "2026-11-19T13:55:24Z",
+   "posted": "2026-11-19T16:30:16Z",
    "score": 81,
    "reasons": [
     "Pharmacy role",
@@ -250,7 +250,7 @@
    "intl": false,
    "pharma": true,
    "deadline": "2026-12-05T00:00:00Z",
-   "posted": "2026-11-22T13:55:24Z",
+   "posted": "2026-11-22T16:30:16Z",
    "score": 76,
    "reasons": [
     "Asks for a pharmacy background",
@@ -285,7 +285,7 @@
    "intl": false,
    "pharma": true,
    "deadline": "2026-12-04T00:00:00Z",
-   "posted": "2026-11-18T13:55:24Z",
+   "posted": "2026-11-18T16:30:16Z",
    "score": 73,
    "reasons": [
     "Pharmacy role",
@@ -317,7 +317,7 @@
    "intl": false,
    "pharma": true,
    "deadline": "2026-12-04T00:00:00Z",
-   "posted": "2026-11-18T13:55:24Z",
+   "posted": "2026-11-18T16:30:16Z",
    "score": 58,
    "reasons": [
     "Pharmacy role",
@@ -350,7 +350,7 @@
    "intl": false,
    "pharma": true,
    "deadline": "2026-12-05T00:00:00Z",
-   "posted": "2026-11-22T13:55:24Z",
+   "posted": "2026-11-22T16:30:16Z",
    "score": 53,
    "reasons": [
     "Asks for a pharmacy background",
@@ -542,11 +542,11 @@
   "Boehringer Ingelheim": 0,
   "IOM": 0,
   "UNHCR, WFP": 0,
-  "Pharma companies": 0,
   "UN Careers": 0,
+  "Pharma companies": 0,
+  "Himalayas": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "Himalayas": 4,
   "CROs": 0,
   "Impactpool": 0
  }
