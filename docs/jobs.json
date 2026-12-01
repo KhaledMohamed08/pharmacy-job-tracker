@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:30:16Z",
+ "updated": "2026-12-01T23:24:29Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -9,21 +9,25 @@
   "Supply & procurement"
  ],
  "sources": {
+  "Working Nomads": {
+   "ok": true,
+   "count": 36
+  },
   "Remotive": {
    "ok": true,
-   "count": 15
+   "count": 16
   },
   "Jobicy": {
    "ok": true,
    "count": 100
   },
-  "Working Nomads": {
-   "ok": true,
-   "count": 36
-  },
   "RemoteOK": {
    "ok": true,
    "count": 100
+  },
+  "Boehringer Ingelheim": {
+   "ok": true,
+   "count": 1
   },
   "Merck KGaA": {
    "ok": true,
@@ -31,115 +35,46 @@
   },
   "Health companies": {
    "ok": true,
-   "count": 1030
-  },
-  "Boehringer Ingelheim": {
-   "ok": true,
-   "count": 2
+   "count": 1051
   },
   "IOM": {
    "ok": true,
    "count": 2
   },
-  "UNHCR, WFP": {
+  "Himalayas": {
    "ok": true,
-   "count": 1
+   "count": 156
   },
   "UN Careers": {
    "ok": true,
-   "count": 466
-  },
-  "Pharma companies": {
-   "ok": true,
-   "count": 33
-  },
-  "Himalayas": {
-   "ok": true,
-   "count": 158
-  },
-  "UNDP": {
-   "ok": true,
-   "count": 12
+   "count": 478
   },
   "ICRC": {
    "ok": true,
    "count": 0
   },
-  "CROs": {
+  "UNDP": {
    "ok": true,
-   "count": 109
+   "count": 9
+  },
+  "CROs": {
+   "ok": false,
+   "error": "IQVIA: HTTPError; Thermo Fisher (PPD): HTTPError; ICON: HTTPError"
+  },
+  "UNHCR, WFP": {
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Pharma companies": {
+   "ok": true,
+   "count": 6
   },
   "Impactpool": {
    "ok": true,
-   "count": 66
+   "count": 68
   }
  },
  "jobs": [
-  {
-   "id": "experiencedregulatoryaffairscomplianceprofessionaljohnsonjohnson",
-   "title": "Experienced Regulatory Affairs Compliance Professional",
-   "org": "Johnson & Johnson",
-   "source": "Johnson & Johnson",
-   "feed": "Pharma companies",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cairo-Egypt/Experienced-Regulatory-Affairs-Compliance-Professional_R-113257",
-   "location": "Cairo, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": true,
-   "deadline": "2026-12-05T00:00:00Z",
-   "posted": "2026-11-26T16:30:16Z",
-   "score": 100,
-   "reasons": [
-    "Pharmacy role",
-    "Arabic is a plus",
-    "Based in Greater Cairo"
-   ],
-   "areas": [
-    "Regulatory",
-    "Quality"
-   ],
-   "role": true,
-   "facts": {},
-   "apply_email": "",
-   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver t",
-   "details": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn more at jnj.com . As guided by Our Credo, Johnson & Johnson is responsible to our employees who work with us throughout the world. We provide an inclusive work environment where each person is considered as an individual. At Johnson & Johnson, we respect the diversity and dignity of our employees and recognize their merit. Job Function: Regulatory Affairs Group Job Sub Function: Regulatory Affairs Job Category: Professional All Job Posting Locations: Cairo, Egypt Job Description: We are searching for the best talent for an Experienced RA Compliance professional to be based in Cairo, Egypt. About Innovative Medicine Our expertise in Innovative Medicine is informed and inspired by patients, whose insights fuel our science-based advancements. Visionaries like you work on teams that save lives by developing the medicines of tomorrow! Join us in developing treatments, finding cures, and pioneering the path from lab to life while championing patients every step of the way. Learn more at https://www.jnj.com/innovative-medicine Manage the Regulatory Affairs Process & Compliance activities Keep oversight, reporting and support for Labeling management and systems. Assess and manage development of new business support processes and capabilities to meet the needs of the evolving Business and ",
-   "first_seen": "2026-11-26T14:39:14Z"
-  },
-  {
-   "id": "regulatoryspecialistcountrylabellinggsk",
-   "title": "Regulatory Specialist, Country Labelling",
-   "org": "GSK",
-   "source": "GSK",
-   "feed": "Pharma companies",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Egypt---Cairo/Regulatory-Specialist--Country-Labelling_451929",
-   "location": "Egypt - Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": true,
-   "deadline": "2026-12-09T00:00:00Z",
-   "posted": "2026-11-24T16:30:16Z",
-   "score": 100,
-   "reasons": [
-    "Pharmacy role",
-    "Arabic is a plus",
-    "Based in Greater Cairo"
-   ],
-   "areas": [
-    "Regulatory",
-    "Supply & procurement"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 1
-   },
-   "apply_email": "",
-   "snippet": "Job Purpos e As a Regulatory Specialist, Country Labelling , you will be providing support to GRA Labelling staff to ensure the timely management and communication of global, country and regional Product Information/labelling documentation. Effective coordination, communication and maintenance of labelling documents and data in regulatory systems in accordance with defined standards and processes. Key Responsibilitie",
-   "details": "Job Purpos e As a Regulatory Specialist, Country Labelling , you will be providing support to GRA Labelling staff to ensure the timely management and communication of global, country and regional Product Information/labelling documentation. Effective coordination, communication and maintenance of labelling documents and data in regulatory systems in accordance with defined standards and processes. Key Responsibilities: This role will provide YOU the opportunity to lead key activities to progress YOUR career. These responsibilities include some of the following: Support country/regional labelling for Pharma and Vaccines in compliance with GSK Labelling processes and external requirements. delivering the following aspects of labelling: Author and compile Regional/Country PI [Product Info.] as per regulatory authority labelling requirements and GSK process and standards. Author and compile market-specific supporting documentation for labelling submissions in accordance with regulatory authority requirements and GSK process and standards. Storage of labelling documentation in regulatory systems including communication of approved Global and regional/country PI Efficient communication with GSK staff (including Global Regulatory Affairs, Global safety and medical and Local Operating Companies) to collate, compile and perform quality checks of labelling documents. Management of GRA Labelling data in relevant regulatory systems e.g. Veeva Vault Supporting GRA-labelling processes and systems in accordance with GSK policies and procedures Supporting other labelling functions and participation in other projects and activities as needed, such as contributing to the implementation of changes to processes within GRA Labelling. Responsible for coordinating the mailbox and managing non",
-   "first_seen": "2026-11-24T15:29:01Z"
-  },
   {
    "id": "procurementofficerunodcunitednationsof",
    "title": "Procurement Officer",
@@ -173,204 +108,6 @@
    "snippet": "Procurement Officer UNODC - United Nations Office on Drugs and Crime Cairo International P-3, International Professional - Internationally recruited position level Speaks Arabic, English, French Advanced degree (Masters level) or higher Application deadline: December 02, 2026 Closing soon Apply Summary by Impactpool The Procurement Officer position at the United Nations Office on Drugs and Crime (UNODC) in Cairo invo",
    "details": "Procurement Officer UNODC - United Nations Office on Drugs and Crime Cairo International P-3, International Professional - Internationally recruited position level Speaks Arabic, English, French Advanced degree (Masters level) or higher Application deadline: December 02, 2026 Closing soon Apply Summary by Impactpool The Procurement Officer position at the United Nations Office on Drugs and Crime (UNODC) in Cairo involves overseeing procurement functions for the Middle East and North Africa region. The incumbent will manage complex procurement processes, ensuring compliance with UN policies and regulations while coordinating with various stakeholders. Responsibilities include developing procurement strategies, conducting negotiations, and providing training on procurement practices. The role requires a strong understanding of procurement standards and the ability to handle complex contract issues. Candidate Requirements: Advanced university degree in business administration, commerce, engineering, law or related field Professional certification in supply chains (CIPS Level 4 or equivalent) Minimum five years of professional work experience in procurement Experience with Enterprise Resource Planning (ERP) systems Experience with construction projects and procurement of architectural services Experience managing a team within the UN system or international organization Proficiency in English; French or Arabic desirable Org. Setting and Reporting This position is located in the Regional Office for the Middle East and North Africa (ROMENA) of the United Nations Office on Drugs and Crime (UNODC) in Cairo, Egypt. As Head of the Middle East and North Africa Procurement Hub, the incumbent works under the direct supervision of the Chief Procurement Officer (UNOV/UNODC Procurement",
    "first_seen": "2026-11-17T15:11:21Z"
-  },
-  {
-   "id": "productionpharmacistprofessionalsanofi",
-   "title": "Production Pharmacist Professional",
-   "org": "Sanofi",
-   "source": "Sanofi",
-   "feed": "Pharma companies",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cairo/Production-Pharmacist-Professional_R2792938",
-   "location": "Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": true,
-   "deadline": "2026-12-01T00:00:00Z",
-   "posted": "2026-10-31T16:30:16Z",
-   "score": 81,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo"
-   ],
-   "areas": [
-    "Quality",
-    "Supply & procurement"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 1
-   },
-   "apply_email": "",
-   "snippet": "About Sanofi: We’re an R&D-driven, AI-powered biopharma company committed to improving people’s lives and delivering compelling growth. Our deep understanding of the immune system – and innovative pipeline – enables us to invent medicines and vaccines that treat and protect millions of people around the world. Together, we chase the miracles of science to improve people’s lives. About the job We deliver 4.3 billion h",
-   "details": "About Sanofi: We’re an R&D-driven, AI-powered biopharma company committed to improving people’s lives and delivering compelling growth. Our deep understanding of the immune system – and innovative pipeline – enables us to invent medicines and vaccines that treat and protect millions of people around the world. Together, we chase the miracles of science to improve people’s lives. About the job We deliver 4.3 billion healthcare solutions to people every year, thanks to the flawless planning and meticulous eye for detail of our Manufacturing & Supply teams. With your talent and ambition, we can do even more to protect people from infectious diseases and bring hope to patients and their families. Main Responsibilities: Supervising operators in Oral Solid Dosage form area during the production process, assuring the process flow according to cGMP rules. Ensure implementation of measures for fulfillment of OSD department weekly production plan. Prevention of mix-up and cross contamination during manufacturing processes. Updating / Creating SOPs. Reporting any deviation occurring during manufacturing processes. Training new operators on different operations. Collection and Review of the batch manufacturing records. Reporting any problems in utilities /machines during the production process Assuring complied environmental monitoring to start manufacturing (differential pressures, temperature, and humidity) during the process. Check cleaning, disinfecting and clearance of machines, utensils and rooms according to SOPs approved by the Quality Assurance Department. HSE Responsibilities: Ensure that the HSE policy is communicated to all employees under his control. Ensuring from meeting all the statutory legalization concerning Health, Safety and environmental law. Ensuring that eme",
-   "first_seen": "2026-11-17T15:11:21Z"
-  },
-  {
-   "id": "liquidsproductionpharmacistsanofi",
-   "title": "Liquids Production Pharmacist",
-   "org": "Sanofi",
-   "source": "Sanofi",
-   "feed": "Pharma companies",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cairo/Liquids-Production-Pharmacist_R2858734",
-   "location": "Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": true,
-   "deadline": "2026-12-04T00:00:00Z",
-   "posted": "2026-11-19T16:30:16Z",
-   "score": 81,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo"
-   ],
-   "areas": [
-    "Quality",
-    "Supply & procurement"
-   ],
-   "role": true,
-   "facts": {},
-   "apply_email": "",
-   "snippet": "About Sanofi: We’re an R&D-driven, AI-powered biopharma company committed to improving people’s lives and delivering compelling growth. Our deep understanding of the immune system – and innovative pipeline – enables us to invent medicines and vaccines that treat and protect millions of people around the world. Together, we chase the miracles of science to improve people’s lives. About the job Job Purpose: Supervise d",
-   "details": "About Sanofi: We’re an R&D-driven, AI-powered biopharma company committed to improving people’s lives and delivering compelling growth. Our deep understanding of the immune system – and innovative pipeline – enables us to invent medicines and vaccines that treat and protect millions of people around the world. Together, we chase the miracles of science to improve people’s lives. About the job Job Purpose: Supervise day to day activities of the production process in the liquid Area with ensuring strict implementation of the GMP & HSE rules and fulfill the production plan. Main Responsibilities: Supervising operators in liquid Area during the production process, assuring the process flow according to cGMP rules. Coaching of the pharmacists and Supervisors Responsible for new projects and Validation processes Aligning with Quality team and Engineering all the calibration and preventive maintenance activities in liquid Area Ensure implementation of measures for fulfillment of liquids department weekly production plan. Prevention of mix-up and cross contamination during manufacturing processes. Updating / Creating SOPs. Reporting any deviation occurring during manufacturing processes. Training new operators on different operations. Collection and Review of the batch manufacturing records. Reporting any problems in utilities /machines during the production process Assuring complied environmental monitoring to start manufacturing (differential pressures, temperature, and humidity) during the process. Check cleaning, disinfecting and clearance of machines, utensils and rooms according to SOPs approved by the Quality Assurance Department. Respect of company values, code of ethics and Social charter. HSE & Energy Role: 1. Applying the machine safety checklist on regular basis. 2.",
-   "first_seen": "2026-11-19T14:04:00Z"
-  },
-  {
-   "id": "tenderspecialistgulfpfizer",
-   "title": "Tender Specialist Gulf",
-   "org": "Pfizer",
-   "source": "Pfizer",
-   "feed": "Pharma companies",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Egypt---Cairo/Tender-Specialist-Gulf_4968364",
-   "location": "Egypt - Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": true,
-   "deadline": "2026-12-05T00:00:00Z",
-   "posted": "2026-11-22T16:30:16Z",
-   "score": 76,
-   "reasons": [
-    "Asks for a pharmacy background",
-    "Arabic is a plus",
-    "Based in Greater Cairo"
-   ],
-   "areas": [
-    "Drug safety",
-    "Quality",
-    "Supply & procurement"
-   ],
-   "role": false,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 3
-   },
-   "apply_email": "",
-   "snippet": "ROLE SUMMARY: The Tender Specialist – Gulf supports the Tender Lead – Middle East in delivering revenue and IBA improvement for the Tender & Contracts (T&C) business across Gulf markets. The role owns the day-to-day preparation, documentation and submission of tenders and RFQs, including UAE daily RFQs, coordinates inputs from country and above-country stakeholders, maintains accurate and audit-ready tender records, ",
-   "details": "ROLE SUMMARY: The Tender Specialist – Gulf supports the Tender Lead – Middle East in delivering revenue and IBA improvement for the Tender & Contracts (T&C) business across Gulf markets. The role owns the day-to-day preparation, documentation and submission of tenders and RFQs, including UAE daily RFQs, coordinates inputs from country and above-country stakeholders, maintains accurate and audit-ready tender records, and tracks awards and contract obligations through to fulfillment, providing analysis and insights that strengthen tender commitments and bid competitiveness. CORE ACCOUNTABILITIES 1. TENDER PIPELINE & OPPORTUNITY TRACKING Maintain the Gulf tender calendar and opportunity tracker covering upcoming bids, renewals, deadlines, milestones and dependencies. Review incoming tender requests and RFQs for requirements, eligibility, specifications and timelines, and flag risks early to the Tender Lead. Prepare opportunity summaries using historical performance, pricing, supply feasibility and regulatory status to support bid / no-bid decisions. Handle UAE daily RFQs, ensuring timely responses aligned with approved pricing and supply availability. 2. TENDER PREPARATION, DOCUMENTATION & SUBMISSION Prepare and submit complete, accurate and compliant tender documents, ensuring all technical, commercial and administrative requirements are met. Coordinate and follow up on inputs from Regulatory, Supply, Access & Pricing, Medical, Pharmacovigilance, Quality, Legal and distributors, as applicable. Manage bid documentation, version control, bid bonds, samples, certificates and supporting documents within agreed timelines. Manage clarifications and queries from procurement entities through to final submission. Review tender terms and conditions, highlight deviations and support",
-   "first_seen": "2026-11-22T13:00:13Z"
-  },
-  {
-   "id": "productionpharmacistspecialistnonsterilesolidsliquidssanofi",
-   "title": "Production Pharmacist Specialist (Non-Sterile Solids /Liquids)",
-   "org": "Sanofi",
-   "source": "Sanofi",
-   "feed": "Pharma companies",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cairo/Production-Pharmacist-Specialist--Non-Sterile-Solids--Liquids-_R2873370",
-   "location": "Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": true,
-   "deadline": "2026-12-04T00:00:00Z",
-   "posted": "2026-11-18T16:30:16Z",
-   "score": 73,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 2
-   },
-   "apply_email": "",
-   "snippet": "About the job Join our Manufacturing team as a Production Pharmacist Specialist in the Non-Sterile Solids and Liquids area, where you'll make sure monthly and weekly production plans are delivered in line with Sanofi and GMP requirements. You will supervise operators and workers in coordination with the section head, while driving KPIs, team capability, and compliance across the production and packaging areas. Main r",
-   "details": "About the job Join our Manufacturing team as a Production Pharmacist Specialist in the Non-Sterile Solids and Liquids area, where you'll make sure monthly and weekly production plans are delivered in line with Sanofi and GMP requirements. You will supervise operators and workers in coordination with the section head, while driving KPIs, team capability, and compliance across the production and packaging areas. Main responsibilities: Implement GMP concepts through daily work Keep the division KPIs within objectives Improve personnel capabilities Fulfill the monthly and weekly production plans according to the schedule Supervise the duties of subordinates, operators, and other workers, in coordination with the section head Monitor product activities in compliance with Sanofi and GMP requirements Ensure that all standard yields are maintained by production lines Ensure general cleanliness and hygienic conditions of the packaging area and personnel Ensure that all production equipment is maintained in good working condition Make sure the on-the-job training of production personnel is up to date Respect standard labor and machine hours Ensure production personnel follow the gowning procedure before entering production areas Check the availability of adequate materials and utilities in the department Decide whether to reject or use materials, either before use upon trials or when discovered in process Update SOPs used in the production areas Train subordinates, operators, and workers on GMP and HSE guides Local specificities: Perform other duties as assigned Respect company values, code of ethics, and Social Charter Respect the personal data protection charter Apply the HSE-related requirements of the company in all related working procedures About you Education Bachelor's de",
-   "first_seen": "2026-11-18T12:34:06Z"
-  },
-  {
-   "id": "seniorproductionpharmacistsanofi",
-   "title": "Senior Production Pharmacist",
-   "org": "Sanofi",
-   "source": "Sanofi",
-   "feed": "Pharma companies",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cairo/Senior-Production-Pharmacist_R2874121",
-   "location": "Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": true,
-   "deadline": "2026-12-04T00:00:00Z",
-   "posted": "2026-11-18T16:30:16Z",
-   "score": 58,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Senior level"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 3
-   },
-   "apply_email": "",
-   "snippet": "About the job Join our Manufacturing team in the Solids area, where you'll ensure that weekly and monthly production plans are met in line with Sanofi and GMP requirements. You will supervise operators and workers, in coordination with the Solid Section Head, while driving KPIs, team capability, and a strong HSE culture across the production and packaging areas. Main responsibilities: Fulfill the Solid Area plan for ",
-   "details": "About the job Join our Manufacturing team in the Solids area, where you'll ensure that weekly and monthly production plans are met in line with Sanofi and GMP requirements. You will supervise operators and workers, in coordination with the Solid Section Head, while driving KPIs, team capability, and a strong HSE culture across the production and packaging areas. Main responsibilities: Fulfill the Solid Area plan for products weekly Implement GMP concepts through daily work Keep the division KPIs within objectives Improve personnel capabilities Fulfill the monthly and weekly production plans according to the schedule Supervise the duties of subordinates, operators, and other workers, in coordination with the Solid Section Head Monitor product activities in compliance with Sanofi and GMP requirements Ensure that all standard yields are maintained by production lines Ensure general cleanliness and hygienic conditions of the packaging area and personnel Ensure that all production equipment is maintained in good working condition Make sure the on-the-job training of production personnel is up to date Respect standard labor and machine hours Ensure production personnel follow the gowning procedure before entering production areas Check the availability of adequate materials and utilities in the department Decide whether to reject or use materials, either before use upon trials or when discovered in process Update SOPs used in the production areas Train subordinates, operators, and workers on GMP, HSE guides, and SOPs HSE responsibilities: Apply the machine safety checklist on a regular basis Deliver ergonomics training on a regular basis Commit to appropriate PPE use Ensure that risk assessments for any newly transferred product and new machine are adequately covered Continuo",
-   "first_seen": "2026-11-18T12:34:06Z"
-  },
-  {
-   "id": "pricingmanagerpfizer",
-   "title": "Pricing Manager",
-   "org": "Pfizer",
-   "source": "Pfizer",
-   "feed": "Pharma companies",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Egypt---Cairo/Pricing-Manager_4968349-1",
-   "location": "Egypt - Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": true,
-   "deadline": "2026-12-05T00:00:00Z",
-   "posted": "2026-11-22T16:30:16Z",
-   "score": 53,
-   "reasons": [
-    "Asks for a pharmacy background",
-    "Arabic is a plus",
-    "Based in Greater Cairo",
-    "Senior level"
-   ],
-   "areas": [
-    "Regulatory",
-    "Supply & procurement"
-   ],
-   "role": false,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 3
-   },
-   "apply_email": "",
-   "snippet": "ROLE SUMMARY Pharmaceutical pricing in Egypt, the Levant and Iraq is evolving quickly, with growing use of international reference pricing, pricing steps linked to product registration, and price adjustments driven by policy and exchange-rate changes. The Pricing Manager leads the day-to-day execution of pricing for these markets, in line with regional pricing strategy and governance. Based in Cairo, the role prepare",
-   "details": "ROLE SUMMARY Pharmaceutical pricing in Egypt, the Levant and Iraq is evolving quickly, with growing use of international reference pricing, pricing steps linked to product registration, and price adjustments driven by policy and exchange-rate changes. The Pricing Manager leads the day-to-day execution of pricing for these markets, in line with regional pricing strategy and governance. Based in Cairo, the role prepares and manages pricing submissions, maintains pricing records and analytics, provides pricing input to tenders and access plans, and works closely with Regulatory, Finance, Commercial and market access colleagues as well as local distribution partners. CORE ACCOUNTABILITIES 1. EGYPT PRICING Prepare pricing simulations, submissions and repricing responses in line with local pricing regulations; monitor reference-price movements and flag potential impacts early. Maintain accurate pricing records and a complete audit trail for all pricing activities. 2. LEVANT AND IRAQ PRICE APPROVALS Prepare and follow up pricing submissions and price-list updates for Iraq, Jordan and Lebanon, working with local distribution partners and in line with regional pricing guidance. Monitor exchange-rate and policy changes affecting prices and recommend appropriate actions. 3. TENDER AND ACCESS PRICING SUPPORT Provide pricing analysis and recommendations to support tenders, national programs and market access plans, within agreed pricing guidelines. 4. GOVERNANCE AND ANALYTICS Manage pricing governance and approval workflows; produce regular pricing reports and reference-price analyses. Support new product launches with pricing and launch-sequencing analysis. 5. POLICY INSIGHT AND PERFORMANCE TRACKING Monitor pricing policy developments across the region’s health authorities and shar",
-   "first_seen": "2026-11-22T13:00:13Z"
   }
  ],
  "seen": {
@@ -512,8 +249,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -533,21 +270,21 @@
   }
  },
  "health": {
+  "Working Nomads": 0,
   "Remotive": 0,
   "Jobicy": 0,
-  "Working Nomads": 0,
   "RemoteOK": 0,
+  "Boehringer Ingelheim": 0,
   "Merck KGaA": 0,
   "Health companies": 0,
-  "Boehringer Ingelheim": 0,
   "IOM": 0,
-  "UNHCR, WFP": 0,
-  "UN Careers": 0,
-  "Pharma companies": 0,
   "Himalayas": 0,
-  "UNDP": 0,
+  "UN Careers": 0,
   "ICRC": 0,
-  "CROs": 0,
+  "UNDP": 0,
+  "CROs": 1,
+  "UNHCR, WFP": 1,
+  "Pharma companies": 0,
   "Impactpool": 0
  }
 }
