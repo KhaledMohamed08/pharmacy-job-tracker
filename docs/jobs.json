@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:24:29Z",
+ "updated": "2026-12-03T04:33:00Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -9,13 +9,13 @@
   "Supply & procurement"
  ],
  "sources": {
-  "Working Nomads": {
-   "ok": true,
-   "count": 36
-  },
   "Remotive": {
    "ok": true,
    "count": 16
+  },
+  "Working Nomads": {
+   "ok": true,
+   "count": 38
   },
   "Jobicy": {
    "ok": true,
@@ -25,33 +25,37 @@
    "ok": true,
    "count": 100
   },
-  "Boehringer Ingelheim": {
-   "ok": true,
-   "count": 1
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
   },
+  "Boehringer Ingelheim": {
+   "ok": true,
+   "count": 1
+  },
+  "Himalayas": {
+   "ok": true,
+   "count": 158
+  },
   "Health companies": {
    "ok": true,
-   "count": 1051
+   "count": 1058
   },
   "IOM": {
    "ok": true,
    "count": 2
   },
-  "Himalayas": {
-   "ok": true,
-   "count": 156
-  },
   "UN Careers": {
    "ok": true,
-   "count": 478
+   "count": 519
   },
   "ICRC": {
    "ok": true,
    "count": 0
+  },
+  "Pharma companies": {
+   "ok": true,
+   "count": 2
   },
   "UNDP": {
    "ok": true,
@@ -65,30 +69,26 @@
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests"
   },
-  "Pharma companies": {
-   "ok": true,
-   "count": 6
-  },
   "Impactpool": {
    "ok": true,
-   "count": 68
+   "count": 69
   }
  },
  "jobs": [
   {
-   "id": "procurementofficerunodcunitednationsof",
-   "title": "Procurement Officer",
-   "org": "UNODC - United Nations Office on Drugs and Crime",
-   "source": "Impactpool",
-   "feed": "Impactpool",
-   "url": "https://www.impactpool.org/jobs/1245668",
+   "id": "procurementofficerp3unitednationsofficeo",
+   "title": "Procurement Officer, P3",
+   "org": "United Nations Office On Drugs And Crime",
+   "source": "UN Careers",
+   "feed": "UN Careers",
+   "url": "https://careers.un.org/jobSearchDescription/287410?language=en",
    "location": "Cairo",
    "remote": false,
    "egypt": true,
    "intl": true,
    "pharma": false,
-   "deadline": "2026-12-02T00:00:00Z",
-   "posted": null,
+   "deadline": "2026-12-03T04:59:59Z",
+   "posted": "2026-11-02T05:00:00Z",
    "score": 92,
    "reasons": [
     "Pharmacy role",
@@ -105,9 +105,9 @@
     "years": 5
    },
    "apply_email": "",
-   "snippet": "Procurement Officer UNODC - United Nations Office on Drugs and Crime Cairo International P-3, International Professional - Internationally recruited position level Speaks Arabic, English, French Advanced degree (Masters level) or higher Application deadline: December 02, 2026 Closing soon Apply Summary by Impactpool The Procurement Officer position at the United Nations Office on Drugs and Crime (UNODC) in Cairo invo",
-   "details": "Procurement Officer UNODC - United Nations Office on Drugs and Crime Cairo International P-3, International Professional - Internationally recruited position level Speaks Arabic, English, French Advanced degree (Masters level) or higher Application deadline: December 02, 2026 Closing soon Apply Summary by Impactpool The Procurement Officer position at the United Nations Office on Drugs and Crime (UNODC) in Cairo involves overseeing procurement functions for the Middle East and North Africa region. The incumbent will manage complex procurement processes, ensuring compliance with UN policies and regulations while coordinating with various stakeholders. Responsibilities include developing procurement strategies, conducting negotiations, and providing training on procurement practices. The role requires a strong understanding of procurement standards and the ability to handle complex contract issues. Candidate Requirements: Advanced university degree in business administration, commerce, engineering, law or related field Professional certification in supply chains (CIPS Level 4 or equivalent) Minimum five years of professional work experience in procurement Experience with Enterprise Resource Planning (ERP) systems Experience with construction projects and procurement of architectural services Experience managing a team within the UN system or international organization Proficiency in English; French or Arabic desirable Org. Setting and Reporting This position is located in the Regional Office for the Middle East and North Africa (ROMENA) of the United Nations Office on Drugs and Crime (UNODC) in Cairo, Egypt. As Head of the Middle East and North Africa Procurement Hub, the incumbent works under the direct supervision of the Chief Procurement Officer (UNOV/UNODC Procurement",
-   "first_seen": "2026-11-17T15:11:21Z"
+   "snippet": "Org. Setting and Reporting This position is located in the Regional Office for the Middle East and North Africa (ROMENA) of the United Nations Office on Drugs and Crime (UNODC) in Cairo, Egypt. As Head of the Middle East and North Africa Procurement Hub, the incumbent works under the direct supervision of the Chief Procurement Officer (UNOV/UNODC Procurement Unit, Vienna), and the overall guidance of the UNODC Region",
+   "details": "Org. Setting and Reporting This position is located in the Regional Office for the Middle East and North Africa (ROMENA) of the United Nations Office on Drugs and Crime (UNODC) in Cairo, Egypt. As Head of the Middle East and North Africa Procurement Hub, the incumbent works under the direct supervision of the Chief Procurement Officer (UNOV/UNODC Procurement Unit, Vienna), and the overall guidance of the UNODC Regional Representative for the Middle East and Northern Arica. The incumbent will execute his/her functions as part of the ROMENA Operations Team and work in close coordination with the Administrative and Finance Officer. For more information on UNODC, please visit the following website: www.unodc.org Responsibilities The incumbent coordinates, supports and provides supervisory oversight of the procurement function at UNODC ROMENA and the UNODC Office for the Gulf Cooperation Council Region (OGCCR). The incumbent is expected, upon request, to support other UNODC offices and Global Programmes in the procurement hub where UNODC operates. Within assigned authority the Procurement Officer will provide the following specific duties: • Serve as the procurement and contracting expert for technically and legally complex procurement processes across a wide range of goods and services (e.g. information technology, specialized electronic equipment and instruments, medicines, safety and security equipment, including personal protective equipment, food goods, building maintenance materials, office supplies, furniture, construction, refurbishment work, fuel, office lease etc.), while considering local market conditions. • Plan, develop and manage procurement activities related to infrastructure and major construction projects, including those of significant value, in consultat",
+   "first_seen": "2026-12-03T04:33:00Z"
   }
  ],
  "seen": {
@@ -129,9 +129,10 @@
   "pricingmanagerpfizer": "2026-11-22T13:00:13Z",
   "regulatoryspecialistcountrylabellinggsk": "2026-11-24T15:29:01Z",
   "seniorspecialistregulatoryaffairsnovartis": "2026-11-24T15:29:01Z",
-  "experiencedregulatoryaffairscomplianceprofessionaljohnsonjohnson": "2026-11-26T14:39:14Z"
+  "experiencedregulatoryaffairscomplianceprofessionaljohnsonjohnson": "2026-11-26T14:39:14Z",
+  "procurementofficerp3unitednationsofficeo": "2026-12-03T04:33:00Z"
  },
- "quote_index": 7,
+ "quote_index": 8,
  "links": {
   "57357": {
    "state": "unknown",
@@ -244,13 +245,13 @@
    "fails": 0
   },
   "bayt": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 403,
    "fails": 0
   },
   "linkedin": {
-   "state": "unknown",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "forasna": {
@@ -270,21 +271,21 @@
   }
  },
  "health": {
-  "Working Nomads": 0,
   "Remotive": 0,
+  "Working Nomads": 0,
   "Jobicy": 0,
   "RemoteOK": 0,
-  "Boehringer Ingelheim": 0,
   "Merck KGaA": 0,
+  "Boehringer Ingelheim": 0,
+  "Himalayas": 0,
   "Health companies": 0,
   "IOM": 0,
-  "Himalayas": 0,
   "UN Careers": 0,
   "ICRC": 0,
-  "UNDP": 0,
-  "CROs": 1,
-  "UNHCR, WFP": 1,
   "Pharma companies": 0,
+  "UNDP": 0,
+  "CROs": 2,
+  "UNHCR, WFP": 2,
   "Impactpool": 0
  }
 }
