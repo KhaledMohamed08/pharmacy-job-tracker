@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:33:00Z",
+ "updated": "2026-12-04T05:41:21Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -11,35 +11,35 @@
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 16
-  },
-  "Working Nomads": {
-   "ok": true,
-   "count": 38
+   "count": 15
   },
   "Jobicy": {
    "ok": true,
    "count": 100
   },
+  "Working Nomads": {
+   "ok": true,
+   "count": 39
+  },
   "RemoteOK": {
    "ok": true,
    "count": 100
-  },
-  "Merck KGaA": {
-   "ok": true,
-   "count": 10
   },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
   },
-  "Himalayas": {
+  "Merck KGaA": {
    "ok": true,
-   "count": 158
+   "count": 10
   },
   "Health companies": {
    "ok": true,
-   "count": 1058
+   "count": 1068
+  },
+  "Himalayas": {
+   "ok": true,
+   "count": 158
   },
   "IOM": {
    "ok": true,
@@ -47,67 +47,100 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 519
+   "count": 451
+  },
+  "UNDP": {
+   "ok": true,
+   "count": 6
   },
   "ICRC": {
    "ok": true,
    "count": 0
   },
-  "Pharma companies": {
-   "ok": true,
-   "count": 2
-  },
-  "UNDP": {
-   "ok": true,
-   "count": 9
-  },
-  "CROs": {
-   "ok": false,
-   "error": "IQVIA: HTTPError; Thermo Fisher (PPD): HTTPError; ICON: HTTPError"
-  },
   "UNHCR, WFP": {
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests"
   },
+  "CROs": {
+   "ok": false,
+   "error": "Thermo Fisher (PPD): HTTPError; ICON: HTTPError; IQVIA: HTTPError"
+  },
+  "Pharma companies": {
+   "ok": true,
+   "count": 19
+  },
   "Impactpool": {
    "ok": true,
-   "count": 69
+   "count": 74
   }
  },
  "jobs": [
   {
-   "id": "procurementofficerp3unitednationsofficeo",
-   "title": "Procurement Officer, P3",
-   "org": "United Nations Office On Drugs And Crime",
-   "source": "UN Careers",
-   "feed": "UN Careers",
-   "url": "https://careers.un.org/jobSearchDescription/287410?language=en",
-   "location": "Cairo",
+   "id": "regulatoryspecialistcountrylabellinggsk",
+   "title": "Regulatory Specialist, Country Labelling",
+   "org": "GSK",
+   "source": "GSK",
+   "feed": "Pharma companies",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Egypt---Cairo/Regulatory-Specialist--Country-Labelling_451929",
+   "location": "Egypt - Cairo",
    "remote": false,
    "egypt": true,
-   "intl": true,
-   "pharma": false,
-   "deadline": "2026-12-03T04:59:59Z",
-   "posted": "2026-11-02T05:00:00Z",
-   "score": 92,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2026-12-09T00:00:00Z",
+   "posted": "2026-11-25T05:41:21Z",
+   "score": 100,
    "reasons": [
     "Pharmacy role",
     "Arabic is a plus",
-    "Based in Greater Cairo",
-    "Asks 5+ years"
+    "Based in Greater Cairo"
    ],
    "areas": [
-    "Quality",
+    "Regulatory",
     "Supply & procurement"
    ],
    "role": true,
    "facts": {
-    "years": 5
+    "quals": "B.Pharm",
+    "years": 1
    },
    "apply_email": "",
-   "snippet": "Org. Setting and Reporting This position is located in the Regional Office for the Middle East and North Africa (ROMENA) of the United Nations Office on Drugs and Crime (UNODC) in Cairo, Egypt. As Head of the Middle East and North Africa Procurement Hub, the incumbent works under the direct supervision of the Chief Procurement Officer (UNOV/UNODC Procurement Unit, Vienna), and the overall guidance of the UNODC Region",
-   "details": "Org. Setting and Reporting This position is located in the Regional Office for the Middle East and North Africa (ROMENA) of the United Nations Office on Drugs and Crime (UNODC) in Cairo, Egypt. As Head of the Middle East and North Africa Procurement Hub, the incumbent works under the direct supervision of the Chief Procurement Officer (UNOV/UNODC Procurement Unit, Vienna), and the overall guidance of the UNODC Regional Representative for the Middle East and Northern Arica. The incumbent will execute his/her functions as part of the ROMENA Operations Team and work in close coordination with the Administrative and Finance Officer. For more information on UNODC, please visit the following website: www.unodc.org Responsibilities The incumbent coordinates, supports and provides supervisory oversight of the procurement function at UNODC ROMENA and the UNODC Office for the Gulf Cooperation Council Region (OGCCR). The incumbent is expected, upon request, to support other UNODC offices and Global Programmes in the procurement hub where UNODC operates. Within assigned authority the Procurement Officer will provide the following specific duties: • Serve as the procurement and contracting expert for technically and legally complex procurement processes across a wide range of goods and services (e.g. information technology, specialized electronic equipment and instruments, medicines, safety and security equipment, including personal protective equipment, food goods, building maintenance materials, office supplies, furniture, construction, refurbishment work, fuel, office lease etc.), while considering local market conditions. • Plan, develop and manage procurement activities related to infrastructure and major construction projects, including those of significant value, in consultat",
-   "first_seen": "2026-12-03T04:33:00Z"
+   "snippet": "Job Purpos e As a Regulatory Specialist, Country Labelling , you will be providing support to GRA Labelling staff to ensure the timely management and communication of global, country and regional Product Information/labelling documentation. Effective coordination, communication and maintenance of labelling documents and data in regulatory systems in accordance with defined standards and processes. Key Responsibilitie",
+   "details": "Job Purpos e As a Regulatory Specialist, Country Labelling , you will be providing support to GRA Labelling staff to ensure the timely management and communication of global, country and regional Product Information/labelling documentation. Effective coordination, communication and maintenance of labelling documents and data in regulatory systems in accordance with defined standards and processes. Key Responsibilities: This role will provide YOU the opportunity to lead key activities to progress YOUR career. These responsibilities include some of the following: Support country/regional labelling for Pharma and Vaccines in compliance with GSK Labelling processes and external requirements. delivering the following aspects of labelling: Author and compile Regional/Country PI [Product Info.] as per regulatory authority labelling requirements and GSK process and standards. Author and compile market-specific supporting documentation for labelling submissions in accordance with regulatory authority requirements and GSK process and standards. Storage of labelling documentation in regulatory systems including communication of approved Global and regional/country PI Efficient communication with GSK staff (including Global Regulatory Affairs, Global safety and medical and Local Operating Companies) to collate, compile and perform quality checks of labelling documents. Management of GRA Labelling data in relevant regulatory systems e.g. Veeva Vault Supporting GRA-labelling processes and systems in accordance with GSK policies and procedures Supporting other labelling functions and participation in other projects and activities as needed, such as contributing to the implementation of changes to processes within GRA Labelling. Responsible for coordinating the mailbox and managing non",
+   "first_seen": "2026-11-24T15:29:01Z"
+  },
+  {
+   "id": "regulatoryaffairssectionheadgsk",
+   "title": "Regulatory Affairs Section Head",
+   "org": "GSK",
+   "source": "GSK",
+   "feed": "Pharma companies",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Egypt---Cairo/Regulatory-Affairs-Section-Head_452397-1",
+   "location": "Egypt - Cairo",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2026-12-11T00:00:00Z",
+   "posted": "2026-12-04T05:41:21Z",
+   "score": 100,
+   "reasons": [
+    "Pharmacy role",
+    "Arabic is a plus",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Regulatory",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "years": 3
+   },
+   "apply_email": "",
+   "snippet": "Position: Regulatory Affairs Section Head Location: Cairo Boomerang Job Purpose As a Regulatory Affairs Section Head , you will act as the link between GSK and the regulatory authorities, ensuring that products are manufactured and distributed in compliance with local legislation and that approval timelines never affect product supply. You will monitor the regulatory environment and share regulatory intelligence with",
+   "details": "Position: Regulatory Affairs Section Head Location: Cairo Boomerang Job Purpose As a Regulatory Affairs Section Head , you will act as the link between GSK and the regulatory authorities, ensuring that products are manufactured and distributed in compliance with local legislation and that approval timelines never affect product supply. You will monitor the regulatory environment and share regulatory intelligence with internal stakeholders, aligning priorities for each product with local market and corporate strategy. You will prepare, review and submit regulatory documentation and responses to the authorities, determining the submissions required for CMC or labelling changes, and safeguarding scientific rigor, quality and timelines. You will also ensure registration files are consistent with GSK values and the latest EDA regulations and guidelines, and recommend procedure changes and relevant guidance or standards as regulations evolve. Responsibilities This role will provide YOU the opportunity to lead key activities to progress YOUR career. These responsibilities include some of the following: Maintain valid licenses for all GSK products in Egypt. Secure approval of CMC and clinical variations in line with GSK standards and EDA regulations. Build and maintain effective relationships with the regulatory authority in Egypt. Prepare, submit and follow up re-registration, stability, analytical testing, scientific and labelling files. Fulfil all post-approval commitments. Follow up on variations with GRA, GRC, local sites and MSR teams, and liaise with the MOH on their submission and follow-up. Maintain an up-to-date local regulatory archive of Egyptian requirements (re-registration, variations, labelling procedures, application forms, fees and guidelines). Develop and mai",
+   "first_seen": "2026-12-04T05:41:21Z"
   }
  ],
  "seen": {
@@ -130,9 +163,10 @@
   "regulatoryspecialistcountrylabellinggsk": "2026-11-24T15:29:01Z",
   "seniorspecialistregulatoryaffairsnovartis": "2026-11-24T15:29:01Z",
   "experiencedregulatoryaffairscomplianceprofessionaljohnsonjohnson": "2026-11-26T14:39:14Z",
-  "procurementofficerp3unitednationsofficeo": "2026-12-03T04:33:00Z"
+  "procurementofficerp3unitednationsofficeo": "2026-12-03T04:33:00Z",
+  "regulatoryaffairssectionheadgsk": "2026-12-04T05:41:21Z"
  },
- "quote_index": 8,
+ "quote_index": 9,
  "links": {
   "57357": {
    "state": "unknown",
@@ -175,8 +209,8 @@
    "fails": 0
   },
   "pfizer": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 403,
    "fails": 0
   },
   "novartis": {
@@ -250,8 +284,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -272,20 +306,20 @@
  },
  "health": {
   "Remotive": 0,
-  "Working Nomads": 0,
   "Jobicy": 0,
+  "Working Nomads": 0,
   "RemoteOK": 0,
-  "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
-  "Himalayas": 0,
+  "Merck KGaA": 0,
   "Health companies": 0,
+  "Himalayas": 0,
   "IOM": 0,
   "UN Careers": 0,
-  "ICRC": 0,
-  "Pharma companies": 0,
   "UNDP": 0,
-  "CROs": 2,
-  "UNHCR, WFP": 2,
+  "ICRC": 0,
+  "UNHCR, WFP": 3,
+  "CROs": 3,
+  "Pharma companies": 0,
   "Impactpool": 0
  }
 }
