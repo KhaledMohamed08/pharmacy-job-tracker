@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:57:43Z",
+ "updated": "2026-12-06T14:08:10Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -11,31 +11,31 @@
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 15
+   "count": 14
   },
   "Jobicy": {
    "ok": true,
    "count": 100
   },
-  "RemoteOK": {
-   "ok": true,
-   "count": 99
-  },
   "Working Nomads": {
    "ok": true,
    "count": 37
+  },
+  "RemoteOK": {
+   "ok": true,
+   "count": 99
   },
   "Merck KGaA": {
    "ok": true,
    "count": 10
   },
+  "Health companies": {
+   "ok": true,
+   "count": 1072
+  },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1071
   },
   "Himalayas": {
    "ok": true,
@@ -45,33 +45,33 @@
    "ok": true,
    "count": 2
   },
-  "UNHCR, WFP": {
-   "ok": true,
-   "count": 1
-  },
   "UN Careers": {
    "ok": true,
-   "count": 454
+   "count": 432
   },
   "UNDP": {
    "ok": true,
    "count": 6
   },
+  "UNHCR, WFP": {
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   "ICRC": {
    "ok": true,
    "count": 0
-  },
-  "Pharma companies": {
-   "ok": true,
-   "count": 3
   },
   "CROs": {
    "ok": false,
    "error": "Thermo Fisher (PPD): HTTPError; IQVIA: HTTPError; ICON: HTTPError"
   },
+  "Pharma companies": {
+   "ok": true,
+   "count": 10
+  },
   "Impactpool": {
    "ok": true,
-   "count": 80
+   "count": 83
   }
  },
  "jobs": [],
@@ -216,8 +216,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -239,19 +239,19 @@
  "health": {
   "Remotive": 0,
   "Jobicy": 0,
-  "RemoteOK": 0,
   "Working Nomads": 0,
+  "RemoteOK": 0,
   "Merck KGaA": 0,
-  "Boehringer Ingelheim": 0,
   "Health companies": 0,
+  "Boehringer Ingelheim": 0,
   "Himalayas": 0,
   "IOM": 0,
-  "UNHCR, WFP": 0,
   "UN Careers": 0,
   "UNDP": 0,
+  "UNHCR, WFP": 1,
   "ICRC": 0,
+  "CROs": 5,
   "Pharma companies": 0,
-  "CROs": 4,
   "Impactpool": 0
  }
 }
