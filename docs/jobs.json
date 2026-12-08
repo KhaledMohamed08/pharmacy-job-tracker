@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:35:56Z",
+ "updated": "2026-12-08T16:10:07Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -11,27 +11,31 @@
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 14
-  },
-  "Jobicy": {
-   "ok": true,
-   "count": 100
+   "count": 15
   },
   "Working Nomads": {
    "ok": true,
    "count": 37
   },
+  "Jobicy": {
+   "ok": true,
+   "count": 100
+  },
   "RemoteOK": {
    "ok": true,
    "count": 100
+  },
+  "Merck KGaA": {
+   "ok": true,
+   "count": 10
   },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
   },
-  "Merck KGaA": {
+  "Health companies": {
    "ok": true,
-   "count": 10
+   "count": 1062
   },
   "Himalayas": {
    "ok": true,
@@ -41,25 +45,21 @@
    "ok": true,
    "count": 3
   },
+  "Pharma companies": {
+   "ok": true,
+   "count": 1
+  },
   "UN Careers": {
    "ok": true,
-   "count": 432
-  },
-  "UNDP": {
-   "ok": true,
-   "count": 6
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1058
+   "count": 440
   },
   "ICRC": {
    "ok": true,
    "count": 0
   },
-  "Pharma companies": {
+  "UNDP": {
    "ok": true,
-   "count": 3
+   "count": 8
   },
   "UNHCR, WFP": {
    "ok": false,
@@ -67,11 +67,11 @@
   },
   "CROs": {
    "ok": false,
-   "error": "ICON: HTTPError; IQVIA: HTTPError; Thermo Fisher (PPD): HTTPError"
+   "error": "IQVIA: HTTPError; Thermo Fisher (PPD): HTTPError; ICON: HTTPError"
   },
   "Impactpool": {
    "ok": true,
-   "count": 86
+   "count": 80
   }
  },
  "jobs": [],
@@ -238,20 +238,20 @@
  },
  "health": {
   "Remotive": 0,
-  "Jobicy": 0,
   "Working Nomads": 0,
+  "Jobicy": 0,
   "RemoteOK": 0,
-  "Boehringer Ingelheim": 0,
   "Merck KGaA": 0,
+  "Boehringer Ingelheim": 0,
+  "Health companies": 0,
   "Himalayas": 0,
   "IOM": 0,
-  "UN Careers": 0,
-  "UNDP": 0,
-  "Health companies": 0,
-  "ICRC": 0,
   "Pharma companies": 0,
-  "UNHCR, WFP": 2,
-  "CROs": 6,
+  "UN Careers": 0,
+  "ICRC": 0,
+  "UNDP": 0,
+  "UNHCR, WFP": 3,
+  "CROs": 7,
   "Impactpool": 0
  }
 }
