@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:10:07Z",
+ "updated": "2026-12-09T18:38:57Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -9,49 +9,45 @@
   "Supply & procurement"
  ],
  "sources": {
-  "Remotive": {
-   "ok": true,
-   "count": 15
-  },
   "Working Nomads": {
    "ok": true,
-   "count": 37
+   "count": 23
   },
   "Jobicy": {
    "ok": true,
    "count": 100
   },
+  "Remotive": {
+   "ok": true,
+   "count": 13
+  },
   "RemoteOK": {
    "ok": true,
    "count": 100
-  },
-  "Merck KGaA": {
-   "ok": true,
-   "count": 10
   },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
   },
+  "Merck KGaA": {
+   "ok": true,
+   "count": 10
+  },
   "Health companies": {
    "ok": true,
-   "count": 1062
+   "count": 1066
+  },
+  "IOM": {
+   "ok": true,
+   "count": 2
+  },
+  "UN Careers": {
+   "ok": true,
+   "count": 450
   },
   "Himalayas": {
    "ok": true,
    "count": 158
-  },
-  "IOM": {
-   "ok": true,
-   "count": 3
-  },
-  "Pharma companies": {
-   "ok": true,
-   "count": 1
-  },
-  "UN Careers": {
-   "ok": true,
-   "count": 440
   },
   "ICRC": {
    "ok": true,
@@ -59,7 +55,7 @@
   },
   "UNDP": {
    "ok": true,
-   "count": 8
+   "count": 7
   },
   "UNHCR, WFP": {
    "ok": false,
@@ -69,9 +65,13 @@
    "ok": false,
    "error": "IQVIA: HTTPError; Thermo Fisher (PPD): HTTPError; ICON: HTTPError"
   },
+  "Pharma companies": {
+   "ok": true,
+   "count": 8
+  },
   "Impactpool": {
    "ok": true,
-   "count": 80
+   "count": 87
   }
  },
  "jobs": [],
@@ -237,21 +237,21 @@
   }
  },
  "health": {
-  "Remotive": 0,
   "Working Nomads": 0,
   "Jobicy": 0,
+  "Remotive": 0,
   "RemoteOK": 0,
-  "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
+  "Merck KGaA": 0,
   "Health companies": 0,
-  "Himalayas": 0,
   "IOM": 0,
-  "Pharma companies": 0,
   "UN Careers": 0,
+  "Himalayas": 0,
   "ICRC": 0,
   "UNDP": 0,
-  "UNHCR, WFP": 3,
-  "CROs": 7,
+  "UNHCR, WFP": 4,
+  "CROs": 8,
+  "Pharma companies": 0,
   "Impactpool": 0
  }
 }
