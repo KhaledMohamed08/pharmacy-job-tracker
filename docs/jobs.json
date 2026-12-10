@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:38:57Z",
+ "updated": "2026-12-10T20:30:35Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -9,33 +9,37 @@
   "Supply & procurement"
  ],
  "sources": {
-  "Working Nomads": {
+  "Remotive": {
    "ok": true,
-   "count": 23
+   "count": 14
   },
   "Jobicy": {
    "ok": true,
    "count": 100
   },
-  "Remotive": {
+  "Working Nomads": {
    "ok": true,
-   "count": 13
+   "count": 41
   },
   "RemoteOK": {
    "ok": true,
    "count": 100
   },
-  "Boehringer Ingelheim": {
-   "ok": true,
-   "count": 1
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
   },
+  "Boehringer Ingelheim": {
+   "ok": true,
+   "count": 1
+  },
   "Health companies": {
    "ok": true,
-   "count": 1066
+   "count": 1053
+  },
+  "Himalayas": {
+   "ok": true,
+   "count": 158
   },
   "IOM": {
    "ok": true,
@@ -43,38 +47,70 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 450
+   "count": 444
   },
-  "Himalayas": {
+  "UNDP": {
    "ok": true,
-   "count": 158
+   "count": 4
   },
   "ICRC": {
    "ok": true,
    "count": 0
   },
-  "UNDP": {
+  "Pharma companies": {
    "ok": true,
-   "count": 7
+   "count": 12
   },
   "UNHCR, WFP": {
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests"
   },
-  "CROs": {
-   "ok": false,
-   "error": "IQVIA: HTTPError; Thermo Fisher (PPD): HTTPError; ICON: HTTPError"
-  },
-  "Pharma companies": {
-   "ok": true,
-   "count": 8
-  },
   "Impactpool": {
    "ok": true,
-   "count": 87
+   "count": 86
+  },
+  "CROs": {
+   "ok": true,
+   "count": 83
   }
  },
- "jobs": [],
+ "jobs": [
+  {
+   "id": "seniorqualitycontrolanalystfgviatris",
+   "title": "Senior Quality Control Analyst (FG)",
+   "org": "Viatris",
+   "source": "Viatris",
+   "feed": "Pharma companies",
+   "url": "https://viatris.wd5.myworkdayjobs.com/External/job/Cairo-Cairo-Egypt/Senior-Quality-Control-Analyst--FG-_R5676600",
+   "location": "Cairo, Cairo, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2026-12-21T00:00:00Z",
+   "posted": "2026-12-07T20:30:35Z",
+   "score": 80,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Senior level"
+   ],
+   "areas": [
+    "Regulatory",
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 2
+   },
+   "apply_email": "",
+   "snippet": "Viatris Egypt S.A.E Viatris is a global healthcare company uniquely positioned to bridge the traditional divide between generics and brands, combining the best of both to more holistically address healthcare needs globally. With a mission to empower people worldwide to live healthier at every stage of life, we provide access at scale, currently supplying high-quality medicines to approximately 1 billion patients arou",
+   "details": "Viatris Egypt S.A.E Viatris is a global healthcare company uniquely positioned to bridge the traditional divide between generics and brands, combining the best of both to more holistically address healthcare needs globally. With a mission to empower people worldwide to live healthier at every stage of life, we provide access at scale, currently supplying high-quality medicines to approximately 1 billion patients around the world annually and touching all of life's moments, from birth to the end of life, acute conditions to chronic diseases. We have been included on number of award lists that demonstrate the impact we are making. Every day, we rise to the challenge to make a difference and here’s how the “Sr. Quality Control Analyst” role will make an impact: Key responsibilities for this role include: Conduct routine and non-routine analyses of in-process materials, finished goods, and stability samples in a timely manner. Interpret test results, compare them with established specifications and control limits, and make recommendations regarding the suitability of data for release. Conduct chemical and physical laboratory tests to perform qualitative and quantitative analyses. Complete documentation required to support testing activities, including data capture forms, equipment logbooks, and inventory records. Ensure compliance with Data Integrity principles and Good Documentation Practices (GDP) in all laboratory activities. Prepare technical reports, graphs, and charts to document and communicate experimental results. Participate in out-of-specification (OOS), out-of-trend (OOT), and laboratory failure investigations, and recommend appropriate corrective and preventive actions (CAPAs). Provide quality control data required for regulatory submissions. Investigate and re",
+   "first_seen": "2026-12-10T20:30:35Z"
+  }
+ ],
  "seen": {
   "procurementofficerunodcunitednationsof": "2026-11-17T15:11:21Z",
   "productionpharmacistprofessionalsanofi": "2026-11-17T15:11:21Z",
@@ -96,9 +132,10 @@
   "seniorspecialistregulatoryaffairsnovartis": "2026-11-24T15:29:01Z",
   "experiencedregulatoryaffairscomplianceprofessionaljohnsonjohnson": "2026-11-26T14:39:14Z",
   "procurementofficerp3unitednationsofficeo": "2026-12-03T04:33:00Z",
-  "regulatoryaffairssectionheadgsk": "2026-12-04T05:41:21Z"
+  "regulatoryaffairssectionheadgsk": "2026-12-04T05:41:21Z",
+  "seniorqualitycontrolanalystfgviatris": "2026-12-10T20:30:35Z"
  },
- "quote_index": 9,
+ "quote_index": 10,
  "links": {
   "57357": {
    "state": "unknown",
@@ -216,8 +253,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -237,21 +274,21 @@
   }
  },
  "health": {
-  "Working Nomads": 0,
-  "Jobicy": 0,
   "Remotive": 0,
+  "Jobicy": 0,
+  "Working Nomads": 0,
   "RemoteOK": 0,
-  "Boehringer Ingelheim": 0,
   "Merck KGaA": 0,
+  "Boehringer Ingelheim": 0,
   "Health companies": 0,
+  "Himalayas": 0,
   "IOM": 0,
   "UN Careers": 0,
-  "Himalayas": 0,
-  "ICRC": 0,
   "UNDP": 0,
-  "UNHCR, WFP": 4,
-  "CROs": 8,
+  "ICRC": 0,
   "Pharma companies": 0,
-  "Impactpool": 0
+  "UNHCR, WFP": 5,
+  "Impactpool": 0,
+  "CROs": 0
  }
 }
