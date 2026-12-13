@@ -1,14 +1,19 @@
 {
- "updated": "2026-12-13T22:00:35Z",
+ "updated": "2026-12-13T22:12:29Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
   "Regulatory",
   "Medical information",
   "Quality",
+  "Insurance & approvals",
   "Supply & procurement"
  ],
  "sources": {
+  "Working Nomads": {
+   "ok": true,
+   "count": 37
+  },
   "Remotive": {
    "ok": true,
    "count": 12
@@ -21,21 +26,21 @@
    "ok": true,
    "count": 100
   },
-  "Working Nomads": {
+  "Himalayas": {
    "ok": true,
-   "count": 37
-  },
-  "Merck KGaA": {
-   "ok": true,
-   "count": 10
+   "count": 158
   },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
   },
-  "Himalayas": {
+  "Merck KGaA": {
    "ok": true,
-   "count": 158
+   "count": 10
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1056
   },
   "IOM": {
    "ok": true,
@@ -43,15 +48,11 @@
   },
   "Workable": {
    "ok": true,
-   "count": 306
+   "count": 314
   },
   "UN Careers": {
    "ok": true,
    "count": 401
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1056
   },
   "UNDP": {
    "ok": true,
@@ -210,7 +211,7 @@
    },
    "apply_email": "",
    "snippet": "Full-time On-site. * Provides paper works, payments and regulatory support for all submissions related to the Egyptian Drug Authority (EDA) (registration – variations – importation – release - MDSU – licensing – inspection ....etc). * Managing follow-up on regulatory submissions (new and renewals) in compliance with EDA requirements. * Plan and coordinate the requirements for compiling technical documents of new regu",
-   "details": "Full-time On-site. * Provides paper works, payments and regulatory support for all submissions related to the Egyptian Drug Authority (EDA) (registration – variations – importation – release - MDSU – licensing – inspection ....etc). * Managing follow-up on regulatory submissions (new and renewals) in compliance with EDA requirements. * Plan and coordinate the requirements for compiling technical documents of new regulatory submissions for new product registration and renewal of existing registrations. * Plan and coordinate the requirements for compiling technical documents of new regulatory submissions for new shipments * Plan and coordinate the requirements for compiling safety data for post-marketing surveillance, PSURs, FSCA and FSN * Track and follow up in a timely manner to ensure deadlines are met. * Handle product complaints and reportable cases in coordination with MDSU. * Bachelor’s degree in Pharmaceutical Science, Biotechnology, Chemistry or Vet. * 1 to 3 years’ experience of Regulatory Framework, Medical Devices experience is mandatory * Excellent technical writing and oral communication skills with English & Arabic languages an essential * Strong organizational skills and ability to plan and manage own work effort. * Established ability to exercise good judgment. * Achieving quality driven results. * Possess problem solving skills. * Skilled in keyboard and computer skills including excellent knowledge of Excel and MS Word. * Accuracy in data entry Competitive compensation package. Social Insurance. Medical Insurance.",
+   "details": "Full-time On-site. * Provides paper works, payments and regulatory support for all submissions related to the Egyptian Drug Authority (EDA) (registration – variations – importation – release - MDSU – licensing – inspection ....etc). * Managing follow-up on regulatory submissions (new and renewals) in compliance with EDA requirements. * Plan and coordinate the requirements for compiling technical documents of new regulatory submissions for new product registration and renewal of existing registrations. * Plan and coordinate the requirements for compiling technical documents of new regulatory submissions for new shipments * Plan and coordinate the requirements for compiling safety data for post-marketing surveillance, PSURs, FSCA and FSN * Track and follow up in a timely manner to ensure deadlines are met. * Handle product complaints and reportable cases in coordination with MDSU. * Bachelor’s degree in Pharmaceutical Science, Biotechnology, Chemistry or Vet. * 1 to 3 years’ experience of Regulatory Framework, Medical Devices experience is mandatory * Excellent technical writing and oral communication skills with English & Arabic languages an essential * Strong organizational skills and ability to plan and manage own work effort. * Established ability to exercise good judgment. * Achieving quality driven results. * Possess problem solving skills. * Skilled in keyboard and computer skills including excellent knowledge of Excel and MS Word. * Accuracy in data entry",
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
@@ -446,38 +447,36 @@
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
-   "id": "qualityassurancesupervisorevapharma",
-   "title": "Quality Assurance Supervisor",
-   "org": "Eva Pharma",
+   "id": "medicalapprovallimitlesscare",
+   "title": "Medical Approval",
+   "org": "Limitless Care",
    "source": "Workable",
    "feed": "Workable",
-   "url": "https://jobs.workable.com/view/q4XEihkfdJvXfQnHfSHGH4/quality-assurance-supervisor-in-giza-at-eva-pharma",
-   "location": "Giza, El Omraniya, Egypt",
+   "url": "https://jobs.workable.com/view/1sN9zxVS1hLa3xBtmiJRgo/medical-approval-in-cairo-at-limitless-care",
+   "location": "Cairo, Cairo Governorate, Egypt",
    "remote": false,
    "egypt": true,
    "intl": false,
    "pharma": false,
    "deadline": null,
    "posted": null,
-   "score": 84,
+   "score": 83,
    "reasons": [
     "Pharmacy role",
     "Based in Greater Cairo"
    ],
    "areas": [
-    "Quality",
-    "Supply & procurement"
+    "Insurance & approvals"
    ],
    "role": true,
    "facts": {
-    "quals": "B.Pharm",
-    "years": 4,
+    "years": 1,
     "contract": "Full-time"
    },
    "apply_email": "",
-   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Assurance Supervisor to join our dynamic team. The ideal c",
-   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Assurance Supervisor to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being while ensuring compliance with the highest quality and GMP standards. The role involves supervising QA operations, supporting continuous improvement initiatives, and ensuring effective implementation of quality systems across operations. Key Responsibilities: Provide oversight of manufacturing and packaging operations, ensuring full compliance with GMP, SOPs, and data integrity requirements, while supporting continuous improvement initiatives. Review and approve batch records and logbooks, ensuring completeness, accuracy, and compliance with GDP standards. Lead the handling of deviations, complaints non-conformities, and incidents, including conducting or supporting root cause investigations and ensuring effective implementation and follow-up of CAPA. Review the mutual QTAs with the company's partners. Lead the handling of change control management system and follow up the relevant actions. Bachelor’s degree in Pharmacy. 4–6 years of relevant experience in a pharmaceutical QA environment. Strong knowledge of cGMP and GDP principles. Solid understanding of CAPA, change control, deviation management, and quality documentation systems. Familiarity with ISO 9001, quality systems, and safety programs. Good understanding of validation principles and basic statistical concepts. Strong ",
-   "first_seen": "2026-12-13T22:00:35Z"
+   "snippet": "Full-time On-site. Limitless Care Seeks a \"Medical Approvals Officer\" Are you passionate about medical insurance field? Limitless Care, a leading healthcare ecosystem company, is seeking a Medical Approvals Officer to join our team. Can you make decisions regarding approvals or denials of medical services based on medical necessity and appropriateness? Do you Ensure that patient care considerations are addressed in t",
+   "details": "Full-time On-site. Limitless Care Seeks a \"Medical Approvals Officer\" Are you passionate about medical insurance field? Limitless Care, a leading healthcare ecosystem company, is seeking a Medical Approvals Officer to join our team. Can you make decisions regarding approvals or denials of medical services based on medical necessity and appropriateness? Do you Ensure that patient care considerations are addressed in the approval process, balancing medical necessity with coverage policies? Do you have the necessary skills and experience? Bachelor's degree in Medicine. Minimum of 1 year of experience in Medical Approvals . Strong analytical and problem-solving skills. Excellent written and verbal communication skills. Proficient in Microsoft Office Suite. Are you ready to join our mission to elevate healthcare experiences? If you answered yes to the above responsibilities and possess the required skills, please send your updated CV",
+   "first_seen": "2026-12-13T22:12:29Z"
   },
   {
    "id": "qualitycontrolspecialistevapharma",
@@ -574,41 +573,6 @@
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
-   "id": "seniorvaccinequalityassurancespecialistevapharma",
-   "title": "Senior Vaccine Quality Assurance Specialist",
-   "org": "Eva Pharma",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/1j1SnnF5KYJb9W2yMVuUe8/senior-vaccine-quality-assurance-specialist-in-6th-of-october-city-at-eva-pharma",
-   "location": "6th of October City, Giza Governorate, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 75,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Senior level"
-   ],
-   "areas": [
-    "Regulatory",
-    "Quality",
-    "Supply & procurement"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Senior Vaccine Quality Assurance Specialist to join our dynamic t",
-   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Senior Vaccine Quality Assurance Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: Lead QA activities within Sterile Production Operations, ensuring full compliance with sterile manufacturing best practices and regulatory requirements. Manage and maintain a robust Quality Management System, integrating ISO standards related to Quality, Environment, and Health & Safety. Own and oversee key QA processes, including Change Control, Deviations, Product Recalls and Mock Recalls, Annual Product Quality Reviews, and Customer Complaint management. Drive continuous improvement through digitalization initiatives and the application of modern QA tools and statistical approaches such as Minitab. Act as the main QA point of contact with Regulatory Affairs, Export, Supply Chain, R&D, and Laboratory teams to ensure effective cross-functional collaboration. Support performance management by aligning departmental activities with company KPIs and annual objectives, with preference given to experience in biotechnology and vaccine manufacturing. Bachelor's degree in Pharmacy. 2 years+ of proven experience in sterile manufacturing environments. Strong knowledge of ISO standards and pharmaceutical GMP requirements, including EU, WHO, and EDA regulations. Demonstrated abi",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
    "id": "botsupportspecialistglobalremotetjmlabs",
    "title": "Bot Support Specialist - Global, Remote",
    "org": "TJM Labs",
@@ -640,41 +604,6 @@
    "apply_email": "",
    "snippet": "Remote. About TJM Labs TJM Labs is building the digital workforce for pharmacy. Pharmacies are being asked to do more with fewer resources. Prescription volumes are growing, margins are tightening, and talented pharmacy teams spend too much of their day on repetitive operational work. We're changing that. TJM Labs builds AI-powered automation designed specifically for pharmacy. Our technology works within the systems",
    "details": "Remote. About TJM Labs TJM Labs is building the digital workforce for pharmacy. Pharmacies are being asked to do more with fewer resources. Prescription volumes are growing, margins are tightening, and talented pharmacy teams spend too much of their day on repetitive operational work. We're changing that. TJM Labs builds AI-powered automation designed specifically for pharmacy. Our technology works within the systems pharmacies already use to automate repetitive workflows and create more capacity for pharmacists and pharmacy technicians to focus on the work that actually requires them. As our customer base grows, we need people who can help pharmacies get answers quickly, understand when something isn't working as expected, and connect what the customer is experiencing with the technical teams who can solve it. About the Role We're looking for a Pharmacy Bot Support Specialist to provide responsive, thoughtful day-to-day support to pharmacies using TJM automation. You'll work as part of a customer pod alongside Customer Success Managers, Implementation Leads, and technical teams. This is not an account ownership role. You won't own the customer relationship, customer strategy, or implementation project. Instead, you'll be one of the first people our pharmacy customers turn to when they have a question, need help, or tell us, 'The bot isn't doing what we expected.' Your job is to figure out what that actually means. Sometimes the answer will be straightforward. Other times, you'll need to ask questions, understand the pharmacy workflow, gather examples, look at system information, reproduce the behavior, and document what you've learned so our technical teams can investigate efficiently. You don't need to be an engineer. You do need to be technically curious, comfortable",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
-   "id": "seniorqualityassurancespecialistevapharma",
-   "title": "Senior Quality Assurance Specialist",
-   "org": "Eva Pharma",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/j6VpMEkqH3UTfGyBFnkVHR/senior-quality-assurance-specialist-in-6th-of-october-city-at-eva-pharma",
-   "location": "6th of October City, Giza Governorate, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 69,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Senior level"
-   ],
-   "areas": [
-    "Quality",
-    "Supply & procurement"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 2,
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Senior Quality Assurance Specialist to join our dynamic team. The ",
-   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Senior Quality Assurance Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: Monitor and oversee environmental conditions (temperature, humidity, and pressure differentials), ensuring consistent compliance with GMP requirements across production and warehouse areas, and provide guidance on any observed trends or deviations. Supervise raw material dispensing activities, ensuring adherence to specifications and verifying calculations in line with approved SOPs. Provide oversight of manufacturing and packaging operations, ensuring full compliance with GMP, SOPs, and data integrity requirements, while supporting continuous improvement initiatives. Review and approve batch records and logbooks, ensuring completeness, accuracy, and compliance with GDP standards. Lead the handling of deviations, non-conformities, and incidents, including conducting or supporting root cause investigations and ensuring effective implementation and follow-up of CAPA. Bachelor's degree in Pharmacy. 2-4 years of relevant experience in a pharmaceutical QA environment. Strong knowledge of cGMP and GDP principles. Solid understanding of CAPA, change control, deviation management, and quality documentation systems. Familiarity with ISO 9001, quality systems, and safety programs. Good",
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
@@ -712,205 +641,6 @@
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
-   "id": "biologicsqualitycontrolsectionheadevapharma",
-   "title": "Biologics Quality Control Section Head",
-   "org": "Eva Pharma",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/ibj37pZbCPVD6YxQXXvmeP/biologics-quality-control-section-head-in-6th-of-october-city-at-eva-pharma",
-   "location": "6th of October City, Giza Governorate, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 64,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Asks 5+ years"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "years": 6,
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking an experienced Biologics QC Section Head to lead laboratory operations, ensuring the quality",
-   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking an experienced Biologics QC Section Head to lead laboratory operations, ensuring the quality, safety, and compliance of biological and biosimilar products through robust analytical testing and biological activity assessment. Key Responsibilities: Lead QC testing and characterization of biological and biosimilar products in compliance with GMP requirements and approved specifications. Oversee analytical testing using LC-MS/QTOF, HPLC, ELISA, IEF, SDS-PAGE, and microplate readers. Lead bioassay testing for biological activity and potency, including assay execution, data interpretation, troubleshooting, and validation, ensuring reliable and scientifically sound results. Manage analytical method transfer, verification, validation, and troubleshooting for new and existing products. Review analytical data and lead investigations into OOS/OOT results, deviations, and laboratory incidents, ensuring effective root-cause analysis and CAPA implementation. Oversee stability testing and evaluation of biological product stability data. Ensure compliance with GMP, data integrity requirements, and applicable regulatory standards. Lead and develop the QC team, ensuring timely testing, laboratory efficiency, and continuous improvement. Support internal and external audits and regulatory inspections. Bachelor’s degree in Science, Biochemistry, Biotechnology, or a related field. 6+ years of experience in quality control or quality assurance within the pharmaceutical o",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
-   "id": "qualitycontrolsectionheadevapharma",
-   "title": "Quality Control Section Head",
-   "org": "Eva Pharma",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/fPDAgaSmhA3S2AKYfUvkPH/quality-control-section-head-in-6th-of-october-city-at-eva-pharma",
-   "location": "6th of October City, Giza Governorate, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 64,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Asks 5+ years"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "years": 6,
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Control Section Head to join our dynamic team. The ideal c",
-   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Control Section Head to join our dynamic team. The ideal candidate will play a crucial role in maintaining the highest quality standards in our products and processes. Key Responsibilities: Investigate deviations, non-conformities, and out-of-specification results to identify root causes and implement corrective actions. Collaborate with production and quality assurance teams to ensure timely resolution of quality issues and enhance product quality. Assist in stability studies and evaluate shelf-life data for finished products. Monitor compliance with Good Manufacturing Practices (GMP) and quality standards throughout the production process. Participate in internal and external audits, providing necessary documentation and support. Bachelor’s degree in Science, Biochemistry, or a related field. 6+ years of experience in quality control or quality assurance within the pharmaceutical or related industry. Ability to work effectively in a team environment and adapt to changing priorities.",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
-   "id": "seniorqualitycontrolspecialistevapharma",
-   "title": "Senior Quality Control Specialist",
-   "org": "Eva Pharma",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/hNKcKrN51YfMsAj838rYga/senior-quality-control-specialist-in-giza-at-eva-pharma",
-   "location": "Giza, El Omraniya, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 61,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Senior level"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "years": 2,
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Senior Quality Control Specialist to join our dynamic team. The id",
-   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Senior Quality Control Specialist to join our dynamic team. The ideal candidate will play a crucial role in maintaining the highest quality standards in our products and processes. Key Responsibilities: Investigate deviations, non-conformities, and out-of-specification results to identify root causes and implement corrective actions. Collaborate with production and quality assurance teams to ensure timely resolution of quality issues and enhance product quality. Assist in stability studies and evaluate shelf-life data for finished products. Monitor compliance with Good Manufacturing Practices (GMP) and quality standards throughout the production process. Participate in internal and external audits, providing necessary documentation and support. Bachelor’s degree in Science, Biochemistry, or a related field. Fluency in English. 2-4 years of experience in quality control or quality assurance within the pharmaceutical or related industry. Ability to work effectively in a team environment and adapt to changing priorities.",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
-   "id": "qualityassurancesectionheadevapharma",
-   "title": "Quality Assurance Section Head",
-   "org": "Eva Pharma",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/ePvNBtBL3CqKn1tncfvU4m/quality-assurance-section-head-in-giza-at-eva-pharma",
-   "location": "Giza, El Omraniya, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 56,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Asks 7+ years"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 7,
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Quality Assurance Section Head to join our dynamic team. The idea",
-   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Quality Assurance Section Head to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: Lead the Quality Assurance activities related to validation for both sterile and non-sterile operations , ensuring all validation processes comply with regulatory and cGMP requirements. Ensure the planning, execution, and monitoring of validation activities across manufacturing processes and systems. Collaborate with manufacturing, engineering, and technical teams to ensure validated processes are maintained and continuously improved . Conduct internal audits and assessments of validation activities, documentation, and systems to ensure compliance and identify areas for improvement. Manage and coordinate CAPA (Corrective and Preventive Action) related to validation findings and quality issues, ensuring timely resolution. Support technology transfer and new product introduction , ensuring validation requirements are properly implemented. Lead training initiatives to enhance staff understanding of validation practices, sterile and non-sterile operations, and cGMP requirements . Bachelor’s degree in Pharmacy, Chemistry, or a related field. 7–8 years of experience in Quality Assurance within the pharmaceutical industry, with strong expertise in validation activities for both sterile ",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
-   "id": "qualitycompliancesectionheadevapharma",
-   "title": "Quality Compliance Section Head",
-   "org": "Eva Pharma",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/vAEw1Eprz4mECiu25VcUBg/quality-compliance-section-head-in-giza-at-eva-pharma",
-   "location": "Giza, El Omraniya, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 56,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Asks 5+ years"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 6
-   },
-   "apply_email": "",
-   "snippet": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Compliance Section Head to join our dynamic team. The ideal candidat",
-   "details": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Compliance Section Head to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: • Manage the site's deviation system, ensuring timely investigation, root cause analysis, and closure of quality events. • Oversee change control activities, ensuring all changes are properly assessed, approved, and implemented in compliance with GMP requirements. • Coordinate and review annual Product Quality Reviews (PQRs), analyze quality trends, and support continuous improvement initiatives. • Manage internal audits, support regulatory and customer inspections, and ensure timely closure of audit observations. • Review, monitor, and verify the effectiveness of CAPAs resulting from deviations, audits, complaints, and quality reviews. • Monitor quality compliance KPIs and prepare periodic reports for management. • Ensure GMP compliance across site operations and support inspection readiness activities. • Coach and support team members while promoting a strong quality culture across the site. • Bachelor's degree in Pharmacy. • 6–8 years of experience in Pharmaceutical Quality Assurance. • Previous experience in Quality Compliance, including deviations, change controls, audits, CAPAs, and PQRs. • Strong knowledge of GMP requirements and pharmaceutical quality systems. • Experience in handl",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
-   "id": "qualityassurancesectionheadfmcgcompany",
-   "title": "Quality Assurance Section Head - FMCG",
-   "org": "Company",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/nMboyN1gAdu3a2HJENPevx/quality-assurance-section-head---fmcg-in-el-sheikh-zayed-city-at-company",
-   "location": "El Sheikh Zayed City, Giza Governorate, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 56,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Asks 7+ years"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "years": 7,
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Full-time On-site. Job Summary Rosalte is seeking an experienced and proactive Quality Assurance Section Head to lead and enhance our food safety and quality systems across production operations. The role will be responsible for ensuring full compliance with international standards, maintaining product excellence, and driving continuous improvement within our manufacturing processes. Key Responsibilities • Lead and o",
-   "details": "Full-time On-site. Job Summary Rosalte is seeking an experienced and proactive Quality Assurance Section Head to lead and enhance our food safety and quality systems across production operations. The role will be responsible for ensuring full compliance with international standards, maintaining product excellence, and driving continuous improvement within our manufacturing processes. Key Responsibilities • Lead and oversee all quality assurance and food safety activities across production lines. • Ensure compliance with BRCGS, FSSC 22000, HACCP, ISO 22000, and GMP standards. • Develop, implement, and maintain HACCP plans and food safety procedures. • Monitor Critical Control Points (CCPs) and ensure adherence to safety protocols. • Plan and lead internal, external, and certification audits. • Handle customer complaints, perform root cause analysis, and implement CAPA. • Establish and manage supplier qualification and audit processes. • Ensure compliance with local regulatory requirements and food safety laws. • Collaborate with production, operations, and management teams to improve product quality and efficiency. • Track, analyze, and report quality KPIs and performance metrics. • Lead and develop the QA team, ensuring high performance and continuous growth. • Implement and utilize ERP systems (e.g., Odoo) for quality management and reporting. Requirements • Bachelor’s degree in Food Science, Agricultural Sciences, or a related field. • Minimum 7–10 years of experience in Quality Assurance within the food industry. • Proven experience in leading QA teams and managing multiple production lines. • Strong expertise in: • BRCGS (Issue 8 & 9) • FSSC 22000 (V6) • HACCP • ISO 22000 • Experience in audit management and certification processes. • Strong knowledge of food safety",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
    "id": "productionplannerevapharma",
    "title": "Production Planner",
    "org": "Eva Pharma",
@@ -940,42 +670,6 @@
    "apply_email": "",
    "snippet": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we provide a dynamic and supportive work environment that encourages innovation and professional growth. Job Summary: We are looking for skilled production Planner to Support the execution of weekly production plans by en",
    "details": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we provide a dynamic and supportive work environment that encourages innovation and professional growth. Job Summary: We are looking for skilled production Planner to Support the execution of weekly production plans by ensuring alignment between demand, production capacity, and material availability. Key responsibilities: Support production planning activities and maintain the Master Production Schedule (MPS). Conduct capacity analysis and support scenario planning to optimize production resources. Coordinate with Supply Chain to ensure timely material availability. Monitor and analyze key planning KPIs, including Plan Adherence, OTIF, and Capacity Utilization. Collaborate closely with Production, QA/QC, Warehouse, Engineering, and Supply Chain teams to ensure smooth production execution. Identify planning gaps and support corrective actions to improve production efficiency. Bachelor's Degree in Pharmacy. 0–2 years of experience in Production Planning, Production, or Quality Assurance within the pharmaceutical industry. Advanced Microsoft Excel skills and strong ERP knowledge; Oracle experience is preferred. Strong understanding of production processes, capacity planning, and material availability. Approval from the Direct Manager is required for internal candidates.",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
-   "id": "groupdirectorofqualityassurancecomplianceonhire",
-   "title": "Group Director of Quality Assurance & Compliance",
-   "org": "On-Hire",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/69whVGns2YLRUEXvP8cEV7/group-director-of-quality-assurance-%26-compliance-in-cairo-at-on-hire",
-   "location": "Cairo, Cairo Governorate, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 49,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo",
-    "Senior level",
-    "Asks 7+ years"
-   ],
-   "areas": [
-    "Quality",
-    "Supply & procurement"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 12,
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Full-time On-site. A leading company in the beauty and personal care industry is seeking an experienced Director of Quality Assurance & Compliance to lead quality management, regulatory compliance, and product safety across its operations. The ideal candidate will ensure that all products meet applicable quality standards, regulatory requirements, and consumer safety expectations while driving continuous improvement ",
-   "details": "Full-time On-site. A leading company in the beauty and personal care industry is seeking an experienced Director of Quality Assurance & Compliance to lead quality management, regulatory compliance, and product safety across its operations. The ideal candidate will ensure that all products meet applicable quality standards, regulatory requirements, and consumer safety expectations while driving continuous improvement across manufacturing and supply chain processes. ROLE PURPOSE: The role will be responsible for building one quality governance system across all manufacturing sites, strengthening GMP compliance, improving audit readiness, and creating a strong quality culture across the organization. The role should operate independently from Operations and Plant Management, with direct access to the CEO / Executive Management when required. KEY RESPONSIBILITIES: 1. GROUP QUALITY GOVERNANCE - Establish one unified Group Quality Management System. - Define Group quality policies, standards and minimum requirements. - Ensure consistent implementation across all manufacturing sites. - Standardize quality governance across Cosmetics, Aerosols, Nutrition and Packaging operations where applicable. 2. GMP & COMPLIANCE - Lead GMP compliance across all manufacturing sites. - Ensure compliance with ISO 22716 and other applicable quality standards. - Conduct regular internal quality and GMP audits. - Identify systemic quality risks before they become customer or regulatory issues. - Maintain continuous audit readiness. 3. CAPA, DEVIATION & CHANGE CONTROL Build and govern Group-level systems for: - Deviations - CAPA - Change Control - OOS / OOT - Root Cause Analysis - Quality Risk Management Ensure corrective actions address the root cause and are not closed only as documentation. 4. ",
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
@@ -1094,9 +788,10 @@
   "productionplannerevapharma": "2026-12-13T22:00:35Z",
   "groupdirectorofqualityassurancecomplianceonhire": "2026-12-13T22:00:35Z",
   "pspteleeducatorlimitlesscare": "2026-12-13T22:00:35Z",
-  "omnichannelengagementspecialistevapharma": "2026-12-13T22:00:35Z"
+  "omnichannelengagementspecialistevapharma": "2026-12-13T22:00:35Z",
+  "medicalapprovallimitlesscare": "2026-12-13T22:12:29Z"
  },
- "quote_index": 12,
+ "quote_index": 13,
  "links": {
   "57357": {
    "state": "unknown",
@@ -1203,6 +898,26 @@
    "code": 200,
    "fails": 0
   },
+  "globemed": {
+   "state": "ok",
+   "code": 200,
+   "fails": 0
+  },
+  "limitless-care": {
+   "state": "ok",
+   "code": 200,
+   "fails": 0
+  },
+  "allianz-eg": {
+   "state": "ok",
+   "code": 200,
+   "fails": 0
+  },
+  "nextcare": {
+   "state": "ok",
+   "code": 200,
+   "fails": 0
+  },
   "wuzzuf": {
    "state": "unknown",
    "code": 403,
@@ -1235,22 +950,22 @@
   }
  },
  "health": {
+  "Working Nomads": 0,
   "Remotive": 0,
   "Jobicy": 0,
   "RemoteOK": 0,
-  "Working Nomads": 0,
-  "Merck KGaA": 0,
-  "Boehringer Ingelheim": 0,
   "Himalayas": 0,
+  "Boehringer Ingelheim": 0,
+  "Merck KGaA": 0,
+  "Health companies": 0,
   "IOM": 0,
   "Workable": 0,
   "UN Careers": 0,
-  "Health companies": 0,
   "UNDP": 0,
   "ICRC": 0,
   "Impactpool": 0,
-  "UNHCR, WFP": 6,
-  "CROs": 3,
-  "Pharma companies": 3
+  "UNHCR, WFP": 7,
+  "CROs": 4,
+  "Pharma companies": 4
  }
 }
