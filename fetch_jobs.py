@@ -1141,8 +1141,11 @@ def notify(new, total, quote="", updated=""):
         for j in top:
             dl = f" · ⏳ {j['deadline'][:10]}" if j["deadline"] else ""
             where = "🏠 Remote" if j["remote"] else "📍 " + e(j["location"][:40])
-            lines.append(f"<b>{j['score']}</b> · <a href=\"{e(link(j))}\">{e(j['title'][:110])}</a>\n"
+            path = "" if j.get("role", True) else "🧭 "
+            lines.append(f"<b>{j['score']}</b> · {path}<a href=\"{e(link(j))}\">{e(j['title'][:110])}</a>\n"
                          f"   {e(j['org'][:60])} · {where}{dl}")
+        if any(not j.get("role", True) for j in top):
+            lines.append("\n🧭 Different path: not a hospital or technical pharma role, but asks for a pharmacy background")
         if dash:
             lines.append(f"\n📱 <a href=\"{e(dash)}\">Open dashboard</a> ({total} open matches)")
         for chat in [c.strip() for c in chats.split(",") if c.strip()]:
@@ -1160,7 +1163,8 @@ def notify(new, total, quote="", updated=""):
     user, pw, to = os.environ.get("SMTP_USER"), os.environ.get("SMTP_PASSWORD"), os.environ.get("EMAIL_TO")
     if user and pw and to:
         rows = "".join(
-            f"<p><b>{j['score']}</b> &middot; <a href=\"{html.escape(link(j))}\">{html.escape(j['title'])}</a><br>"
+            f"<p><b>{j['score']}</b> &middot; <a href=\"{html.escape(link(j))}\">{html.escape(j['title'])}</a>"
+            f"{'' if j.get('role', True) else ' <i>(different path)</i>'}<br>"
             f"<small>{html.escape(j['org'])} &middot; {'Remote' if j['remote'] else html.escape(j['location'])}"
             f"{' &middot; closes ' + j['deadline'][:10] if j['deadline'] else ''}</small></p>" for j in top)
         if quote:

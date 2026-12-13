@@ -19,6 +19,7 @@
   --bg:#f6f6f3; --surface:#fff; --sunken:#efefea; --ink:#17191c; --soft:#4b5058; --muted:#6c727c;
   --line:#e4e4de; --accent:#0d6b5b; --accent-ink:#fff; --accent-soft:#e0f0ec;
   --strong:#0d6b5b; --good:#2c5f9e; --fair:#6c727c;
+  --path:#6b4fa8; --path-soft:#efe9f8;
   --warn:#94570a; --warn-soft:#fbf0dd; --urgent:#b3261e; --urgent-soft:#fbe9e7;
   --shadow:0 1px 2px rgba(23,25,28,.04); --lift:0 12px 40px rgba(23,25,28,.16);
 }
@@ -27,6 +28,7 @@
   --bg:#101214; --surface:#181b1e; --sunken:#212529; --ink:#eceef0; --soft:#b9bec6; --muted:#8f96a1;
   --line:#2a2e33; --accent:#58cfb4; --accent-ink:#06231d; --accent-soft:#16332d;
   --strong:#58cfb4; --good:#8ab8f0; --fair:#8f96a1;
+  --path:#c3a8f5; --path-soft:#2a2140;
   --warn:#eeb25f; --warn-soft:#342611; --urgent:#f39a91; --urgent-soft:#3a1c19;
   --shadow:none; --lift:0 12px 40px rgba(0,0,0,.5);
 }}
@@ -35,6 +37,7 @@
   --bg:#101214; --surface:#181b1e; --sunken:#212529; --ink:#eceef0; --soft:#b9bec6; --muted:#8f96a1;
   --line:#2a2e33; --accent:#58cfb4; --accent-ink:#06231d; --accent-soft:#16332d;
   --strong:#58cfb4; --good:#8ab8f0; --fair:#8f96a1;
+  --path:#c3a8f5; --path-soft:#2a2140;
   --warn:#eeb25f; --warn-soft:#342611; --urgent:#f39a91; --urgent-soft:#3a1c19;
   --shadow:none; --lift:0 12px 40px rgba(0,0,0,.5);
 }
@@ -102,6 +105,8 @@ main{padding:28px 0 64px;min-width:0}
 .fit{display:inline-flex;align-items:center;gap:6px;color:var(--c)}
 .fit::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
 .isnew{color:var(--accent);background:var(--accent-soft);border-radius:5px;padding:0 6px}
+.path{color:var(--path);background:var(--path-soft);border-radius:5px;padding:0 6px}
+.pathnote{margin:14px 0 0;padding:10px 12px;border-radius:10px;background:var(--path-soft);color:var(--path);font-size:14px;line-height:1.45}
 .state{color:var(--accent)}
 .jt{display:block;font-size:16px;line-height:1.35;font-weight:600;letter-spacing:-.008em;overflow-wrap:anywhere}
 .org{display:block;margin-top:2px;color:var(--soft);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -372,6 +377,7 @@ const REFINE_BASE = [
   ["pharma", "Pharma & CROs", j => j.pharma],
   ["soon", "Closing this week", j => { const d = daysLeft(j.deadline); return d !== null && d <= 7; }],
   ["exp", "Up to 3 years", j => (j.facts || {}).years <= 3],
+  ["path", "Different path", j => !j.role],
   ["flex", "Part-time & freelance", j => ["Part-time", "Freelance", "Consultancy", "Contract"].includes((j.facts || {}).contract)],
   ["new", "New", isNew],
 ];
@@ -420,6 +426,7 @@ function row(j){
       <span class="topline">
         <span class="fit" style="--c:${color}">${label}</span>
         ${isNew(j) ? `<span class="isnew">New</span>` : ""}
+        ${j.role ? "" : `<span class="path">Different path</span>`}
         ${s && s !== "Saved" && s !== HIDDEN ? `<span class="state">${esc(s)}</span>` : ""}
       </span>
       <span class="jt" dir="auto">${esc(j.title)}</span>
@@ -670,6 +677,7 @@ function openDetail(j){
         <span class="fact">${icon(j.remote ? "home" : "pin")}<span dir="auto">${esc(place(j))}</span></span>
         ${closes(j)}
       </div>
+      ${j.role ? "" : `<p class="pathnote"><b>Different path.</b> Not a hospital or technical pharma role, but it asks for a pharmacy background. Worth a look if you're open to something new.</p>`}
       ${keyGrid(j)}
       <div class="p-h">Why it fits</div>
       <ul class="why">

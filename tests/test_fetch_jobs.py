@@ -406,6 +406,15 @@ class DailyRun(Run):
         d = self.run_day({"A": partly})
         self.assertEqual(sorted(j["org"] for j in d["jobs"]), ["X", "Y"])
 
+    def test_different_path_jobs_are_marked_in_alerts(self):
+        self.run_day({"A": lambda: [job("Clinical Pharmacist", "Hospital pharmacy"),
+                                    job("Healthcare Concierge", "Pharmacist with hospital experience.",
+                                        location="Cairo, Egypt", remote=False)]})
+        text = self.texts()[0]
+        self.assertIn("🧭 <a", text)
+        self.assertIn("Different path", text)
+        self.assertEqual(text.count("🧭"), 2)  # the concierge job and the legend
+
     def test_each_alert_gets_a_new_intro(self):
         intros = []
         for n in range(3):

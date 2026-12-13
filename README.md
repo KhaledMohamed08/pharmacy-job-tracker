@@ -41,8 +41,9 @@ To add a pharma company or CRO that uses Workday (its careers address contains `
 ## Using the dashboard
 
 - **Lists:** All jobs, Pharmacy roles, Cairo & Egypt, Remote and My list.
-- **Narrow down:** combine Arabic a plus, UN & NGOs, Pharma & CROs, Closing this week, Up to 3 years, Part-time & freelance and New with a practice area: Hospital & clinical, Insurance & approvals, Drug safety, Regulatory, Medical information, Quality, or Supply & procurement.
+- **Narrow down:** combine Arabic a plus, UN & NGOs, Pharma & CROs, Closing this week, Up to 3 years, Different path, Part-time & freelance and New with a practice area: Hospital & clinical, Insurance & approvals, Drug safety, Regulatory, Medical information, Quality, or Supply & procurement.
 - **Match label:** every job shows Strong, Good or Possible match, based on a score out of 100. Tap a job to see why it fits and any warnings.
+- **Different path:** a purple badge marks jobs that aren't hospital or technical pharma roles but ask for a pharmacy background, such as patient support or healthcare concierge jobs. Telegram marks them with 🧭. Use the Different path filter to see only these.
 - **Key facts:** the qualifications it asks for (PharmD, B.Pharm, pharmacist licence, GCP), experience, contract type and pay appear when the posting states them.
 - **Bookmark:** tap it on a job to save it to My list.
 - **Track this job:** in the job details, mark it Saved, Applied, Interview or Offer, or choose *Not for me* to hide it.
