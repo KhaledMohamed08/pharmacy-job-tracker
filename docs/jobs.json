@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:21:27Z",
+ "updated": "2026-12-13T19:40:47Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -15,7 +15,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 38
+   "count": 37
   },
   "Jobicy": {
    "ok": true,
@@ -25,17 +25,13 @@
    "ok": true,
    "count": 100
   },
-  "Merck KGaA": {
-   "ok": true,
-   "count": 10
-  },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
   },
-  "Health companies": {
+  "Merck KGaA": {
    "ok": true,
-   "count": 1056
+   "count": 10
   },
   "Himalayas": {
    "ok": true,
@@ -47,7 +43,7 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 432
+   "count": 401
   },
   "UNDP": {
    "ok": true,
@@ -57,21 +53,25 @@
    "ok": true,
    "count": 0
   },
-  "CROs": {
-   "ok": false,
-   "error": "IQVIA: HTTPError; Thermo Fisher (PPD): HTTPError; ICON: HTTPError"
-  },
   "UNHCR, WFP": {
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests"
   },
   "Pharma companies": {
    "ok": true,
-   "count": 15
+   "count": 18
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1056
+  },
+  "CROs": {
+   "ok": false,
+   "error": "IQVIA: HTTPError; ICON: HTTPError; Thermo Fisher (PPD): HTTPError"
   },
   "Impactpool": {
    "ok": true,
-   "count": 80
+   "count": 86
   }
  },
  "jobs": [],
@@ -242,17 +242,17 @@
   "Working Nomads": 0,
   "Jobicy": 0,
   "RemoteOK": 0,
-  "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
-  "Health companies": 0,
+  "Merck KGaA": 0,
   "Himalayas": 0,
   "IOM": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "CROs": 2,
-  "UNHCR, WFP": 1,
+  "UNHCR, WFP": 2,
   "Pharma companies": 0,
+  "Health companies": 0,
+  "CROs": 3,
   "Impactpool": 0
  }
 }
