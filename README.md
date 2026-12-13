@@ -31,6 +31,7 @@ It runs for free: GitHub runs the search and hosts the page, and Telegram bots c
 | Ergomed (PrimeVigilance), AbbVie, Veeva | Drug safety, pharma and life-science software jobs |
 | UN Careers, UNHCR, WFP, UNDP, IOM, ICRC | Their own career sites. UNICEF's site blocks automated access, so its jobs come through Impactpool |
 | Impactpool | Jobs from WHO and many other UN agencies and NGOs, searched for pharmacy and medicines roles |
+| Andalusia Hospitals | The hospital group's own job board, with hospitals in Cairo and Alexandria |
 | Workable | Job board used by many Egyptian companies, such as EVA Pharma, searched for jobs in Egypt, including remote ones |
 | Himalayas, Remotive, RemoteOK, Working Nomads, Jobicy | Remote job boards |
 
@@ -54,6 +55,8 @@ Your saved jobs are stored on each device. To copy them, open **Settings and sou
 ### Apply directly
 Open **Apply directly** for Cairo hospitals, medical insurance companies (GlobeMed, Limitless Care, Allianz, NEXtCARE), the Unified Procurement Authority, pharma companies, CROs, UN employers, free certificates (such as Good Clinical Practice) and job alerts. Each one has a tip. Mark each one To do, Started, Applied or Accepted, and add notes. Three weeks after you mark one Applied, it suggests a follow-up.
 
+**Careers page watch:** some employers have no job list the search can read. Their careers pages (GlobeMed Egypt, the Egyptian Drug Authority and Cleopatra Hospitals) are checked every run. When a new line appears, such as a new job title, everyone gets a Telegram message and the card shows what's new. To watch another page, add `"watch": "<careers page address>"` to its entry in `docs/direct.json`. Pages that block automated access, such as 57357 and the Unified Procurement Authority, can't be watched.
+
 The list is in `docs/direct.json`, so places can be added or edited there. The daily run checks these links. If one fails two days in a row, the first Telegram chat (or `ADMIN_CHAT_ID`) gets a message and the card shows a warning. Sites that block automated checks are skipped rather than reported.
 
 ### Apply kit
@@ -61,7 +64,6 @@ Open **Apply kit** and fill in **My details** once: degree, licence, experience,
 
 - **Email your application:** appears when the posting gives an application email. It opens an email that's ready to review, with the CV still to attach.
 - **Write a cover letter:** creates an English or Arabic letter to edit and copy.
-- **Copy a prompt for an AI assistant:** copies the job and your experience, without your email or phone, to paste into an assistant.
 
 **My answers** has starter answers for common interview questions, such as handling a difficult patient or a medication error. Everything in the Apply kit is saved only in that device's browser, not on GitHub. Clearing browser data deletes it, so use **Backup** and keep the code somewhere private.
 

@@ -50,6 +50,7 @@ class Run(unittest.TestCase):
             mock.patch.object(f, "OUT", self.tmp / "jobs.json"),
             mock.patch.object(f, "OUTBOX", self.tmp / "outbox.json"),
             mock.patch.object(f, "check_direct_links", lambda old: ({}, [])),
+            mock.patch.object(f, "watch_pages", lambda old: ({}, [])),
             mock.patch.object(f.time, "sleep", lambda s: None),
             mock.patch.dict(f.PROFILE, {"notify_min_score": 0}),
             mock.patch.dict(os.environ, {"TELEGRAM_BOT_TOKEN": "fake", "TELEGRAM_CHAT_ID": "111,222",
@@ -361,6 +362,69 @@ class WorkdayLimits(unittest.TestCase):
             with self.assertRaises(f.WorkdayBlocked):
                 f.workday_json("https://x.test/jobs")
             self.assertEqual(len(calls), asked)
+
+
+class WatchPages(unittest.TestCase):
+    PLACE = [{"group": "G", "items": [{"id": "x", "name": "X Hospital", "link": "https://x.test/",
+                                        "watch": "https://x.test/careers", "what": "", "tip": ""}]}]
+
+    def run_watch(self, body, old):
+        with mock.patch.object(f, "http", lambda url, **kw: body), \
+             mock.patch.object(pathlib.Path, "read_text", lambda self, **kw: json.dumps(WatchPages.PLACE)), \
+             mock.patch.object(pathlib.Path, "exists", lambda self: True):
+            return f.watch_pages(old)
+
+    def test_first_check_only_remembers_the_page(self):
+        state, changes = self.run_watch("<h2>Careers</h2><a>Accountant</a>", {})
+        self.assertEqual(changes, [])
+        self.assertIn("Accountant", state["x"]["known"])
+
+    def test_a_new_line_is_reported_once(self):
+        state, _ = self.run_watch("<h2>Careers</h2><a>Accountant</a>", {})
+        state, changes = self.run_watch("<h2>Careers</h2><a>Accountant</a><a>Clinical Pharmacist</a>", state)
+        self.assertEqual([new for _, new in changes], [["Clinical Pharmacist"]])
+        self.assertIn("Clinical Pharmacist", f.watch_message(changes))
+        state, changes = self.run_watch("<h2>Careers</h2><a>Clinical Pharmacist</a>", state)
+        self.assertEqual(changes, [])
+        _, changes = self.run_watch("<h2>Careers</h2><a>Accountant</a>", state)
+        self.assertEqual(changes, [])  # came back, but was seen before
+
+    def test_a_redesign_is_not_reported(self):
+        state, _ = self.run_watch("<h2>Careers</h2>", {})
+        body = "".join(f"<p>Brand new section number {i}</p>" for i in range(30))
+        _, changes = self.run_watch(body, state)
+        self.assertEqual(changes, [])
+
+    def test_scripts_and_menus_are_ignored(self):
+        lines = f.page_lines("<nav><a>Home page</a></nav><script>var x = 'Pharmacist';</script><li>Pharmacist</li>")
+        self.assertEqual(lines, ["Pharmacist"])
+
+
+class Andalusia(unittest.TestCase):
+    def test_reads_jobs_and_opens_pharmacy_ones(self):
+        listing = {"data": {"data": [
+            {"title": "Outpatient Pharmacist", "slug": "op", "location": "Egypt", "type": "Full Time",
+             "years_experience": 1, "tags": ["Pharmacy"], "short_description": ""},
+            {"title": "Pharmacy Manager", "slug": "pm", "location": "Cairo", "type": "Full Time",
+             "years_experience": 4, "tags": ["Pharmacy"], "short_description": ""},
+            {"title": "Accountant", "slug": "acc", "location": "Cairo", "years_experience": 2, "tags": ["Finance"]}]}}
+        opened = []
+
+        def fake(url, **kw):
+            if url.endswith("per_page=200"):
+                return listing
+            opened.append(url)
+            return {"data": {"description": "<p>Hospital pharmacy. Dispensing and medication review.</p>",
+                             "experience": "Specialist", "posted_date": "2026-12-01"}}
+        with mock.patch.object(f, "http_json", fake):
+            jobs = f.src_andalusia()
+        self.assertEqual(len(jobs), 3)
+        self.assertEqual(len(opened), 2)
+        op = f.score(jobs[0])
+        self.assertIsNotNone(op)
+        self.assertIn("Check it's in Greater Cairo", op[1])
+        self.assertIsNone(f.score(jobs[1]))  # a manager asking 4 years
+        self.assertIsNone(f.score(jobs[2]))
 
 
 class ApplyEmail(unittest.TestCase):

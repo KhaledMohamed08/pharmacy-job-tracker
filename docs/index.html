@@ -130,6 +130,7 @@ main{padding:28px 0 64px;min-width:0}
 .dgroup:first-child{margin-top:4px}
 .dcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;margin-bottom:10px}
 .dcard.done{opacity:.72}
+.dnew{margin:10px 0 0;padding:9px 11px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font-size:14px;line-height:1.45}
 .dtop{display:flex;align-items:flex-start;gap:10px}
 .dname{flex:1;min-width:0;font-weight:600;font-size:16px;line-height:1.35}
 .dwhat{color:var(--soft);font-size:14px;margin:4px 0 0}
@@ -255,7 +256,6 @@ textarea{width:100%;height:84px;border:1px solid var(--line);border-radius:10px;
   <symbol id="i-case" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3.5 12.5h17"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8l4 4v13H6v-17Z"/><path d="M14 3.5v4h4M9 12.5h6M9 16h6"/></symbol>
-  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c.6 4.4 2.6 6.4 7 7-4.4.6-6.4 2.6-7 7-.6-4.4-2.6-6.4-7-7 4.4-.6 6.4-2.6 7-7Z"/></symbol>
   <symbol id="i-door" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h5v16h-5M4 12h11M11 8l4 4-4 4"/></symbol>
   <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h9M18 7h2M4 17h2M11 17h9"/><circle cx="15.5" cy="7" r="2.5"/><circle cx="8.5" cy="17" r="2.5"/></symbol>
 </defs></svg>
@@ -499,15 +499,18 @@ function dcard(p){
   const link = (data.links || {})[p.id];
   const moved = link && link.fails >= 2
     ? `<p class="dfollow">This link didn't open in our last checks, so it may have moved. If it doesn't work, search for "${esc(p.name)}".</p>` : "";
+  const w = (data.watch || {})[p.id];
+  const fresh = w && w.changed && (Date.now() - new Date(w.changed)) < 14 * 864e5;
+  const news = fresh ? `<p class="dnew" dir="auto"><b>Careers page updated ${ago(w.changed)}.</b> New on the page: ${esc((w.new || []).slice(0, 3).join(" · "))}</p>` : "";
   return `<article class="dcard ${s === "Accepted" ? "done" : ""}" data-place="${esc(p.id)}">
     <div class="dtop"><span class="dname">${esc(p.name)}</span><span class="dstate ${s === "Not started" ? "" : "on"}">${DLABEL[s]}</span></div>
     <p class="dwhat">${esc(p.what)}</p>
     <p class="dtip">Tip: ${esc(p.tip)}</p>
-    ${moved}${follow}
+    ${news}${moved}${follow}
     <div class="dsteps" role="group" aria-label="Progress for ${esc(p.name)}">${DSTEPS.map(x =>
       `<button data-dstep="${x}" aria-pressed="${x === s}">${DLABEL[x]}</button>`).join("")}</div>
     <textarea class="dnote" data-dnote placeholder="Notes, such as your username or the date you applied" aria-label="Notes">${esc(st.note)}</textarea>
-    <div class="dactions"><a class="btn primary" href="${esc(p.link)}" target="_blank" rel="noopener">Open site ${icon("out", 16)}</a></div>
+    <div class="dactions"><a class="btn primary" href="${esc(fresh ? p.watch : p.link)}" target="_blank" rel="noopener">${fresh ? "Open careers page" : "Open site"} ${icon("out", 16)}</a></div>
   </article>`;
 }
 
@@ -599,21 +602,6 @@ Kind regards,
 ${P("name", "Your name")}${kit.profile.phone ? "\n" + kit.profile.phone : ""}`;
   return {subject, body};
 }
-function aiPrompt(j){
-  return `Please write a short, warm and professional cover letter for the job below. Use only the facts I give you and don't invent any experience. Keep it under 200 words.
-
-Job title: ${j.title}
-Organization: ${j.org}
-Job description: ${j.details || j.snippet}
-
-About me:
-Degree: ${P("degree", "your degree")}
-Licence: ${P("license", "your licence and registration")}
-Experience: ${P("years", "your years of experience")}
-Best experience: ${P("highlights", "your best experience")}
-Areas I want to work in: ${P("areas", "the areas you want to work in")}
-Skills and certificates: ${P("skills", "your skills and certificates")}`;
-}
 async function copy(text, btn, done = "Copied"){
   try { await navigator.clipboard.writeText(text); } catch {
     const t = document.createElement("textarea"); t.value = text; btn.closest("dialog").append(t); t.select(); document.execCommand("copy"); t.remove();
@@ -630,7 +618,6 @@ function applyKit(j){
     ${m ? `<a class="btn main" href="${esc(mail)}">${icon("mail", 17)}<span>Email your application<small dir="auto">To ${esc(j.apply_email)}, from the posting</small></span></a>
     <a class="btn" href="${esc(gmail)}" target="_blank" rel="noopener">${icon("mail", 17)}Open the email in Gmail</a>` : ""}
     <button class="btn" data-letter>${icon("doc", 17)}Write a cover letter</button>
-    <button class="btn" data-prompt>${icon("spark", 17)}Copy a prompt for an AI assistant</button>
   </div>
   ${m ? `<p class="tip">Attach your CV before sending. Be careful with any employer that asks you to pay a fee.</p>` : ""}`;
 }
@@ -771,8 +758,6 @@ $("detail").addEventListener("click", async e => {
     if (s === HIDDEN && status(j) === HIDDEN) d.close(); else openDetail(j);
   }
   if (e.target.closest("[data-letter]")) openLetter(j);
-  const pr = e.target.closest("[data-prompt]");
-  if (pr) copy(aiPrompt(j), pr, "Copied. Paste it into your AI assistant");
   const sh = e.target.closest("[data-share]");
   if (sh) {
     const text = `${j.title} at ${j.org}`;

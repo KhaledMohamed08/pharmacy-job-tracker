@@ -14,7 +14,8 @@
         "name": "Cleopatra Hospitals Group",
         "link": "https://cleopatrahospitals.com/",
         "what": "Group of private hospitals in Cairo and Giza.",
-        "tip": "Apply for clinical or inpatient pharmacist roles and mention your hospital systems experience."
+        "tip": "Apply for clinical or inpatient pharmacist roles and mention your hospital systems experience.",
+        "watch": "https://cleopatrahospitals.com/en/careers"
       },
       {
         "id": "alameda",
@@ -26,8 +27,8 @@
       {
         "id": "andalusia",
         "name": "Andalusia Hospitals",
-        "link": "https://andalusiagroup.net/",
-        "what": "Private hospital group with hospitals in Cairo.",
+        "link": "https://people.andalusiagroup.net/open-vacancies",
+        "what": "Private hospital group with hospitals in Cairo and Alexandria. The daily search already checks its job board.",
         "tip": "Check which of its hospitals are in Greater Cairo before applying."
       }
     ]
@@ -178,8 +179,9 @@
         "id": "globemed",
         "name": "GlobeMed Egypt",
         "link": "https://www.globemedegypt.com/en",
-        "what": "Manages medical insurance for many companies in Egypt. Its approvals team reviews hospital and medicine requests, and often hires pharmacists.",
-        "tip": "Apply for medical approvals or claims roles and mention the hospital medicines and formulary work you did."
+        "what": "Manages medical insurance for many companies in Egypt. Its approvals team reviews hospital and medicine requests, and often hires pharmacists. Its careers page is checked for new jobs every run.",
+        "tip": "Apply for medical approvals or claims roles and mention the hospital medicines and formulary work you did.",
+        "watch": "https://www.globemedegypt.com/en/careers"
       },
       {
         "id": "limitless-care",
@@ -251,8 +253,9 @@
         "id": "eda",
         "name": "Egyptian Drug Authority",
         "link": "https://www.edaegypt.gov.eg/",
-        "what": "Egypt's medicines regulator. It posts its own vacancies and the regulatory rules companies follow.",
-        "tip": "Reading the registration rules here helps in regulatory affairs interviews."
+        "what": "Egypt's medicines regulator. It posts its own vacancies and the regulatory rules companies follow. Its jobs page is checked for new vacancies every run.",
+        "tip": "Reading the registration rules here helps in regulatory affairs interviews.",
+        "watch": "https://www.edaegypt.gov.eg/ar/%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9/%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81/"
       }
     ]
   }

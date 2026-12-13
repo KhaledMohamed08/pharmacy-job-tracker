@@ -118,7 +118,7 @@
     "veterinar", "software", "\\bdeveloper\\b", "machine operator", "accountant", "legal counsel",
     "\\bqa (engineer|tester|analyst|automation|lead)", "\\btest(er|ers|ing)\\b", "\\bsdet\\b", "\\bai\\b",
     "\\b(backend|back[- ]end|frontend|front[- ]end|full[- ]?stack|forward[- ]deployed|devops|data|ml|platform|product) engineer",
-    "\\bproduct manager\\b", "executive assistant", "personal assistant", "\\bsecretary\\b"
+    "\\bproduct manager\\b", "(call|contact) cent(er|re)", "executive assistant", "personal assistant", "\\bsecretary\\b"
   ],
 
   "min_score": 45,

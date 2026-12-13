@@ -509,6 +509,27 @@ def src_health_companies():
     return out
 
 
+def src_andalusia():
+    """Andalusia Hospitals' own job board: one list with every open job, then details for likely ones."""
+    api = "https://admin.people.andalusiagroup.net/api/vacancies"
+    out = []
+    for v in http_json(api + "?per_page=200")["data"]["data"]:
+        title, loc = v.get("title", ""), v.get("location", "")
+        tags = " ".join(v.get("tags") or [])
+        text, level = f"{v.get('short_description') or ''} {tags}", ""
+        if ROLE_TITLE.search(title) or COND_ROLE.search(title) or re.search(r"pharmac", tags, re.I):
+            d = http_json(f"{api}/{v['slug']}").get("data", {})
+            text = f"{d.get('description', '')} {tags}"
+            level = d.get("experience") or ""  # its posting dates are left out: jobs stay open for months
+        years = v.get("years_experience")
+        if years:
+            text += f" {years} years of experience."
+        out.append(job("Andalusia Hospitals", "Andalusia Hospitals", title,
+                       f"https://people.andalusiagroup.net/open-vacancies/{v['slug']}", location=loc, text=text,
+                       level=f"{level} {v.get('type') or ''}".strip()))
+    return out
+
+
 WORKABLE_SEARCHES = ["pharmacist", "pharmacy", "pharmaceutical", "pharmacovigilance", "drug safety",
                      "regulatory affairs", "medical information", "quality control", "quality assurance",
                      "supply chain", "procurement", "medical", "clinical",
@@ -607,7 +628,7 @@ SOURCES = {
     "Boehringer Ingelheim": src_boehringer, "Merck KGaA": src_merck_kgaa,
     "Health companies": src_health_companies, "Himalayas": src_himalayas, "Remotive": src_remotive,
     "RemoteOK": src_remoteok, "Working Nomads": src_workingnomads, "Jobicy": src_jobicy,
-    "Workable": src_workable,
+    "Workable": src_workable, "Andalusia Hospitals": src_andalusia,
 }
 
 
@@ -894,7 +915,7 @@ def main():
     WORKDAY_BLOCKED[0] = 0
     for turn, source in (("pharma", "Pharma companies"), ("cros", "CROs")):
         WORKDAY_TURN[turn].clear() if source in SOURCES else WORKDAY_TURN[turn].set()
-    previous, seen, quote_index, old_links, old_health = {}, {}, 0, {}, {}
+    previous, seen, quote_index, old_links, old_health, old_watch = {}, {}, 0, {}, {}, {}
     if OUT.exists():
         try:
             old_data = json.loads(OUT.read_text(encoding="utf-8"))
@@ -902,6 +923,7 @@ def main():
             seen = old_data.get("seen", {})
             quote_index = old_data.get("quote_index", 0)
             old_links = old_data.get("links", {})
+            old_watch = old_data.get("watch", {})
             old_health = old_data.get("health", {})
         except Exception:
             pass
@@ -972,21 +994,25 @@ def main():
     alerts = [j for j in new if j["score"] >= PROFILE["notify_min_score"]]
     quote = next_quote(quote_index) if alerts else ""
     links, broken_now = check_direct_links(old_links)
+    watch, page_changes = watch_pages(old_watch)
+    watch_text = watch_message(page_changes)
     health, problems, recovered = source_health(status, old_health)
     admin = "\n\n".join(m for m in (sources_message(problems, recovered, len(ordered)),
                                      broken_links_message(broken_now)) if m)
     OUT.write_text(json.dumps({"updated": iso(NOW), "areas": list(AREAS), "sources": status, "jobs": ordered, "seen": seen,
-                               "quote_index": quote_index + bool(alerts), "links": links,
+                               "quote_index": quote_index + bool(alerts), "links": links, "watch": watch,
                                "health": health},
                               ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"\n{len(raw)} fetched -> {len(ordered)} matches ({len(new)} new) -> {OUT}", file=sys.stderr)
     if os.environ.get("DEFER_NOTIFY"):
         # The workflow sends these after the website has the new list (see send_outbox).
-        if alerts or admin:
+        if alerts or admin or watch_text:
             OUTBOX.write_text(json.dumps({"alerts": alerts, "total": len(ordered), "quote": quote,
-                                          "updated": iso(NOW), "admin": admin}, ensure_ascii=False), encoding="utf-8")
+                                          "updated": iso(NOW), "admin": admin, "watch": watch_text},
+                                         ensure_ascii=False), encoding="utf-8")
     else:
         notify(alerts, len(ordered), quote, iso(NOW))
+        send_all(watch_text)
         admin_message(admin)
 
 
@@ -1059,6 +1085,87 @@ def check_direct_links(old):
     return links, broken_now
 
 
+WATCH_KEEP = 400   # lines remembered per page, so text that comes and goes isn't news twice
+WATCH_MAX_NEW = 15  # more new lines than this means the site was redesigned, not a new job
+
+
+def page_lines(body):
+    """The page's visible text, one line per heading, link, paragraph or list item."""
+    b = re.sub(r"<(script|style|noscript|svg|nav|header|footer|select|form)\b[^>]*>.*?</\1>", " ", body,
+               flags=re.S | re.I)
+    b = re.sub(r"<br\s*/?>|</(p|li|h[1-6]|a|div|td|tr|option|span|button)>", "\n", b, flags=re.I)
+    b = html.unescape(re.sub(r"<[^>]+>", " ", b))
+    out = []
+    for line in b.splitlines():
+        line = re.sub(r"\s+", " ", line).strip()
+        if 4 <= len(line) <= 140 and re.search(r"[A-Za-z\u0600-\u06FF]{3}", line) and line not in out:
+            out.append(line)
+    return out
+
+
+def watch_pages(old):
+    """Careers pages without a readable job list: report lines that weren't on the page before."""
+    path = ROOT / "docs" / "direct.json"
+    places = [p for g in json.loads(path.read_text(encoding="utf-8")) for p in g["items"] if p.get("watch")] \
+        if path.exists() else []
+
+    def read(p):
+        try:
+            return page_lines(http(p["watch"], headers={"Accept": "text/html"}, timeout=30, retries=1))
+        except Exception as e:
+            print(f"Watch {p['id']}: {type(e).__name__}", file=sys.stderr)
+            return None
+    with cf.ThreadPoolExecutor(max_workers=4) as ex:
+        pages = list(ex.map(read, places))
+    state, changes = {}, []
+    for p, lines in zip(places, pages):
+        prev = old.get(p["id"], {})
+        if not lines:
+            if prev:
+                state[p["id"]] = prev
+            continue
+        known = prev.get("known")
+        new = [l for l in lines if l not in set(known)] if known else []
+        if new and len(new) <= WATCH_MAX_NEW:
+            changes.append((p, new))
+        state[p["id"]] = {
+            "known": (lines + [k for k in (known or []) if k not in lines])[:WATCH_KEEP],
+            "changed": iso(NOW) if new and len(new) <= WATCH_MAX_NEW else prev.get("changed"),
+            "new": new[:8] if new and len(new) <= WATCH_MAX_NEW else prev.get("new", []),
+        }
+    print(f"Watched pages: {len(places)}, changed: {len(changes)}", file=sys.stderr)
+    return state, changes
+
+
+def watch_message(changes):
+    if not changes:
+        return ""
+    e = html.escape
+    lines = ["<b>👀 Careers page updated</b>",
+             "These pages can't be searched for jobs, so they're checked for anything new:\n"]
+    for p, new in changes:
+        lines.append(f"<a href=\"{e(p['watch'])}\">{e(p['name'])}</a>")
+        lines += [f"   • {e(l[:100])}" for l in new[:5]]
+    lines.append("\nOpen the page to see what's new.")
+    return "\n".join(lines)
+
+
+def send_all(text):
+    """A message for everyone in TELEGRAM_CHAT_ID."""
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    if not (text and token):
+        return
+    for chat in [c.strip() for c in os.environ.get("TELEGRAM_CHAT_ID", "").split(",") if c.strip()]:
+        try:
+            req = urllib.request.Request(
+                f"https://api.telegram.org/bot{token}/sendMessage",
+                data=urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
+                                             "disable_web_page_preview": "true"}).encode())
+            urllib.request.urlopen(req, timeout=20).read()
+        except Exception as ex:
+            print(f"Telegram failed: {type(ex).__name__}", file=sys.stderr)
+
+
 def broken_links_message(broken):
     if not broken:
         return ""
@@ -1110,6 +1217,7 @@ def send_outbox():
         if dash:
             print("Dashboard still updating, sending anyway", file=sys.stderr)
     notify(box["alerts"], box["total"], box["quote"], box["updated"])
+    send_all(box.get("watch", ""))
     admin_message(box.get("admin", ""))
 
 
