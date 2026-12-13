@@ -9,14 +9,16 @@ Once a day it checks **pharma companies**, **clinical research companies (CROs)*
 
 **What it looks for, in order of priority:**
 
-1. Hospital and clinical pharmacist jobs
+1. Hospital and clinical pharmacist jobs, and medical insurance approval jobs (medical approvals, pre-authorization and claims review)
 2. Office-based or remote jobs at pharma companies, CROs and NGOs: pharmacovigilance and drug safety, regulatory affairs, medical information, quality (QA/QC), and supply chain and procurement
 
 **Where:** on-site and hybrid jobs only in Greater Cairo (Cairo, Giza, New Cairo, 6th of October, Sheikh Zayed, Nasr City, Maadi and nearby). Jobs in other Egyptian cities are hidden. Remote jobs from anywhere appear only if they're open to applicants in Egypt. A job that says "Egypt" without a city shows a warning to check it's in Greater Cairo.
 
 **Always hidden:** retail and community pharmacy (chains and independents), medical reps and other field, sales or travel-based roles, commercial roles (marketing, market access, brand, business development, medical science liaison, customer experience), pharmacy technician and assistant roles, and jobs that need a licence from another country (DHA, DOH, SCFHS, Prometric, US, UK and others).
 
-**Scoring:** Arabic as a plus raises the score. Asking for 5 or more years of experience, senior roles and native-level English writing (such as medical writing) lower it, but those jobs aren't hidden.
+**Experience:** jobs asking for more than 3 years of experience, and senior roles (Senior, Head, Manager, Director, Lead, UN P3 and above), are hidden. Change the limit with `max_years` in `profile.json`.
+
+**Scoring:** Arabic as a plus raises the score. Native-level English writing (such as medical writing) lowers it.
 
 It runs for free: GitHub runs the search and hosts the page, and Telegram bots cost nothing.
 
@@ -39,7 +41,7 @@ To add a pharma company or CRO that uses Workday (its careers address contains `
 ## Using the dashboard
 
 - **Lists:** All jobs, Pharmacy roles, Cairo & Egypt, Remote and My list.
-- **Narrow down:** combine Arabic a plus, UN & NGOs, Pharma & CROs, Closing this week, Up to 3 years, Part-time & freelance and New with a practice area: Hospital & clinical, Drug safety, Regulatory, Medical information, Quality, or Supply & procurement.
+- **Narrow down:** combine Arabic a plus, UN & NGOs, Pharma & CROs, Closing this week, Up to 3 years, Part-time & freelance and New with a practice area: Hospital & clinical, Insurance & approvals, Drug safety, Regulatory, Medical information, Quality, or Supply & procurement.
 - **Match label:** every job shows Strong, Good or Possible match, based on a score out of 100. Tap a job to see why it fits and any warnings.
 - **Key facts:** the qualifications it asks for (PharmD, B.Pharm, pharmacist licence, GCP), experience, contract type and pay appear when the posting states them.
 - **Bookmark:** tap it on a job to save it to My list.
@@ -49,7 +51,7 @@ To add a pharma company or CRO that uses Workday (its careers address contains `
 Your saved jobs are stored on each device. To copy them, open **Settings and sources**, tap **Copy code**, send the code to the other phone, paste it there and tap **Import code**.
 
 ### Apply directly
-Open **Apply directly** for Cairo hospitals, the Unified Procurement Authority, pharma companies, CROs, UN employers, free certificates (such as Good Clinical Practice) and job alerts. Each one has a tip. Mark each one To do, Started, Applied or Accepted, and add notes. Three weeks after you mark one Applied, it suggests a follow-up.
+Open **Apply directly** for Cairo hospitals, medical insurance companies (GlobeMed, Limitless Care, Allianz, NEXtCARE), the Unified Procurement Authority, pharma companies, CROs, UN employers, free certificates (such as Good Clinical Practice) and job alerts. Each one has a tip. Mark each one To do, Started, Applied or Accepted, and add notes. Three weeks after you mark one Applied, it suggests a follow-up.
 
 The list is in `docs/direct.json`, so places can be added or edited there. The daily run checks these links. If one fails two days in a row, the first Telegram chat (or `ADMIN_CHAT_ID`) gets a message and the card shows a warning. Sites that block automated checks are skipped rather than reported.
 
@@ -121,6 +123,7 @@ Edit `profile.json`:
 - `areas`: practice areas and how much each one is worth. Their names become the dashboard filters
 - `hide_titles`, `hide_orgs`, `hide_locations`, `hide_text`: jobs that are always hidden, such as retail, sales, commercial, technician, travel and foreign-licence jobs
 - `arabic_patterns`, `native_english_patterns`, `other_languages`: language bonuses and penalties
+- `max_years`, `senior_patterns`: the most experience a job may ask for, and senior titles that are hidden
 - `exclude_title_or_company`, `exclude_description`, `not_suitable_titles`: other jobs that get filtered out
 
 ### Change the message intros

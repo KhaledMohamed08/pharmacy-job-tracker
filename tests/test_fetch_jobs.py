@@ -176,18 +176,31 @@ class Scoring(unittest.TestCase):
         self.assertFalse(self.keeps(job("Legal Counsel - Egypt", "regulatory and hospital customers",
                                         location="Cairo, Egypt", remote=False, pharma=True)))
 
-    def test_long_experience_is_kept_but_scored_lower(self):
-        base = f.score(job("Regulatory Affairs Specialist", "Drug registration. 3 years of experience",
-                           location="Cairo", remote=False))[0]
-        scores = []
-        for years in (5, 8):
+    def test_jobs_asking_more_than_three_years_are_hidden(self):
+        for years, kept in ((2, True), (3, True), ("2-4", True), (4, False), (5, False), (8, False)):
             with self.subTest(years=years):
-                long = f.score(job("Regulatory Affairs Specialist", f"Drug registration. {years} years of experience",
-                                   location="Cairo", remote=False))
-                self.assertIsNotNone(long)
-                self.assertLess(long[0], base)
-                scores.append(long[0])
-        self.assertLess(scores[1], scores[0])  # 7+ years is lowered more than 5+
+                r = f.score(job("Regulatory Affairs Specialist", f"Drug registration. {years} years of experience",
+                                location="Cairo", remote=False))
+                self.assertEqual(r is not None, kept)
+
+    def test_senior_titles_are_hidden(self):
+        for t in ("Senior Drug Safety Specialist", "Quality Control Section Head", "Regulatory Affairs Manager",
+                  "Procurement Officer, P3", "Head of Pharmacy"):
+            with self.subTest(title=t):
+                self.assertIsNone(f.score(job(t, "Pharmacist. Medicines.", location="Cairo", remote=False)))
+        self.assertIsNotNone(f.score(job("Quality Assurance Supervisor", "Pharmacist. GMP.", location="Cairo",
+                                         remote=False)))
+
+    def test_insurance_approval_roles_count(self):
+        r = f.score(job("Medical Approval Specialist", "Bachelor of Pharmacy. Review pre-authorization requests "
+                        "for medical insurance members.", location="Cairo, Egypt", remote=False))
+        self.assertIsNotNone(r)
+        self.assertIn("Pharmacy role", r[1])
+        self.assertIn("Insurance & approvals", r[2])
+        self.assertIsNotNone(f.score(job("Claims Reviewer", "Pharmacist to review medical insurance claims.",
+                                         location="Cairo, Egypt", remote=False)))
+        self.assertIsNone(f.score(job("Claims Reviewer", "Car insurance claims.", location="Cairo, Egypt",
+                                      remote=False)))
 
     def test_arabic_raises_and_native_english_lowers_the_score(self):
         base = f.score(job("Medical Information Pharmacist", "Hospital background"))[0]

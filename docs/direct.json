@@ -172,6 +172,39 @@
     ]
   },
   {
+    "group": "Medical insurance and approvals",
+    "items": [
+      {
+        "id": "globemed",
+        "name": "GlobeMed Egypt",
+        "link": "https://www.globemedegypt.com/en",
+        "what": "Manages medical insurance for many companies in Egypt. Its approvals team reviews hospital and medicine requests, and often hires pharmacists.",
+        "tip": "Apply for medical approvals or claims roles and mention the hospital medicines and formulary work you did."
+      },
+      {
+        "id": "limitless-care",
+        "name": "Limitless Care",
+        "link": "https://www.limitlesscare.com/",
+        "what": "Egyptian healthcare and insurance services company in Cairo. It posts Medical Approval jobs, which the daily search already checks through Workable.",
+        "tip": "Medical approval jobs suit hospital pharmacists: you check that requested medicines and procedures match the patient's cover."
+      },
+      {
+        "id": "allianz-eg",
+        "name": "Allianz Egypt",
+        "link": "https://www.allianz.com.eg/",
+        "what": "Large insurer in Egypt with a medical insurance business.",
+        "tip": "Look for medical claims, approvals and provider network roles, and follow its LinkedIn page for openings."
+      },
+      {
+        "id": "nextcare",
+        "name": "NEXtCARE",
+        "link": "https://www.nextcarehealth.com/",
+        "what": "Regional company that runs medical insurance claims and approvals for insurers.",
+        "tip": "Check its careers page for Egypt roles, and confirm they are in Greater Cairo before applying."
+      }
+    ]
+  },
+  {
     "group": "Job alerts in Egypt",
     "items": [
       {
@@ -179,7 +212,7 @@
         "name": "Wuzzuf job alerts",
         "link": "https://wuzzuf.net/",
         "what": "Egypt's main job site. It blocks this tool, so its own alerts fill the gap.",
-        "tip": "Create free alerts for \"clinical pharmacist\", \"pharmacovigilance\" and \"صيدلي إكلينيكي\" in Cairo and Giza."
+        "tip": "Create free alerts for \"clinical pharmacist\", \"pharmacovigilance\", \"medical approvals\" and \"صيدلي إكلينيكي\" in Cairo and Giza."
       },
       {
         "id": "bayt",
@@ -193,7 +226,7 @@
         "name": "LinkedIn job alerts",
         "link": "https://www.linkedin.com/jobs/",
         "what": "Pharma companies and CROs in Egypt post many jobs here first.",
-        "tip": "Set alerts for \"clinical pharmacist Cairo\", \"pharmacovigilance Egypt\" and \"regulatory affairs Egypt\"."
+        "tip": "Set alerts for \"clinical pharmacist Cairo\", \"pharmacovigilance Egypt\", \"regulatory affairs Egypt\" and \"medical approvals pharmacist Cairo\"."
       },
       {
         "id": "forasna",

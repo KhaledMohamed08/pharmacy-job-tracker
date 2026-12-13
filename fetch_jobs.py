@@ -511,7 +511,8 @@ def src_health_companies():
 
 WORKABLE_SEARCHES = ["pharmacist", "pharmacy", "pharmaceutical", "pharmacovigilance", "drug safety",
                      "regulatory affairs", "medical information", "quality control", "quality assurance",
-                     "supply chain", "procurement", "medical", "clinical"]
+                     "supply chain", "procurement", "medical", "clinical",
+                     "medical approval", "approvals", "medical insurance", "claims"]
 
 
 def src_workable():
@@ -530,8 +531,8 @@ def src_workable():
                 loc = ", ".join(x for x in (l.get("city"), l.get("subregion"), l.get("countryName")) if x)
                 kind = (j.get("employmentType") or "").strip()
                 where = {"remote": "Remote", "hybrid": "Hybrid", "on_site": "On-site"}.get(j.get("workplace"), "")
-                text = " ".join(x for x in (f"{kind} {where}.", j.get("description"), j.get("requirementsSection"),
-                                            j.get("benefitsSection")) if x)
+                # Benefits are left out: "medical insurance" there is a perk, not the job.
+                text = " ".join(x for x in (f"{kind} {where}.", j.get("description"), j.get("requirementsSection")) if x)
                 out.append(job("Workable", (j.get("company") or {}).get("title"), j.get("title"), j.get("url"),
                                location=loc, text=text, remote=j.get("workplace") == "remote", level=kind))
             token = d.get("nextPageToken")
@@ -827,16 +828,12 @@ def score(j):
         s += 10
     elif j["pharma"]:
         s += 5
+    # Too senior: the candidate has about 3 years, so these are hidden, not just scored lower.
     if SENIOR.search(title) or SENIOR.search(j["level"]):
-        s -= 15
-        reasons.append("Senior level")
+        return None
     years = key_facts(j).get("years", 0)
-    if years >= 7:
-        s -= 20
-        reasons.append("Asks 7+ years")
-    elif years >= 5:
-        s -= 12
-        reasons.append("Asks 5+ years")
+    if years > PROFILE.get("max_years", 99):
+        return None
     if re.search(r"\bintern\b|\binternship", title, re.I):
         reasons.append("Internships are usually for students")
 
