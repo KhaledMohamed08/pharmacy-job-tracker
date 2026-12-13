@@ -36,6 +36,6 @@ echo "Saved to GitHub."
 for id in ${IDS//,/ }; do
   curl -fsS -o /dev/null "https://api.telegram.org/bot${TOKEN}/sendMessage" \
     --data-urlencode "chat_id=${id}" \
-    --data-urlencode "text=✅ Pharmacy Job Tracker is connected. New pharmacy job matches will arrive here every morning.
+    --data-urlencode "text=✅ Pharmacy Job Tracker is connected. The search runs three times a day, and new pharmacy job matches arrive here when it finds them.
 📱 Dashboard: https://khaledmohamed08.github.io/pharmacy-job-tracker/" && echo "Test message sent to ${id}"
 done
