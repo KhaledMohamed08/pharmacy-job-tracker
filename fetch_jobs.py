@@ -191,11 +191,18 @@ WORKDAY_GAP = float(os.environ.get("WORKDAY_GAP", 2.5))
 WORKDAY_WAITS = (10, 25, 45)
 # Pharma companies go first, as they find nearly all matches; then CROs, then UN agencies.
 WORKDAY_TURN = {"pharma": threading.Event(), "cros": threading.Event()}
+WORKDAY_BLOCKED = [0]  # requests refused even after waiting; at 2, Workday has blocked this server
 FAILED_ORGS = set()  # companies that failed in a source that otherwise worked: keep their old jobs
+
+
+class WorkdayBlocked(RuntimeError):
+    pass
 
 
 def workday_json(url, data=None, timeout=60):
     with WORKDAY_LOCK:
+        if WORKDAY_BLOCKED[0] >= 2:
+            raise WorkdayBlocked("Workday refused this server (the next run uses another one)")
         for attempt, wait in enumerate(WORKDAY_WAITS + (None,)):
             pause = WORKDAY_LAST[0] + WORKDAY_GAP - time.time()
             if pause > 0:
@@ -203,6 +210,10 @@ def workday_json(url, data=None, timeout=60):
             try:
                 return http_json(url, data=data, timeout=timeout, retries=1)
             except urllib.error.HTTPError as e:
+                if e.code == 429 and wait is None:
+                    WORKDAY_BLOCKED[0] += 1
+                    if WORKDAY_BLOCKED[0] >= 2:
+                        raise WorkdayBlocked("Workday refused this server (the next run uses another one)")
                 if e.code not in (429, 502, 503, 504) or wait is None:
                     raise
                 after = e.headers.get("Retry-After", "") if e.headers else ""
@@ -216,6 +227,8 @@ def workday_json(url, data=None, timeout=60):
 
 
 def error_name(e):
+    if isinstance(e, WorkdayBlocked):
+        return str(e)
     return f"HTTP {e.code}" if isinstance(e, urllib.error.HTTPError) else type(e).__name__
 
 
@@ -239,7 +252,7 @@ def workday_job(org, api, site, p, intl, pharma=False):
         text = info.get("jobDescription", "")
         loc = info.get("location", loc)
         deadline = info.get("endDate")
-    except OutOfTime:
+    except (OutOfTime, WorkdayBlocked):
         raise
     except Exception:
         pass
@@ -300,6 +313,8 @@ def workday_search(companies, searches):
             try:
                 out += f.result()
             except Exception as e:
+                if isinstance(e, WorkdayBlocked):
+                    raise
                 failed.append(f"{futs[f]}: {error_name(e)}")
                 FAILED_ORGS.add(futs[f])
     if len(failed) == len(companies):
@@ -847,6 +862,7 @@ def merge_duplicates(ordered):
 def main():
     DEADLINE[0] = time.time() + RUN_LIMIT
     FAILED_ORGS.clear()
+    WORKDAY_BLOCKED[0] = 0
     for turn, source in (("pharma", "Pharma companies"), ("cros", "CROs")):
         WORKDAY_TURN[turn].clear() if source in SOURCES else WORKDAY_TURN[turn].set()
     previous, seen, quote_index, old_links, old_health = {}, {}, 0, {}, {}
@@ -947,7 +963,7 @@ def main():
 
 # ---------------------------------------------------------------- problem alerts
 
-SOURCE_FAIL_DAYS = 2  # report a source after this many failed runs in a row
+SOURCE_FAIL_DAYS = 3  # report a source after this many failed runs in a row (one day: it runs 3 times)
 
 
 def source_health(status, old):
@@ -980,7 +996,7 @@ def sources_message(problems, recovered, matches):
 
 # ---------------------------------------------------------------- Apply directly link checks
 
-LINK_FAIL_DAYS = 2  # alert after this many failed checks in a row, so a one-day outage stays quiet
+LINK_FAIL_DAYS = 6  # alert after this many failed checks in a row (two days: it runs 3 times a day)
 
 
 def probe(url):
@@ -1019,7 +1035,7 @@ def broken_links_message(broken):
         return ""
     e = html.escape
     lines = [f"<b>🔧 {len(broken)} Apply directly link{'s' if len(broken) > 1 else ''} stopped working</b>",
-             f"They failed {LINK_FAIL_DAYS} days in a row and may have moved:\n"]
+             f"They failed every check for {LINK_FAIL_DAYS // 3} days and may have moved:\n"]
     lines += [f"• <a href=\"{e(p['link'])}\">{e(p['name'])}</a> ({e(str(code))})" for p, code in broken]
     lines.append("\nUpdate them in docs/direct.json, or ask for help finding the new pages.")
     return "\n".join(lines)

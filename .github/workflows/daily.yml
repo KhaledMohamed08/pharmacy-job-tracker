@@ -2,8 +2,16 @@ name: Daily job search
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # every day 05:00 UTC = 07:00/08:00 Cairo
+    # Three times a day: each run gets a different GitHub server, and Workday
+    # (most pharma careers sites) sometimes blocks a server for a while.
+    - cron: "0 5 * * *"    # 07:00/08:00 Cairo
+    - cron: "0 11 * * *"   # 13:00/14:00 Cairo
+    - cron: "0 17 * * *"   # 19:00/20:00 Cairo
   workflow_dispatch:       # "Run workflow" button for a manual run
+
+concurrency:
+  group: daily-search
+  cancel-in-progress: false
 
 permissions:
   contents: write

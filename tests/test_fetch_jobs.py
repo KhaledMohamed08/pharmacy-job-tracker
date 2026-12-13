@@ -273,6 +273,11 @@ class TimeLimit(unittest.TestCase):
 
 
 class WorkdayLimits(unittest.TestCase):
+    def setUp(self):
+        p = mock.patch.object(f, "WORKDAY_BLOCKED", [0])
+        p.start()
+        self.addCleanup(p.stop)
+
     def test_refused_requests_wait_and_retry(self):
         calls = []
 
@@ -304,9 +309,25 @@ class WorkdayLimits(unittest.TestCase):
         def fake(url, data=None, **kw):
             raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
         with mock.patch.object(f, "http_json", fake), mock.patch.object(f.time, "sleep", lambda s: None), \
-             mock.patch.object(f, "FAILED_ORGS", set()):
-            with self.assertRaisesRegex(RuntimeError, "HTTP 429"):
+             mock.patch.object(f, "FAILED_ORGS", set()), mock.patch.object(f, "WORKDAY_BLOCKED", [0]):
+            with self.assertRaisesRegex(RuntimeError, "HTTP 429|refused this server"):
                 f.workday_search(companies, ["Egypt"])
+
+    def test_a_blocked_server_stops_asking_workday(self):
+        calls = []
+
+        def fake(url, data=None, **kw):
+            calls.append(url)
+            raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
+        with mock.patch.object(f, "http_json", fake), mock.patch.object(f.time, "sleep", lambda s: None), \
+             mock.patch.object(f, "WORKDAY_BLOCKED", [0]):
+            for _ in range(2):
+                with self.assertRaises(urllib.error.HTTPError if not f.WORKDAY_BLOCKED[0] else f.WorkdayBlocked):
+                    f.workday_json("https://x.test/jobs")
+            asked = len(calls)
+            with self.assertRaises(f.WorkdayBlocked):
+                f.workday_json("https://x.test/jobs")
+            self.assertEqual(len(calls), asked)
 
 
 class ApplyEmail(unittest.TestCase):
@@ -375,12 +396,13 @@ class ProblemAlerts(Run):
     def failing(self):
         raise RuntimeError("site changed")
 
-    def test_source_failure_is_reported_once_after_two_days(self):
+    def test_source_failure_is_reported_once_after_a_day_of_runs(self):
         os.environ["ADMIN_CHAT_ID"] = "999"
         good = lambda: [job("Clinical Pharmacist", "Hospital pharmacy")]  # noqa: E731
         self.run_day({"A": good, "B": good})
-        self.run_day({"A": good, "B": self.failing})
-        self.assertFalse(any("job source" in t for t in self.texts()))
+        for _ in range(f.SOURCE_FAIL_DAYS - 1):
+            self.run_day({"A": good, "B": self.failing})
+            self.assertFalse(any("job source" in t for t in self.texts()))
         self.run_day({"A": good, "B": self.failing})
         admin = [m for m in self.sent if "job source" in m["text"][0]]
         self.assertEqual(len(admin), 1)
@@ -405,8 +427,10 @@ class LinkChecks(unittest.TestCase):
                 raise urllib.error.HTTPError(req.full_url, 403, "blocked", {}, io.BytesIO())
             return FakeResponse()
         with mock.patch.object(urllib.request, "urlopen", fake):
-            links, broken = f.check_direct_links({})
-            self.assertEqual(broken, [])
+            links = {}
+            for _ in range(f.LINK_FAIL_DAYS - 1):
+                links, broken = f.check_direct_links(links)
+                self.assertEqual(broken, [])
             self.assertEqual(links["bayt"]["state"], "unknown")
             links, broken = f.check_direct_links(links)
             self.assertEqual([p["id"] for p, _ in broken], ["cleopatra"])
