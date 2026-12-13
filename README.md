@@ -72,7 +72,7 @@ The search is scheduled for 05:00 UTC, which is about 7–8 am in Cairo. GitHub 
 - **New jobs:** Telegram messages you only when there are new jobs scoring 55 or higher, so some days will be quiet. Tapping a job in the message opens its details in the dashboard.
 - **No repeats:** each job is remembered for 180 days, so it isn't announced twice if it disappears and comes back.
 - **Source problems:** if a source fails, its previous jobs stay on the list until it recovers.
-- **Busy sites:** Workday, which most pharma companies use, refuses too many requests at once. So the search asks it one thing at a time, waits and tries again when refused, and only opens jobs that could be in Egypt or remote. If one company still fails, its jobs from the day before stay on the list.
+- **Busy sites:** Workday, which most pharma companies use, refuses too many requests at once. So the search asks it one thing at a time, pharma companies first, waits and tries again when refused, and only opens jobs that could be in Egypt or remote. If one company still fails, its jobs from the day before stay on the list.
 - **Time limit:** the search stops after 12 minutes, so one slow site can't hold up the run. A source that runs out of time counts as failed for that day. Change the limit with the `RUN_MINUTES` environment variable.
 - **Problem alerts:** the admin chat gets one Telegram message if the run fails, if a source fails two runs in a row (and again when it recovers), or if a run finds no matches at all.
 - **Tests:** automatic tests run before every daily search and after every change. If they fail, the search doesn't run and you get the failure alert.

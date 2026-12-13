@@ -184,11 +184,13 @@ CRO_SEARCHES = ["Egypt"]  # topic searches only found jobs tied to other countri
 
 
 # Workday refuses GitHub's servers when they send many requests at once (HTTP 429).
-# So all Workday requests go one at a time with a short gap, and a refusal waits and retries.
+# So all Workday requests go one at a time, 2.5 seconds apart, and a refusal waits and retries.
 WORKDAY_LOCK = threading.Lock()
 WORKDAY_LAST = [0.0]
-WORKDAY_GAP = float(os.environ.get("WORKDAY_GAP", 0.7))
+WORKDAY_GAP = float(os.environ.get("WORKDAY_GAP", 2.5))
 WORKDAY_WAITS = (10, 25, 45)
+# Pharma companies go first, as they find nearly all matches; then CROs, then UN agencies.
+WORKDAY_TURN = {"pharma": threading.Event(), "cros": threading.Event()}
 FAILED_ORGS = set()  # companies that failed in a source that otherwise worked: keep their old jobs
 
 
@@ -255,8 +257,14 @@ def info_date(posted_on):
     return iso(NOW) if re.search(r"Today|Yesterday", posted_on or "") else None
 
 
+def wait_turn(name):
+    left = (DEADLINE[0] - time.time()) if DEADLINE[0] else 0
+    WORKDAY_TURN[name].wait(timeout=max(left, 0))
+
+
 def src_workday():
     """UN agencies: their lists are short, so every posting is checked."""
+    wait_turn("cros")
     out = []
     for org, api, site, intl in WORKDAY:
         posts = workday_postings(api)
@@ -302,11 +310,18 @@ def workday_search(companies, searches):
 
 
 def src_pharma_companies():
-    return workday_search(PHARMA_WORKDAY, PHARMA_SEARCHES)
+    try:
+        return workday_search(PHARMA_WORKDAY, PHARMA_SEARCHES)
+    finally:
+        WORKDAY_TURN["pharma"].set()
 
 
 def src_cros():
-    return workday_search(CRO_WORKDAY, CRO_SEARCHES)
+    wait_turn("pharma")
+    try:
+        return workday_search(CRO_WORKDAY, CRO_SEARCHES)
+    finally:
+        WORKDAY_TURN["cros"].set()
 
 
 def reachable(title, location):
@@ -832,6 +847,8 @@ def merge_duplicates(ordered):
 def main():
     DEADLINE[0] = time.time() + RUN_LIMIT
     FAILED_ORGS.clear()
+    for turn, source in (("pharma", "Pharma companies"), ("cros", "CROs")):
+        WORKDAY_TURN[turn].clear() if source in SOURCES else WORKDAY_TURN[turn].set()
     previous, seen, quote_index, old_links, old_health = {}, {}, 0, {}, {}
     if OUT.exists():
         try:
