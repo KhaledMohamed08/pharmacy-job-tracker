@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:34:12Z",
+ "updated": "2026-12-13T22:00:35Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -17,6 +17,10 @@
    "ok": true,
    "count": 100
   },
+  "RemoteOK": {
+   "ok": true,
+   "count": 100
+  },
   "Working Nomads": {
    "ok": true,
    "count": 37
@@ -25,29 +29,29 @@
    "ok": true,
    "count": 10
   },
-  "RemoteOK": {
+  "Boehringer Ingelheim": {
    "ok": true,
-   "count": 100
+   "count": 1
   },
   "Himalayas": {
    "ok": true,
    "count": 158
   },
-  "Boehringer Ingelheim": {
-   "ok": true,
-   "count": 1
-  },
   "IOM": {
    "ok": true,
    "count": 1
   },
-  "Health companies": {
+  "Workable": {
    "ok": true,
-   "count": 1056
+   "count": 306
   },
   "UN Careers": {
    "ok": true,
    "count": 401
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1056
   },
   "UNDP": {
    "ok": true,
@@ -65,11 +69,11 @@
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -107,6 +111,936 @@
    "snippet": "Summary for the Job: - This position is responsible to execute daily the approved method of analysis for Raw and Auxiliary Materials & supervise the sampling processes as well as Nitrogen Analysis & analysis of primary packaging materials.. Main responsibilities: · Conduct sampling operations for raw, auxiliary & Packaging materials and supervise sampling operations insuring its full compliance with relevant SOPs pro",
    "details": "Summary for the Job: - This position is responsible to execute daily the approved method of analysis for Raw and Auxiliary Materials & supervise the sampling processes as well as Nitrogen Analysis & analysis of primary packaging materials.. Main responsibilities: · Conduct sampling operations for raw, auxiliary & Packaging materials and supervise sampling operations insuring its full compliance with relevant SOPs procedures and analysis for Raw and auxiliary materials and ensures that all sampling operations are carried out following approved written instructions (each batch) of material. · Performs all necessary approved testing procedures of the raw and auxiliary materials, and packaging materials issues certificates of analysis required and to ensure that all obtained results are within the specified approved limit, using valid method of analysis. · Immediate reporting of out of specification test results or batch deviation reports whenever needed to the lab head and the Q.C manager. · Issues and updates materials specifications, method of analysis. · Analysis of Nitrogen according to method of analysis of pharmacopeia. · Preparation and Standardization of Volumetric solutions used in lab. · Release of Raw, Auxiliary & packaging materials on SAP · Participates in product analysis as assigned · Sampling of semi-finished products , and ensures that sampling are conducting in full compliance with GLP and according to the instructions as per the SOP. · Assisting in Printed packaging materials testing · Prepares relevant SOPs and follows up the update according to requirements · Prepare relevant batch deviation whenever needed to be approved by Q.C. Manager. · Assures that all activities carried on in are complying with the safety measures. HSE Responsibilities: 1. Follow",
    "first_seen": "2026-12-13T20:45:15Z"
+  },
+  {
+   "id": "pharmacovigilancespecialistevapharma",
+   "title": "Pharmacovigilance Specialist",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/3v4Uc3xtw2hdxkxTt5eggE/hybrid-pharmacovigilance-specialist-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 88,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Drug safety",
+    "Regulatory"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time Hybrid. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Pharmacovigilance Specialist to join our dynamic team. The ideal ca",
+   "details": "Full-time Hybrid. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Pharmacovigilance Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: Collect, assess, and process Individual Case Safety Reports (ICSRs) from various sources in compliance with applicable pharmacovigilance regulations. Ensure the quality, accuracy, and completeness of pharmacovigilance data submitted to the Egyptian Drug Authority (EDA). Ensure timely and complete responses to EDA requests for additional information required for the benefit-risk evaluation of pharmaceutical products. Provide EDA with any other relevant information necessary to support the ongoing benefit-risk evaluation of pharmaceutical products. Collaborate with relevant internal teams and external stakeholders to support pharmacovigilance activities and ensure compliance with applicable SOPs and regulatory requirements. Bachelor’s degree in Pharmacy. 0-2 years of experience in Pharmacovigilance or a related drug safety role. Good knowledge of pharmacovigilance principles, ICSR processing, and applicable regulatory requirements. Strong analytical and attention-to-detail skills with the ability to handle safety data accurately. Good command of written and spoken English, with strong communication and documentation skills.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "regulatoryaffairsprofessionaleuropeclusterevapharma",
+   "title": "Regulatory Affairs Professional - Europe Cluster",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/2Hhf1em4jjNH5L43Gn6Ncx/hybrid-regulatory-affairs-professional---europe-cluster-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 88,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Drug safety",
+    "Regulatory"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 3,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time Hybrid. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. We are seeking a proactive, detail-oriented, and results-driven Regulatory Affairs Professional to join our Europe Clust",
+   "details": "Full-time Hybrid. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. We are seeking a proactive, detail-oriented, and results-driven Regulatory Affairs Professional to join our Europe Cluster team. The successful candidate will contribute to ensuring regulatory compliance across European markets, managing product registration activities, and supporting regulatory strategies throughout the product lifecycle. Key Responsibilities Manage regulatory submissions, product registrations, variations, and renewals across European markets. Prepare and review regulatory documentation (including product information texts, Risk Management Plans and other Module 1 documentation to ensure compliance with EU requirements. and Preparation of Module 2 documentation. Monitor regulatory updates and ensure alignment with evolving European pharmaceutical regulations. Communicate with the different regulatory authorities and external stakeholders, addressing regulatory inquiries and requirements. Support and contribute to the regulatory strategies for new product registrations, market expansion, and lifecycle management. Collaborate with cross-functional teams to facilitate product launches and ensure regulatory complianceProvide regulatory guidance, identify potential risks, and recommend appropriate solutions. Prepare and update Working Procedures (WPs) and Standard Operating Procedures (SOPs) for the Regulatory department, in alignment with other functions. Bachelor's degree in Pharmacy, preferably Master in Pharmaceutical Sciences. 3 – 5+ years of experience in ",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "medicaldevicesregulatoryaffairsspecialistcompany",
+   "title": "Medical Devices Regulatory Affairs Specialist",
+   "org": "Company",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/kHbegooxhDo2Uko3T1eEcY/medical-devices-regulatory-affairs-specialist-in-new-cairo-city-at-company",
+   "location": "New Cairo City, Cairo Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 88,
+   "reasons": [
+    "Pharmacy role",
+    "Arabic is a plus",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Regulatory"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 1,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. * Provides paper works, payments and regulatory support for all submissions related to the Egyptian Drug Authority (EDA) (registration – variations – importation – release - MDSU – licensing – inspection ....etc). * Managing follow-up on regulatory submissions (new and renewals) in compliance with EDA requirements. * Plan and coordinate the requirements for compiling technical documents of new regu",
+   "details": "Full-time On-site. * Provides paper works, payments and regulatory support for all submissions related to the Egyptian Drug Authority (EDA) (registration – variations – importation – release - MDSU – licensing – inspection ....etc). * Managing follow-up on regulatory submissions (new and renewals) in compliance with EDA requirements. * Plan and coordinate the requirements for compiling technical documents of new regulatory submissions for new product registration and renewal of existing registrations. * Plan and coordinate the requirements for compiling technical documents of new regulatory submissions for new shipments * Plan and coordinate the requirements for compiling safety data for post-marketing surveillance, PSURs, FSCA and FSN * Track and follow up in a timely manner to ensure deadlines are met. * Handle product complaints and reportable cases in coordination with MDSU. * Bachelor’s degree in Pharmaceutical Science, Biotechnology, Chemistry or Vet. * 1 to 3 years’ experience of Regulatory Framework, Medical Devices experience is mandatory * Excellent technical writing and oral communication skills with English & Arabic languages an essential * Strong organizational skills and ability to plan and manage own work effort. * Established ability to exercise good judgment. * Achieving quality driven results. * Possess problem solving skills. * Skilled in keyboard and computer skills including excellent knowledge of Excel and MS Word. * Accuracy in data entry Competitive compensation package. Social Insurance. Medical Insurance.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "regulatoryaffairsspecialistlimitlessnaturals",
+   "title": "Regulatory Affairs Specialist",
+   "org": "Limitless Naturals",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/waw2HCwrhXwibJNiFA7jmn/regulatory-affairs-specialist-in-giza-at-limitless-naturals",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 86,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Regulatory",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 1,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. About Limitless Limitless Naturals is one of the fastest-growing consumer health companies in the region, offering science-led food supplements and sports nutrition products that help people live longer, healthier lives. We combine our pharmaceutical expertise with deep consumer insight to identify emerging health trends early and turn them into innovative, evidence-based solutions. Our ambition go",
+   "details": "Full-time On-site. About Limitless Limitless Naturals is one of the fastest-growing consumer health companies in the region, offering science-led food supplements and sports nutrition products that help people live longer, healthier lives. We combine our pharmaceutical expertise with deep consumer insight to identify emerging health trends early and turn them into innovative, evidence-based solutions. Our ambition goes beyond products; we are driving the longevity movement in the Arab world by inspiring healthier daily habits and making better health part of everyday life. Job Summary We are seeking a passionate and talented Regulatory Affairs Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: -Manage the registration and renewal of Limitless Naturals products in Egypt with the relevant regulatory authorities. -Prepare, review, and submit regulatory dossiers and required documentation for new and existing products. -Ensure product formulations, ingredients, claims, labels, packaging, and promotional materials comply with Egyptian regulatory requirements. -Monitor changes in Egyptian regulations and regulatory guidelines relevant to supplements, nutraceuticals, vitamins, and consumer health products, and communicate their impact internally. - Coordinate with R&D, Quality, Medical, Marketing, Supply Chain, and Commercial teams to ensure regulatory requirements are considered throughout the product lifecycle. -Review artwork, labeling, claims, and marketing materials from a regulatory perspective and provide the required approvals or recommendations. -Manage product variations, renewals, amendments, ",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "regulatoryaffairsspecialistevapharma",
+   "title": "Regulatory Affairs Specialist",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/gLn6tiMU7tgbSsfSEsYDpo/regulatory-affairs-specialist-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 86,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Regulatory",
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 2
+   },
+   "apply_email": "",
+   "snippet": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Regulatory Affairs Specialist to join our dynamic team. The ideal candidate",
+   "details": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Regulatory Affairs Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: Regulatory Compliance – Ensure all products meet the Egyptian regulations. Product Registration – Prepare, submit, and manage dossiers for new drugs, renewals, and variations, guiding approvals from start to finish. Compliance Monitoring – Stay ahead of evolving regulations, advising internal teams on critical updates to maintain full compliance. Labeling & Packaging Review – Ensure all pharma labeling, packaging, and promotional materials adhere to regulatory standards. Cross-Functional Collaboration – Partner with R&D, QA, Manufacturing, and Marketing to embed regulatory requirements at every stage. Bachelor’s degree in Pharmaceutical Sciences. +2 years of experience in Regulatory Affairs in Egypt Market. Fluent in English (written & verbal) – essential for global collaboration. Detail-oriented, proactive, and eager to grow in a dynamic regulatory landscape.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualityassurancespecialistcompany",
+   "title": "Quality Assurance Specialist",
+   "org": "Company",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/hoFbCKsbaUf6Zant1W2g8p/quality-assurance-specialist-in-new-cairo-city%2C-cairo-governorate%2C-egypt-at-company",
+   "location": "New Cairo City, Cairo Governorate, Egypt, Al Qāhirah, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 86,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Regulatory",
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 3,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Reme-D is looking for an experienced Quality Assurance Specialist to join our team. The ideal candidate will have 3–4 years of experience in Quality Assurance, preferably within the IVD, medical devices, or pharmaceutical industry, with a strong understanding of Quality Management Systems (QMS) and regulatory compliance. Key Responsibilities: Support the implementation, maintenance, and continuous ",
+   "details": "Full-time On-site. Reme-D is looking for an experienced Quality Assurance Specialist to join our team. The ideal candidate will have 3–4 years of experience in Quality Assurance, preferably within the IVD, medical devices, or pharmaceutical industry, with a strong understanding of Quality Management Systems (QMS) and regulatory compliance. Key Responsibilities: Support the implementation, maintenance, and continuous improvement of the company's Quality Management System (QMS) in accordance with applicable IVD regulations and standards, including ISO 13485 and GMP. Coordinate the preparation, review, revision, approval, and controlled distribution of quality-related documents, including SOPs, work instructions, forms, records, and training documentation. Maintain an organized and up-to-date QMS documentation system, ensuring proper tracking, traceability, and document control. Coordinate with different departments to ensure compliance with documentation requirements and maintain relevant quality records. Support the preparation and maintenance of quality assurance documentation related to partnerships, suppliers, and external partners. Provide support before, during, and after audits and inspections conducted by the Egyptian Drug Authority (EDA) and other relevant regulatory bodies. Support compliance with local and international QMS and regulatory requirements, including requirements related to African markets, Africa CDC, and WHO. Collaborate with Quality, Regulatory Affairs, and other departments to ensure proper documentation and regulatory compliance. 3–4 years of relevant experience in Quality Assurance. Bachelor's degree in Pharmacy, Science, Biotechnology, or a related field. Good knowledge of ISO 13485, GMP, and Quality Management Systems (QMS). Experience in do",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "juniorqualitycontrollercompany",
+   "title": "Junior Quality Controller",
+   "org": "Company",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/jCJgD8SDQoGSpJfSrrWEJo/junior-quality-controller-in-cairo-at-company",
+   "location": "Cairo, Cairo Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 86,
+   "reasons": [
+    "Pharmacy role",
+    "Arabic is a plus",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. We’re hiring! 🚀 We’re looking for a Junior Quality Controller to join the Quality team at a diversified Egyptian holding company in FMCG import & distribution, food & beverage concepts, and international brand development, with owned logistics and warehousing and 500+ strategic partners across Egypt. What you’ll do: Inspect incoming shipments for quality, labeling, packaging integrity, quantity and",
+   "details": "Full-time On-site. We’re hiring! 🚀 We’re looking for a Junior Quality Controller to join the Quality team at a diversified Egyptian holding company in FMCG import & distribution, food & beverage concepts, and international brand development, with owned logistics and warehousing and 500+ strategic partners across Egypt. What you’ll do: Inspect incoming shipments for quality, labeling, packaging integrity, quantity and shelf life Check and record storage conditions (temperature, humidity, cleanliness, stacking) across warehouses and F&B outlets Monitor expiry dates, enforce FEFO rotation, and report near-expiry and damaged stock Conduct routine hygiene and GMP/HACCP inspections Raise non-conformance reports and follow up with suppliers until they are closed Maintain batch traceability and support product withdrawal or recall procedures Investigate quality complaints and report root causes Support regulatory inspections and prepare periodic quality reports What you bring: ✅ Bachelor’s degree in Food Science, Agriculture, Science, Pharmacy, Engineering or a related field ✅ 1–3 years in quality control or food safety (FMCG, food manufacturing, distribution or F&B preferred) ✅ Knowledge of HACCP, GMP and ISO 22000. A food safety certification is a plus. ✅ Proficiency in Microsoft Office, fluent Arabic and good English ✅ Attention to detail, sound judgment, and a willingness to work on-site in warehouses 📍 Cairo, Egypt | Full-time | Reports to the Quality Manager",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualityassurancespecialistevapharma",
+   "title": "Quality Assurance Specialist",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/qtchtCUPkL21erXSyxZ2L2/quality-assurance-specialist-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 84,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Assurance Specialist to join our dynamic team. The ideal c",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Assurance Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Responsibilities: Monitor environmental conditions (temperature, humidity, pressure differentials) and ensure they comply with GMP requirements across production and warehouse areas Participate in raw material dispensing and verify specifications and calculations as per SOPs Oversee manufacturing and packaging operations to ensure adherence to GMP, SOPs, and data integrity requirements Review batch records and logbooks for completeness, accuracy, and compliance with GDP (Good Documentation Practice) Record and report deviations, non-conformities, and incidents. Participate in root cause investigations and track corrective and preventive actions (CAPA) Bachelor's degree in Pharmacy. 0-2 years of relevant experience in a pharmaceutical QA environment Knowledge of cGMP and GDP principles Understanding of CAPA, change control, and quality documentation systems Familiarity with ISO 9001 and safety programs Awareness of validation principles and basic statistical concepts",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "sourcingspecialistevapharma",
+   "title": "Sourcing Specialist",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/2ToC7XTVnWD5xPAQV2kvKS/sourcing-specialist-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 84,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Sourcing Specialist to join our dynamic team. The ideal candidate",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Sourcing Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities Identify and evaluate potential suppliers to meet the company's sourcing requirements. Negotiate contracts and agreements to ensure favorable terms and conditions. Collaborate with cross-functional teams including R&D, Production, and Quality Assurance to ensure specifications and compliance. Monitor market trends and supplier performance to optimize the procurement strategy. Develop and maintain sourcing strategies to ensure a competitive advantage. Prepare and present sourcing reports and recommendations to senior management. Bachelor’s degree in Pharmacy. 0_2 years of experience in sourcing or procurement, preferably in the pharmaceutical industry. Strong negotiation and supplier management skills. Ability to analyze data and market trends to inform sourcing decisions. Excellent English, communication and interpersonal skills.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "sourcingprofessionalevapharma",
+   "title": "Sourcing Professional",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/j9QSF38pKacpeCPD3AFcQX/sourcing-professional-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 84,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Sourcing Professional to join our dynamic team. The ideal candida",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Sourcing Professional to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: Develop and implement sourcing strategies to ensure a qualified, compliant, and cost-effective supplier base. Lead sourcing activities for product development and commercial projects to ensure timely material availability and successful launches. Drive supplier performance, cost optimization, and operational excellence through strategic sourcing and continuous improvement. Lead the sourcing team and collaborate with cross-functional stakeholders to achieve business objectives and support organizational growth. Bachelor’s degree in pharmacy (Master’s or MBA preferred). 4-6 years in pharmaceutical sourcing or procurement, with at least 2–3 years in a managerial role. Proven experience in sourcing for regulated markets (EU, USA, GCC) and in accelerating development-to-launch timelines In-depth knowledge of API, excipient, and different pharmaceutical developments Strong negotiation and supplier management skills focused on speed, quality, and cost balance. Expertise in GMP, ICH, and international compliance frameworks. Advanced proficiency in Oracle systems and analytical tools (Excel, Power BI). Excellent communication, leadership, and cross-functional collaboration abilities. Fluent in Eng",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualityassurancesupervisorevapharma",
+   "title": "Quality Assurance Supervisor",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/q4XEihkfdJvXfQnHfSHGH4/quality-assurance-supervisor-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 84,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 4,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Assurance Supervisor to join our dynamic team. The ideal c",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Assurance Supervisor to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being while ensuring compliance with the highest quality and GMP standards. The role involves supervising QA operations, supporting continuous improvement initiatives, and ensuring effective implementation of quality systems across operations. Key Responsibilities: Provide oversight of manufacturing and packaging operations, ensuring full compliance with GMP, SOPs, and data integrity requirements, while supporting continuous improvement initiatives. Review and approve batch records and logbooks, ensuring completeness, accuracy, and compliance with GDP standards. Lead the handling of deviations, complaints non-conformities, and incidents, including conducting or supporting root cause investigations and ensuring effective implementation and follow-up of CAPA. Review the mutual QTAs with the company's partners. Lead the handling of change control management system and follow up the relevant actions. Bachelor’s degree in Pharmacy. 4–6 years of relevant experience in a pharmaceutical QA environment. Strong knowledge of cGMP and GDP principles. Solid understanding of CAPA, change control, deviation management, and quality documentation systems. Familiarity with ISO 9001, quality systems, and safety programs. Good understanding of validation principles and basic statistical concepts. Strong ",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualitycontrolspecialistevapharma",
+   "title": "Quality Control Specialist",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/axjkUhcrX3nynn3D82oJtj/quality-control-specialist-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 76,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Control Specialist to join our dynamic team. The ideal can",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Control Specialist to join our dynamic team. The ideal candidate will play a crucial role in maintaining the highest quality standards in our products and processes. Key Responsibilities: Investigate deviations, non-conformities, and out-of-specification results to identify root causes and implement corrective actions. Collaborate with production and quality assurance teams to ensure timely resolution of quality issues and enhance product quality. Assist in stability studies and evaluate shelf-life data for finished products. Monitor compliance with Good Manufacturing Practices (GMP) and quality standards throughout the production process. Participate in internal and external audits, providing necessary documentation and support. Bachelor’s degree in Science, Biochemistry, or a related field. 0-2 years of experience in quality control or quality assurance within the pharmaceutical or related industry. Ability to work effectively in a team environment and adapt to changing priorities.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualitycontrolspecialistcompany",
+   "title": "Quality Control Specialist",
+   "org": "Company",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/6pQ9E8NFMfJaHBtgc7gqdy/quality-control-specialist-in-new-cairo-city-at-company",
+   "location": "New Cairo City, Cairo Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 76,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "years": 2
+   },
+   "apply_email": "",
+   "snippet": "Contract On-site. About the Role Talent 360 seeking a detail-oriented and motivated Quality Control Specialist to join a leading biotechnology company specializing in molecular diagnostics and laboratory solutions. The successful candidate will be responsible for performing quality control activities, ensuring compliance with quality standards, and supporting the production of high-quality molecular diagnostic produc",
+   "details": "Contract On-site. About the Role Talent 360 seeking a detail-oriented and motivated Quality Control Specialist to join a leading biotechnology company specializing in molecular diagnostics and laboratory solutions. The successful candidate will be responsible for performing quality control activities, ensuring compliance with quality standards, and supporting the production of high-quality molecular diagnostic products. This role requires hands-on experience in DNA/RNA extraction and Real-Time PCR techniques. Key Responsibilities Perform quality control testing on raw materials, in-process samples, and finished products. Conduct DNA/RNA extraction and Real-Time PCR testing according to approved procedures and specifications. Review batch records, test results, and quality documentation to ensure accuracy and compliance. Ensure adherence to GMP requirements, Quality Management Systems (QMS), and internal quality procedures. Investigate, document, and report deviations, non-conformities, and quality-related issues. Maintain laboratory records and QC documentation in accordance with established procedures. Participate in method verification, validation, and continuous improvement initiatives. Support internal and external audits, inspections, and regulatory compliance activities. Ensure proper operation, maintenance, and calibration of laboratory equipment. Bachelor's degree in Biotechnology, Molecular Biology, Microbiology, Biochemistry, Pharmacy, Science, or a related field. 2–4 years of experience in a Quality Control role within biotechnology, molecular diagnostics, IVD, or pharmaceutical industries. Strong hands-on experience in DNA/RNA extraction and Real-Time PCR techniques is essential. Good understanding of GMP requirements and Quality Management Systems (QMS). St",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qcspecialistcompany",
+   "title": "QC Specialist",
+   "org": "Company",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/6X9y7p5ng68HP5P4RL3tGj/qc-specialist-in-industry-area-at-company",
+   "location": "industry area, New Cairo 3, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 76,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "years": 2,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join Reme-D at our facility in the New Cairo Industrial Area. We are looking for a qualified and detail-oriented Quality Control Specialist (2–4 years of experience) to join our team in the field of molecular diagnostics and laboratory testing. Key Responsibilities: -Perform QC testing of raw materials, in-process samples, and finished IVD products. -Perform routine DNA/RNA extraction and qPCR dete",
+   "details": "Full-time On-site. Join Reme-D at our facility in the New Cairo Industrial Area. We are looking for a qualified and detail-oriented Quality Control Specialist (2–4 years of experience) to join our team in the field of molecular diagnostics and laboratory testing. Key Responsibilities: -Perform QC testing of raw materials, in-process samples, and finished IVD products. -Perform routine DNA/RNA extraction and qPCR detection runs in accordance with standard laboratory procedures. -Review batch records and ensure compliance with quality standards. -Ensure adherence to GMP and quality management systems. Requirements: -Bachelor’s degree in Science, Biotechnology, or a related field. -2–4 years of experience in QC within the IVD or molecular diagnostics field is preferred. -Strong hands-on experience with molecular techniques (Real-Time PCR preferred). -Strong attention to detail and documentation skills.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "seniorvaccinequalityassurancespecialistevapharma",
+   "title": "Senior Vaccine Quality Assurance Specialist",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/1j1SnnF5KYJb9W2yMVuUe8/senior-vaccine-quality-assurance-specialist-in-6th-of-october-city-at-eva-pharma",
+   "location": "6th of October City, Giza Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 75,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Senior level"
+   ],
+   "areas": [
+    "Regulatory",
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Senior Vaccine Quality Assurance Specialist to join our dynamic t",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Senior Vaccine Quality Assurance Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: Lead QA activities within Sterile Production Operations, ensuring full compliance with sterile manufacturing best practices and regulatory requirements. Manage and maintain a robust Quality Management System, integrating ISO standards related to Quality, Environment, and Health & Safety. Own and oversee key QA processes, including Change Control, Deviations, Product Recalls and Mock Recalls, Annual Product Quality Reviews, and Customer Complaint management. Drive continuous improvement through digitalization initiatives and the application of modern QA tools and statistical approaches such as Minitab. Act as the main QA point of contact with Regulatory Affairs, Export, Supply Chain, R&D, and Laboratory teams to ensure effective cross-functional collaboration. Support performance management by aligning departmental activities with company KPIs and annual objectives, with preference given to experience in biotechnology and vaccine manufacturing. Bachelor's degree in Pharmacy. 2 years+ of proven experience in sterile manufacturing environments. Strong knowledge of ISO standards and pharmaceutical GMP requirements, including EU, WHO, and EDA regulations. Demonstrated abi",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "botsupportspecialistglobalremotetjmlabs",
+   "title": "Bot Support Specialist - Global, Remote",
+   "org": "TJM Labs",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/nSqGEoffsY4wXU3WhnYFKP/bot-support-specialist---global%2C-remote-in-egypt-at-tjm-labs",
+   "location": "Egypt",
+   "remote": true,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 73,
+   "reasons": [
+    "Asks for a pharmacy background",
+    "Matches your hospital experience",
+    "Open to Egypt",
+    "Remote / home-based"
+   ],
+   "areas": [
+    "Hospital & clinical",
+    "Quality"
+   ],
+   "role": false,
+   "facts": {
+    "years": 2
+   },
+   "apply_email": "",
+   "snippet": "Remote. About TJM Labs TJM Labs is building the digital workforce for pharmacy. Pharmacies are being asked to do more with fewer resources. Prescription volumes are growing, margins are tightening, and talented pharmacy teams spend too much of their day on repetitive operational work. We're changing that. TJM Labs builds AI-powered automation designed specifically for pharmacy. Our technology works within the systems",
+   "details": "Remote. About TJM Labs TJM Labs is building the digital workforce for pharmacy. Pharmacies are being asked to do more with fewer resources. Prescription volumes are growing, margins are tightening, and talented pharmacy teams spend too much of their day on repetitive operational work. We're changing that. TJM Labs builds AI-powered automation designed specifically for pharmacy. Our technology works within the systems pharmacies already use to automate repetitive workflows and create more capacity for pharmacists and pharmacy technicians to focus on the work that actually requires them. As our customer base grows, we need people who can help pharmacies get answers quickly, understand when something isn't working as expected, and connect what the customer is experiencing with the technical teams who can solve it. About the Role We're looking for a Pharmacy Bot Support Specialist to provide responsive, thoughtful day-to-day support to pharmacies using TJM automation. You'll work as part of a customer pod alongside Customer Success Managers, Implementation Leads, and technical teams. This is not an account ownership role. You won't own the customer relationship, customer strategy, or implementation project. Instead, you'll be one of the first people our pharmacy customers turn to when they have a question, need help, or tell us, 'The bot isn't doing what we expected.' Your job is to figure out what that actually means. Sometimes the answer will be straightforward. Other times, you'll need to ask questions, understand the pharmacy workflow, gather examples, look at system information, reproduce the behavior, and document what you've learned so our technical teams can investigate efficiently. You don't need to be an engineer. You do need to be technically curious, comfortable",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "seniorqualityassurancespecialistevapharma",
+   "title": "Senior Quality Assurance Specialist",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/j6VpMEkqH3UTfGyBFnkVHR/senior-quality-assurance-specialist-in-6th-of-october-city-at-eva-pharma",
+   "location": "6th of October City, Giza Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 69,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Senior level"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 2,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Senior Quality Assurance Specialist to join our dynamic team. The ",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Senior Quality Assurance Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: Monitor and oversee environmental conditions (temperature, humidity, and pressure differentials), ensuring consistent compliance with GMP requirements across production and warehouse areas, and provide guidance on any observed trends or deviations. Supervise raw material dispensing activities, ensuring adherence to specifications and verifying calculations in line with approved SOPs. Provide oversight of manufacturing and packaging operations, ensuring full compliance with GMP, SOPs, and data integrity requirements, while supporting continuous improvement initiatives. Review and approve batch records and logbooks, ensuring completeness, accuracy, and compliance with GDP standards. Lead the handling of deviations, non-conformities, and incidents, including conducting or supporting root cause investigations and ensuring effective implementation and follow-up of CAPA. Bachelor's degree in Pharmacy. 2-4 years of relevant experience in a pharmaceutical QA environment. Strong knowledge of cGMP and GDP principles. Solid understanding of CAPA, change control, deviation management, and quality documentation systems. Familiarity with ISO 9001, quality systems, and safety programs. Good",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "healthcareconciergecarepartneryalent",
+   "title": "Healthcare Concierge. Care Partner",
+   "org": "Yalent",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/dq5dsw7bUucBjm1oNkJLF6/remote-healthcare-concierge.-care-partner-in-new-cairo-city-at-yalent",
+   "location": "New Cairo City, Cairo Governorate, Egypt",
+   "remote": true,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 65,
+   "reasons": [
+    "Asks for a pharmacy background",
+    "Matches your hospital experience",
+    "Open to Egypt",
+    "Remote / home-based"
+   ],
+   "areas": [
+    "Hospital & clinical"
+   ],
+   "role": false,
+   "facts": {
+    "quals": "PharmD, B.Pharm",
+    "years": 2
+   },
+   "apply_email": "",
+   "snippet": "Remote. Company: AllCare.ai | Healthcare Concierge (Care Partner) | Remote (Egypt-based) The Mission AllCare.ai is an AI-powered healthcare delivery platform that acts as the easy button for Assisted Living operators. We combine advanced artificial intelligence with compassionate onsite care to eliminate the logistical chaos of senior living healthcare. Instead of operators coordinating appointments, transport, and v",
+   "details": "Remote. Company: AllCare.ai | Healthcare Concierge (Care Partner) | Remote (Egypt-based) The Mission AllCare.ai is an AI-powered healthcare delivery platform that acts as the easy button for Assisted Living operators. We combine advanced artificial intelligence with compassionate onsite care to eliminate the logistical chaos of senior living healthcare. Instead of operators coordinating appointments, transport, and vendors, our technology and field teams bring the entire clinic directly to the resident's doorstep. We don't just coordinate care — we deliver care. The Growth We are in a phase of exponential expansion driven by urgent market demand. Today, we support care delivery for over 5,000 residents across California, and we have been doubling our resident base every three months. We're building a remote Healthcare Concierge team in Egypt to serve as the relationship backbone of our business as we scale. The Opportunity This role is for a pharmacist who believes customer service is a craft — not a call queue. Internally, Healthcare Concierges at AllCare are called Care Partners — the single point of contact for every facility, resident, and family we serve. You'll be assigned a portfolio of Assisted Living facilities in California and become their Care Partner: the one person they call when something matters, and the one person they hear from when we're getting ahead of a problem they didn't know they had yet. Every facility in AllCare's network gets a Primary and Secondary Care Partner. You'll be one or the other. Administrators, nurses, and families will know your name. You'll know their residents by name. Your pharmacy background is core to this role — medication reconciliation, pharmacy coordination, and clinical judgment on drug-related questions run through you",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "biologicsqualitycontrolsectionheadevapharma",
+   "title": "Biologics Quality Control Section Head",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/ibj37pZbCPVD6YxQXXvmeP/biologics-quality-control-section-head-in-6th-of-october-city-at-eva-pharma",
+   "location": "6th of October City, Giza Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 64,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Asks 5+ years"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "years": 6,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking an experienced Biologics QC Section Head to lead laboratory operations, ensuring the quality",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking an experienced Biologics QC Section Head to lead laboratory operations, ensuring the quality, safety, and compliance of biological and biosimilar products through robust analytical testing and biological activity assessment. Key Responsibilities: Lead QC testing and characterization of biological and biosimilar products in compliance with GMP requirements and approved specifications. Oversee analytical testing using LC-MS/QTOF, HPLC, ELISA, IEF, SDS-PAGE, and microplate readers. Lead bioassay testing for biological activity and potency, including assay execution, data interpretation, troubleshooting, and validation, ensuring reliable and scientifically sound results. Manage analytical method transfer, verification, validation, and troubleshooting for new and existing products. Review analytical data and lead investigations into OOS/OOT results, deviations, and laboratory incidents, ensuring effective root-cause analysis and CAPA implementation. Oversee stability testing and evaluation of biological product stability data. Ensure compliance with GMP, data integrity requirements, and applicable regulatory standards. Lead and develop the QC team, ensuring timely testing, laboratory efficiency, and continuous improvement. Support internal and external audits and regulatory inspections. Bachelor’s degree in Science, Biochemistry, Biotechnology, or a related field. 6+ years of experience in quality control or quality assurance within the pharmaceutical o",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualitycontrolsectionheadevapharma",
+   "title": "Quality Control Section Head",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/fPDAgaSmhA3S2AKYfUvkPH/quality-control-section-head-in-6th-of-october-city-at-eva-pharma",
+   "location": "6th of October City, Giza Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 64,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Asks 5+ years"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "years": 6,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Control Section Head to join our dynamic team. The ideal c",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Control Section Head to join our dynamic team. The ideal candidate will play a crucial role in maintaining the highest quality standards in our products and processes. Key Responsibilities: Investigate deviations, non-conformities, and out-of-specification results to identify root causes and implement corrective actions. Collaborate with production and quality assurance teams to ensure timely resolution of quality issues and enhance product quality. Assist in stability studies and evaluate shelf-life data for finished products. Monitor compliance with Good Manufacturing Practices (GMP) and quality standards throughout the production process. Participate in internal and external audits, providing necessary documentation and support. Bachelor’s degree in Science, Biochemistry, or a related field. 6+ years of experience in quality control or quality assurance within the pharmaceutical or related industry. Ability to work effectively in a team environment and adapt to changing priorities.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "seniorqualitycontrolspecialistevapharma",
+   "title": "Senior Quality Control Specialist",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/hNKcKrN51YfMsAj838rYga/senior-quality-control-specialist-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 61,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Senior level"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "years": 2,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Senior Quality Control Specialist to join our dynamic team. The id",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Senior Quality Control Specialist to join our dynamic team. The ideal candidate will play a crucial role in maintaining the highest quality standards in our products and processes. Key Responsibilities: Investigate deviations, non-conformities, and out-of-specification results to identify root causes and implement corrective actions. Collaborate with production and quality assurance teams to ensure timely resolution of quality issues and enhance product quality. Assist in stability studies and evaluate shelf-life data for finished products. Monitor compliance with Good Manufacturing Practices (GMP) and quality standards throughout the production process. Participate in internal and external audits, providing necessary documentation and support. Bachelor’s degree in Science, Biochemistry, or a related field. Fluency in English. 2-4 years of experience in quality control or quality assurance within the pharmaceutical or related industry. Ability to work effectively in a team environment and adapt to changing priorities.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualityassurancesectionheadevapharma",
+   "title": "Quality Assurance Section Head",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/ePvNBtBL3CqKn1tncfvU4m/quality-assurance-section-head-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 56,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Asks 7+ years"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 7,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Quality Assurance Section Head to join our dynamic team. The idea",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary: We are seeking a passionate and talented Quality Assurance Section Head to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: Lead the Quality Assurance activities related to validation for both sterile and non-sterile operations , ensuring all validation processes comply with regulatory and cGMP requirements. Ensure the planning, execution, and monitoring of validation activities across manufacturing processes and systems. Collaborate with manufacturing, engineering, and technical teams to ensure validated processes are maintained and continuously improved . Conduct internal audits and assessments of validation activities, documentation, and systems to ensure compliance and identify areas for improvement. Manage and coordinate CAPA (Corrective and Preventive Action) related to validation findings and quality issues, ensuring timely resolution. Support technology transfer and new product introduction , ensuring validation requirements are properly implemented. Lead training initiatives to enhance staff understanding of validation practices, sterile and non-sterile operations, and cGMP requirements . Bachelor’s degree in Pharmacy, Chemistry, or a related field. 7–8 years of experience in Quality Assurance within the pharmaceutical industry, with strong expertise in validation activities for both sterile ",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualitycompliancesectionheadevapharma",
+   "title": "Quality Compliance Section Head",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/vAEw1Eprz4mECiu25VcUBg/quality-compliance-section-head-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 56,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Asks 5+ years"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 6
+   },
+   "apply_email": "",
+   "snippet": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Compliance Section Head to join our dynamic team. The ideal candidat",
+   "details": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Quality Compliance Section Head to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities: • Manage the site's deviation system, ensuring timely investigation, root cause analysis, and closure of quality events. • Oversee change control activities, ensuring all changes are properly assessed, approved, and implemented in compliance with GMP requirements. • Coordinate and review annual Product Quality Reviews (PQRs), analyze quality trends, and support continuous improvement initiatives. • Manage internal audits, support regulatory and customer inspections, and ensure timely closure of audit observations. • Review, monitor, and verify the effectiveness of CAPAs resulting from deviations, audits, complaints, and quality reviews. • Monitor quality compliance KPIs and prepare periodic reports for management. • Ensure GMP compliance across site operations and support inspection readiness activities. • Coach and support team members while promoting a strong quality culture across the site. • Bachelor's degree in Pharmacy. • 6–8 years of experience in Pharmaceutical Quality Assurance. • Previous experience in Quality Compliance, including deviations, change controls, audits, CAPAs, and PQRs. • Strong knowledge of GMP requirements and pharmaceutical quality systems. • Experience in handl",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualityassurancesectionheadfmcgcompany",
+   "title": "Quality Assurance Section Head - FMCG",
+   "org": "Company",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/nMboyN1gAdu3a2HJENPevx/quality-assurance-section-head---fmcg-in-el-sheikh-zayed-city-at-company",
+   "location": "El Sheikh Zayed City, Giza Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 56,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Asks 7+ years"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "years": 7,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Job Summary Rosalte is seeking an experienced and proactive Quality Assurance Section Head to lead and enhance our food safety and quality systems across production operations. The role will be responsible for ensuring full compliance with international standards, maintaining product excellence, and driving continuous improvement within our manufacturing processes. Key Responsibilities • Lead and o",
+   "details": "Full-time On-site. Job Summary Rosalte is seeking an experienced and proactive Quality Assurance Section Head to lead and enhance our food safety and quality systems across production operations. The role will be responsible for ensuring full compliance with international standards, maintaining product excellence, and driving continuous improvement within our manufacturing processes. Key Responsibilities • Lead and oversee all quality assurance and food safety activities across production lines. • Ensure compliance with BRCGS, FSSC 22000, HACCP, ISO 22000, and GMP standards. • Develop, implement, and maintain HACCP plans and food safety procedures. • Monitor Critical Control Points (CCPs) and ensure adherence to safety protocols. • Plan and lead internal, external, and certification audits. • Handle customer complaints, perform root cause analysis, and implement CAPA. • Establish and manage supplier qualification and audit processes. • Ensure compliance with local regulatory requirements and food safety laws. • Collaborate with production, operations, and management teams to improve product quality and efficiency. • Track, analyze, and report quality KPIs and performance metrics. • Lead and develop the QA team, ensuring high performance and continuous growth. • Implement and utilize ERP systems (e.g., Odoo) for quality management and reporting. Requirements • Bachelor’s degree in Food Science, Agricultural Sciences, or a related field. • Minimum 7–10 years of experience in Quality Assurance within the food industry. • Proven experience in leading QA teams and managing multiple production lines. • Strong expertise in: • BRCGS (Issue 8 & 9) • FSSC 22000 (V6) • HACCP • ISO 22000 • Experience in audit management and certification processes. • Strong knowledge of food safety",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "productionplannerevapharma",
+   "title": "Production Planner",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/tBSo9MREnV88EMxhXvx6jm/production-planner-in-6th-of-october-city-at-eva-pharma",
+   "location": "6th of October City, Giza Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 51,
+   "reasons": [
+    "Asks for a pharmacy background",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": false,
+   "facts": {
+    "quals": "B.Pharm"
+   },
+   "apply_email": "",
+   "snippet": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we provide a dynamic and supportive work environment that encourages innovation and professional growth. Job Summary: We are looking for skilled production Planner to Support the execution of weekly production plans by en",
+   "details": "On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we provide a dynamic and supportive work environment that encourages innovation and professional growth. Job Summary: We are looking for skilled production Planner to Support the execution of weekly production plans by ensuring alignment between demand, production capacity, and material availability. Key responsibilities: Support production planning activities and maintain the Master Production Schedule (MPS). Conduct capacity analysis and support scenario planning to optimize production resources. Coordinate with Supply Chain to ensure timely material availability. Monitor and analyze key planning KPIs, including Plan Adherence, OTIF, and Capacity Utilization. Collaborate closely with Production, QA/QC, Warehouse, Engineering, and Supply Chain teams to ensure smooth production execution. Identify planning gaps and support corrective actions to improve production efficiency. Bachelor's Degree in Pharmacy. 0–2 years of experience in Production Planning, Production, or Quality Assurance within the pharmaceutical industry. Advanced Microsoft Excel skills and strong ERP knowledge; Oracle experience is preferred. Strong understanding of production processes, capacity planning, and material availability. Approval from the Direct Manager is required for internal candidates.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "groupdirectorofqualityassurancecomplianceonhire",
+   "title": "Group Director of Quality Assurance & Compliance",
+   "org": "On-Hire",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/69whVGns2YLRUEXvP8cEV7/group-director-of-quality-assurance-%26-compliance-in-cairo-at-on-hire",
+   "location": "Cairo, Cairo Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 49,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo",
+    "Senior level",
+    "Asks 7+ years"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 12,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. A leading company in the beauty and personal care industry is seeking an experienced Director of Quality Assurance & Compliance to lead quality management, regulatory compliance, and product safety across its operations. The ideal candidate will ensure that all products meet applicable quality standards, regulatory requirements, and consumer safety expectations while driving continuous improvement ",
+   "details": "Full-time On-site. A leading company in the beauty and personal care industry is seeking an experienced Director of Quality Assurance & Compliance to lead quality management, regulatory compliance, and product safety across its operations. The ideal candidate will ensure that all products meet applicable quality standards, regulatory requirements, and consumer safety expectations while driving continuous improvement across manufacturing and supply chain processes. ROLE PURPOSE: The role will be responsible for building one quality governance system across all manufacturing sites, strengthening GMP compliance, improving audit readiness, and creating a strong quality culture across the organization. The role should operate independently from Operations and Plant Management, with direct access to the CEO / Executive Management when required. KEY RESPONSIBILITIES: 1. GROUP QUALITY GOVERNANCE - Establish one unified Group Quality Management System. - Define Group quality policies, standards and minimum requirements. - Ensure consistent implementation across all manufacturing sites. - Standardize quality governance across Cosmetics, Aerosols, Nutrition and Packaging operations where applicable. 2. GMP & COMPLIANCE - Lead GMP compliance across all manufacturing sites. - Ensure compliance with ISO 22716 and other applicable quality standards. - Conduct regular internal quality and GMP audits. - Identify systemic quality risks before they become customer or regulatory issues. - Maintain continuous audit readiness. 3. CAPA, DEVIATION & CHANGE CONTROL Build and govern Group-level systems for: - Deviations - CAPA - Change Control - OOS / OOT - Root Cause Analysis - Quality Risk Management Ensure corrective actions address the root cause and are not closed only as documentation. 4. ",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "pspteleeducatorlimitlesscare",
+   "title": "PSP Tele Educator",
+   "org": "Limitless Care",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/hpD4Sf3wf2Y8X87qBuWE8T/psp-tele-educator-in-cairo-at-limitless-care",
+   "location": "Cairo, Cairo Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 45,
+   "reasons": [
+    "Asks for a pharmacy background",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Medical information"
+   ],
+   "role": false,
+   "facts": {
+    "quals": "B.Pharm",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Limitless Care seeks for \"PSP Tele-Educator\" PSP Tele-Educator plays a crucial role in supporting patients on their healthcare journeys. You will be responsible for providing education and support to patients via telephonic and digital channels. This role requires strong communication, interpersonal, and problem-solving skills, as well as a deep understanding of patient needs and the healthcare sys",
+   "details": "Full-time On-site. Limitless Care seeks for \"PSP Tele-Educator\" PSP Tele-Educator plays a crucial role in supporting patients on their healthcare journeys. You will be responsible for providing education and support to patients via telephonic and digital channels. This role requires strong communication, interpersonal, and problem-solving skills, as well as a deep understanding of patient needs and the healthcare system. Qualifications: Bachelor's degree in Pharmacy. Experience from 0 to 2 years in PSP field. Lived closest to downtown. Excellent communication and interpersonal skills, both written and verbal. Excellent computer and technology skills, including proficiency in video conferencing platforms. Ability to work independently and as part of a team. Empathy and compassion for patients. Excellent problem-solving and critical-thinking skills. Conducting educational sessions with patients via phone conferencing on various topics related to their specific conditions and medications. Answering patient questions and addressing concerns related to their treatment plans. Providing emotional support and encouragement to patients throughout their treatment journey. Monitoring patient adherence to treatment plans and identifying potential barriers to adherence. Maintaining accurate and up-to-date patient records in electronic health records systems. Staying current on the latest medical information and treatment guidelines.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "omnichannelengagementspecialistevapharma",
+   "title": "Omnichannel Engagement Specialist",
+   "org": "Eva Pharma",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/3HASbMkZL3vYPFBwz1iV1v/omnichannel-engagement-specialist-in-giza-at-eva-pharma",
+   "location": "Giza, El Omraniya, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 45,
+   "reasons": [
+    "Asks for a pharmacy background",
+    "Arabic is a plus",
+    "Based in Greater Cairo"
+   ],
+   "areas": [],
+   "role": false,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 3,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Omnichannel Engagement Specialist to join our dynamic team. The id",
+   "details": "Full-time On-site. Join EVA Pharma, a leading pharmaceutical company dedicated to empowering the fight for Health and well-being as a fundamental human right. Recognized and certified as a best place to work, we are committed to fostering a supportive and innovative environment for our team members. Job Summary We are seeking a passionate and talented Omnichannel Engagement Specialist to join our dynamic team. The ideal candidate will contribute to our mission of enhancing human health and well-being, ensuring that we meet the highest standards of excellence in our industry. Key Responsibilities Lead and execute the omnichannel engagement strategy for the Saudi cluster, aligned with global direction and business objectives. Design customer segmentation and targeted engagement blueprints using HCP behavior, prescription data, and insights to define optimal channel mix, frequency, and personalization. Plan and deliver end-to-end omnichannel campaigns across digital, virtual, email, and physical channels, ensuring seamless customer journeys. Develop, localize, and deploy compliant multimedia content in collaboration with Medical, Regulatory, and Marketing teams. Monitor HCP interactions, SLAs, and engagement performance metrics, continuously optimizing effectiveness, impact, and ROI. Build and maintain strong relationships with healthcare stakeholders through regular field visits and representation at key medical events in Saudi Arabia. Bachelor’s degree in Pharmacy, Life Sciences, or a related field (MBA is a plus). Minimum 3+ years of pharmaceutical commercial experience (sales and/or marketing), including 2+ years in omnichannel or digital roles. Strong expertise in customer segmentation, behavioral targeting, and data-driven omnichannel engagement and campaign executio",
+   "first_seen": "2026-12-13T22:00:35Z"
   }
  ],
  "seen": {
@@ -132,9 +1066,37 @@
   "procurementofficerp3unitednationsofficeo": "2026-12-03T04:33:00Z",
   "regulatoryaffairssectionheadgsk": "2026-12-04T05:41:21Z",
   "seniorqualitycontrolanalystfgviatris": "2026-12-10T20:30:35Z",
-  "qualitycontrolprofessionalrawmaterialspackagingsanofi": "2026-12-13T20:45:15Z"
+  "qualitycontrolprofessionalrawmaterialspackagingsanofi": "2026-12-13T20:45:15Z",
+  "pharmacovigilancespecialistevapharma": "2026-12-13T22:00:35Z",
+  "regulatoryaffairsprofessionaleuropeclusterevapharma": "2026-12-13T22:00:35Z",
+  "medicaldevicesregulatoryaffairsspecialistcompany": "2026-12-13T22:00:35Z",
+  "regulatoryaffairsspecialistlimitlessnaturals": "2026-12-13T22:00:35Z",
+  "regulatoryaffairsspecialistevapharma": "2026-12-13T22:00:35Z",
+  "qualityassurancespecialistcompany": "2026-12-13T22:00:35Z",
+  "juniorqualitycontrollercompany": "2026-12-13T22:00:35Z",
+  "qualityassurancespecialistevapharma": "2026-12-13T22:00:35Z",
+  "sourcingspecialistevapharma": "2026-12-13T22:00:35Z",
+  "sourcingprofessionalevapharma": "2026-12-13T22:00:35Z",
+  "qualityassurancesupervisorevapharma": "2026-12-13T22:00:35Z",
+  "qualitycontrolspecialistevapharma": "2026-12-13T22:00:35Z",
+  "qualitycontrolspecialistcompany": "2026-12-13T22:00:35Z",
+  "qcspecialistcompany": "2026-12-13T22:00:35Z",
+  "seniorvaccinequalityassurancespecialistevapharma": "2026-12-13T22:00:35Z",
+  "botsupportspecialistglobalremotetjmlabs": "2026-12-13T22:00:35Z",
+  "seniorqualityassurancespecialistevapharma": "2026-12-13T22:00:35Z",
+  "healthcareconciergecarepartneryalent": "2026-12-13T22:00:35Z",
+  "biologicsqualitycontrolsectionheadevapharma": "2026-12-13T22:00:35Z",
+  "qualitycontrolsectionheadevapharma": "2026-12-13T22:00:35Z",
+  "seniorqualitycontrolspecialistevapharma": "2026-12-13T22:00:35Z",
+  "qualityassurancesectionheadevapharma": "2026-12-13T22:00:35Z",
+  "qualitycompliancesectionheadevapharma": "2026-12-13T22:00:35Z",
+  "qualityassurancesectionheadfmcgcompany": "2026-12-13T22:00:35Z",
+  "productionplannerevapharma": "2026-12-13T22:00:35Z",
+  "groupdirectorofqualityassurancecomplianceonhire": "2026-12-13T22:00:35Z",
+  "pspteleeducatorlimitlesscare": "2026-12-13T22:00:35Z",
+  "omnichannelengagementspecialistevapharma": "2026-12-13T22:00:35Z"
  },
- "quote_index": 11,
+ "quote_index": 12,
  "links": {
   "57357": {
    "state": "unknown",
@@ -252,8 +1214,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "unknown",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "forasna": {
@@ -275,19 +1237,20 @@
  "health": {
   "Remotive": 0,
   "Jobicy": 0,
+  "RemoteOK": 0,
   "Working Nomads": 0,
   "Merck KGaA": 0,
-  "RemoteOK": 0,
-  "Himalayas": 0,
   "Boehringer Ingelheim": 0,
+  "Himalayas": 0,
   "IOM": 0,
-  "Health companies": 0,
+  "Workable": 0,
   "UN Careers": 0,
+  "Health companies": 0,
   "UNDP": 0,
   "ICRC": 0,
   "Impactpool": 0,
-  "UNHCR, WFP": 5,
-  "Pharma companies": 2,
-  "CROs": 2
+  "UNHCR, WFP": 6,
+  "CROs": 3,
+  "Pharma companies": 3
  }
 }
