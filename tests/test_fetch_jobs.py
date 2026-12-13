@@ -250,6 +250,26 @@ class NewSources(unittest.TestCase):
         self.assertTrue(jobs[0]["pharma"])
         self.assertTrue(jobs[0]["url"].endswith("/job/R123"))
 
+    def test_workable_jobs_in_egypt(self):
+        page = json.dumps({"jobs": [{
+            "id": "1", "title": "Pharmacovigilance Specialist", "url": "https://jobs.workable.test/1",
+            "employmentType": "Part-time", "workplace": "hybrid",
+            "description": "<p>Bachelor's degree in Pharmacy.</p>", "requirementsSection": "",
+            "location": {"city": "Giza", "subregion": "El Omraniya", "countryName": "Egypt"},
+            "company": {"title": "Eva Pharma"}}]})
+        with mock.patch.object(f, "http", lambda url, **kw: page):
+            jobs = f.src_workable()
+        self.assertEqual(len(jobs), 1)
+        j = jobs[0]
+        self.assertEqual((j["org"], j["location"], j["remote"]), ("Eva Pharma", "Giza, El Omraniya, Egypt", False))
+        self.assertEqual(f.key_facts(j).get("contract"), "Part-time")
+        self.assertIn("Based in Greater Cairo", f.score(j)[1])
+
+    def test_engineers_and_assistants_at_pharmacy_companies_are_hidden(self):
+        for t in ("Backend Engineer, Pharmacy Integrations", "Executive Assistant - Global Supply Chain"):
+            self.assertIsNone(f.score(job(t, "Pharmacy degree. Pharmacist. Medicines supply chain.",
+                                          location="Cairo, Egypt", remote=False)), t)
+
     def test_successfactors_tile_layout_gives_the_location(self):
         page = ('<li class="job-tile job-id-1 job-row-index-1"><a href="/job/Cairo-QA-Pharmacist/1/">QA Pharmacist</a>'
                 '<div class="section-field location fontcolor1"><span>Location</span> Cairo, Egypt</div></li>')

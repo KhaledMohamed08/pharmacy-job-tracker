@@ -29,6 +29,7 @@ It runs for free: GitHub runs the search and hosts the page, and Telegram bots c
 | Ergomed (PrimeVigilance), AbbVie, Veeva | Drug safety, pharma and life-science software jobs |
 | UN Careers, UNHCR, WFP, UNDP, IOM, ICRC | Their own career sites. UNICEF's site blocks automated access, so its jobs come through Impactpool |
 | Impactpool | Jobs from WHO and many other UN agencies and NGOs, searched for pharmacy and medicines roles |
+| Workable | Job board used by many Egyptian companies, such as EVA Pharma, searched for jobs in Egypt, including remote ones |
 | Himalayas, Remotive, RemoteOK, Working Nomads, Jobicy | Remote job boards |
 
 AI-training gigs, such as "pharmacist AI trainer", are filtered out. Wuzzuf, Bayt and LinkedIn block automated access and aren't searched, so set up their own free job alerts. Most Cairo hospital jobs are posted there.
@@ -38,7 +39,7 @@ To add a pharma company or CRO that uses Workday (its careers address contains `
 ## Using the dashboard
 
 - **Lists:** All jobs, Pharmacy roles, Cairo & Egypt, Remote and My list.
-- **Narrow down:** combine Arabic a plus, UN & NGOs, Pharma & CROs, Closing this week, Up to 3 years and New with a practice area: Hospital & clinical, Drug safety, Regulatory, Medical information, Quality, or Supply & procurement.
+- **Narrow down:** combine Arabic a plus, UN & NGOs, Pharma & CROs, Closing this week, Up to 3 years, Part-time & freelance and New with a practice area: Hospital & clinical, Drug safety, Regulatory, Medical information, Quality, or Supply & procurement.
 - **Match label:** every job shows Strong, Good or Possible match, based on a score out of 100. Tap a job to see why it fits and any warnings.
 - **Key facts:** the qualifications it asks for (PharmD, B.Pharm, pharmacist licence, GCP), experience, contract type and pay appear when the posting states them.
 - **Bookmark:** tap it on a job to save it to My list.

@@ -372,6 +372,7 @@ const REFINE_BASE = [
   ["pharma", "Pharma & CROs", j => j.pharma],
   ["soon", "Closing this week", j => { const d = daysLeft(j.deadline); return d !== null && d <= 7; }],
   ["exp", "Up to 3 years", j => (j.facts || {}).years <= 3],
+  ["flex", "Part-time & freelance", j => ["Part-time", "Freelance", "Consultancy", "Contract"].includes((j.facts || {}).contract)],
   ["new", "New", isNew],
 ];
 const refineList = () => [...REFINE_BASE, ...areaChips()];

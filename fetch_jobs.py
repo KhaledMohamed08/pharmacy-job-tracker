@@ -509,6 +509,37 @@ def src_health_companies():
     return out
 
 
+WORKABLE_SEARCHES = ["pharmacist", "pharmacy", "pharmaceutical", "pharmacovigilance", "drug safety",
+                     "regulatory affairs", "medical information", "quality control", "quality assurance",
+                     "supply chain", "procurement", "medical", "clinical"]
+
+
+def src_workable():
+    """Workable's job board: many Egyptian companies, such as EVA Pharma, post their jobs there."""
+    out, seen = [], set()
+    for q in WORKABLE_SEARCHES:
+        token = None
+        for _ in range(3):
+            params = {"query": q, "location": "Egypt", **({"pageToken": token} if token else {})}
+            d = http_json("https://jobs.workable.com/api/v1/jobs?" + urllib.parse.urlencode(params))
+            for j in d.get("jobs", []):
+                if j["id"] in seen:
+                    continue
+                seen.add(j["id"])
+                l = j.get("location") or {}
+                loc = ", ".join(x for x in (l.get("city"), l.get("subregion"), l.get("countryName")) if x)
+                kind = (j.get("employmentType") or "").strip()
+                where = {"remote": "Remote", "hybrid": "Hybrid", "on_site": "On-site"}.get(j.get("workplace"), "")
+                text = " ".join(x for x in (f"{kind} {where}.", j.get("description"), j.get("requirementsSection"),
+                                            j.get("benefitsSection")) if x)
+                out.append(job("Workable", (j.get("company") or {}).get("title"), j.get("title"), j.get("url"),
+                               location=loc, text=text, remote=j.get("workplace") == "remote", level=kind))
+            token = d.get("nextPageToken")
+            if not token:
+                break
+    return out
+
+
 class FeedSkipped(Exception):
     """Source deliberately not fetched this run: don't retry, keep its previous jobs."""
     def __init__(self, message, ok=True):
@@ -575,6 +606,7 @@ SOURCES = {
     "Boehringer Ingelheim": src_boehringer, "Merck KGaA": src_merck_kgaa,
     "Health companies": src_health_companies, "Himalayas": src_himalayas, "Remotive": src_remotive,
     "RemoteOK": src_remoteok, "Working Nomads": src_workingnomads, "Jobicy": src_jobicy,
+    "Workable": src_workable,
 }
 
 
