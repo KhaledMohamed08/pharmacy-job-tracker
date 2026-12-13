@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:12:29Z",
+ "updated": "2026-12-13T22:35:43Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -10,13 +10,13 @@
   "Supply & procurement"
  ],
  "sources": {
-  "Working Nomads": {
-   "ok": true,
-   "count": 37
-  },
   "Remotive": {
    "ok": true,
    "count": 12
+  },
+  "Working Nomads": {
+   "ok": true,
+   "count": 37
   },
   "Jobicy": {
    "ok": true,
@@ -26,10 +26,6 @@
    "ok": true,
    "count": 100
   },
-  "Himalayas": {
-   "ok": true,
-   "count": 158
-  },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
@@ -37,6 +33,10 @@
   "Merck KGaA": {
    "ok": true,
    "count": 10
+  },
+  "Himalayas": {
+   "ok": true,
+   "count": 158
   },
   "Health companies": {
    "ok": true,
@@ -46,9 +46,13 @@
    "ok": true,
    "count": 1
   },
+  "Andalusia Hospitals": {
+   "ok": true,
+   "count": 110
+  },
   "Workable": {
    "ok": true,
-   "count": 314
+   "count": 316
   },
   "UN Careers": {
    "ok": true,
@@ -447,6 +451,40 @@
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
+   "id": "outpatientpharmacistandalusiahospitals",
+   "title": "Outpatient Pharmacist",
+   "org": "Andalusia Hospitals",
+   "source": "Andalusia Hospitals",
+   "feed": "Andalusia Hospitals",
+   "url": "https://people.andalusiagroup.net/open-vacancies/outpatient-pharmacist",
+   "location": "Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 83,
+   "reasons": [
+    "Pharmacy role",
+    "Matches your hospital experience",
+    "Check it's in Greater Cairo"
+   ],
+   "areas": [
+    "Hospital & clinical"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 1,
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Operation Excellence Process: · Dispensing Medication. · The pharmacist shall explain clearly to the patient in writing (labeling) and verbally about how to use the prescribed medicines, for how long duration and any precautions to be considered. · Reviewing patient records to ensure proper medication dosages are being administered · Contacting physicians in case of dose adjustment. · Dealing with cash money & credit",
+   "details": "Operation Excellence Process: · Dispensing Medication. · The pharmacist shall explain clearly to the patient in writing (labeling) and verbally about how to use the prescribed medicines, for how long duration and any precautions to be considered. · Reviewing patient records to ensure proper medication dosages are being administered · Contacting physicians in case of dose adjustment. · Dealing with cash money & credit amount. · Requesting needed drugs on daily basis. · Handling phone calls. · Helping patients to take their prescription as a whole through completing drugs from drug store when needed on time and by dispensing safe alternatives in case of drug unavailability. · Completes pharmacy operational requirements by organizing and directing technicians' work flow; verifying their preparation and pharmaceuticals; verifying order entries and charges. · Dispensing Credit Prescription (Including Patient Counseling + Dotcare Data Entry) · Prepare the prescribed medicines and shall check them for their expiry dates. The Pharmacist &/or Pharmacist assistant shall enter the prescription in the computer · Assist in providing training session to trainee pharmacists Customer Satisfaction Process: Reasonable waiting time. Ask patient if have any concerns about the medication. Provide reasonable patient privacy during discussion. Prescription filled accurately. Label readability and provision of understandable instruction. Treating with courtesy and respect. Education o Bachelor degree of pharmaceutical sciences Experience o Working as a community pharmacy for at least 1 year. health care Pharmacy 1 years of experience.",
+   "first_seen": "2026-12-13T22:35:43Z"
+  },
+  {
    "id": "medicalapprovallimitlesscare",
    "title": "Medical Approval",
    "org": "Limitless Care",
@@ -789,9 +827,10 @@
   "groupdirectorofqualityassurancecomplianceonhire": "2026-12-13T22:00:35Z",
   "pspteleeducatorlimitlesscare": "2026-12-13T22:00:35Z",
   "omnichannelengagementspecialistevapharma": "2026-12-13T22:00:35Z",
-  "medicalapprovallimitlesscare": "2026-12-13T22:12:29Z"
+  "medicalapprovallimitlesscare": "2026-12-13T22:12:29Z",
+  "outpatientpharmacistandalusiahospitals": "2026-12-13T22:35:43Z"
  },
- "quote_index": 13,
+ "quote_index": 14,
  "links": {
   "57357": {
    "state": "unknown",
@@ -929,8 +968,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -949,23 +988,146 @@
    "fails": 0
   }
  },
+ "watch": {
+  "cleopatra": {
+   "known": [
+    "Careers | Cleopatra Hospitals Group",
+    "عربي",
+    "Know your turn",
+    "Home",
+    "About us",
+    "About Group",
+    "Media Center",
+    "Facilites",
+    "Cairo Specialized Hospital",
+    "Cleopatra Hospital",
+    "Cleopatra Tagmoa Hospital",
+    "Cleopatra October Hospital",
+    "AlShrouk Hospital",
+    "Nile Badrawy Hospital",
+    "Queens Hospital",
+    "El Katib Hospital",
+    "Bedaya Hospital",
+    "Polyclinics",
+    "Pharmacies",
+    "Patient Area",
+    "Medical records",
+    "Insurance Partners",
+    "Health Hub",
+    "Patients Rights",
+    "Patients Responsibilities",
+    "Centers of Excellence",
+    "Cardiovascular Center",
+    "Oncology Center",
+    "Orthopedics Center",
+    "Neurology Center",
+    "Nephrology Center",
+    "Urology Center",
+    "Robotic and Advanced Surgeries Center",
+    "Minimally Invasive Spine Surgery Center",
+    "CleoDent Center",
+    "Medical Value Tourism",
+    "Request a Quote",
+    "Request Second Opinion",
+    "Medical Technologies",
+    "Careers",
+    "Investors",
+    "Create Account",
+    "Sign In",
+    "Book Your Visit",
+    "whatsapp",
+    "Feedback",
+    "It's All About Cleopatra",
+    "Why Work At CHG",
+    "Excellence",
+    "Care",
+    "Collaboration",
+    "Innovation",
+    "Proactive Ownership",
+    "Map and Contnet CHG",
+    "Recruitment",
+    "Training & Development",
+    "Performance",
+    "Benefits",
+    "Rewards",
+    "Life at CHG",
+    "Internship Program",
+    "Apply Now",
+    "CHG HR News",
+    "Agility",
+    "Customer Focus",
+    "Leading & Developing People",
+    "Innovating & Creating",
+    "Planning & Organizing",
+    "Driving Results",
+    "Effective Communication",
+    "Business Acumen",
+    "Problem Solving & Decision Making",
+    "Apply now to one of our current Vacancies",
+    "Modal title",
+    "Close",
+    "Link Medical ID",
+    "Thank you for your Survey",
+    "chatbot"
+   ],
+   "changed": null,
+   "new": []
+  },
+  "globemed": {
+   "known": [
+    "GlobeMed Egypt | Careers",
+    "Careers",
+    "BUILD YOUR CAREER PATH WITH GLOBEMED",
+    "VACANCIES",
+    "Account Executive (BSD)",
+    "Read More",
+    "Account Executive (NRD)",
+    "Customer Care Agent",
+    "Preauthorization Agent",
+    "Handling preauthorization requests & inquiries for maximum response quality to ensure unit development & clients’ satisfaction.",
+    "JOIN OUR TEAM",
+    "FAQs",
+    "PRIVACY POLICY & TERMS OF USE",
+    "Contact Us",
+    "Copyright © 2026 GlobeMed Egypt. All Rights Reserved."
+   ],
+   "changed": null,
+   "new": []
+  },
+  "eda": {
+   "known": [
+    "هيئة الدواء المصرية - الوظائف",
+    "عفواً , الموقع لا يدعم هذا المتصفح",
+    "سياسة ملفات الارتباط",
+    "الموقع يستخدم ملفات الارتباط Cookies ، وإذا تابعت التصفح فإنك توافق على هذا",
+    "أوافق",
+    "الرئيسية",
+    "عن الهيئة",
+    "الوظائف",
+    "جميع الحقوق محفوظة لدي هيئة الدواء 2021"
+   ],
+   "changed": null,
+   "new": []
+  }
+ },
  "health": {
-  "Working Nomads": 0,
   "Remotive": 0,
+  "Working Nomads": 0,
   "Jobicy": 0,
   "RemoteOK": 0,
-  "Himalayas": 0,
   "Boehringer Ingelheim": 0,
   "Merck KGaA": 0,
+  "Himalayas": 0,
   "Health companies": 0,
   "IOM": 0,
+  "Andalusia Hospitals": 0,
   "Workable": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
   "Impactpool": 0,
-  "UNHCR, WFP": 7,
-  "CROs": 4,
-  "Pharma companies": 4
+  "UNHCR, WFP": 8,
+  "CROs": 5,
+  "Pharma companies": 5
  }
 }
