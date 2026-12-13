@@ -13,6 +13,7 @@ import os
 import re
 import smtplib
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -179,13 +180,47 @@ CRO_WORKDAY = [
     ("ICON", "icon.wd3", "icon", "broadbean_external"),
 ]
 PHARMA_SEARCHES = ["Egypt"]
-CRO_SEARCHES = ["Egypt", "pharmacovigilance", "drug safety", "medical information", "regulatory affairs"]
+CRO_SEARCHES = ["Egypt"]  # topic searches only found jobs tied to other countries, and Workday limits requests
+
+
+# Workday refuses GitHub's servers when they send many requests at once (HTTP 429).
+# So all Workday requests go one at a time with a short gap, and a refusal waits and retries.
+WORKDAY_LOCK = threading.Lock()
+WORKDAY_LAST = [0.0]
+WORKDAY_GAP = float(os.environ.get("WORKDAY_GAP", 0.7))
+WORKDAY_WAITS = (10, 25, 45)
+FAILED_ORGS = set()  # companies that failed in a source that otherwise worked: keep their old jobs
+
+
+def workday_json(url, data=None, timeout=60):
+    with WORKDAY_LOCK:
+        for attempt, wait in enumerate(WORKDAY_WAITS + (None,)):
+            pause = WORKDAY_LAST[0] + WORKDAY_GAP - time.time()
+            if pause > 0:
+                time.sleep(pause)
+            try:
+                return http_json(url, data=data, timeout=timeout, retries=1)
+            except urllib.error.HTTPError as e:
+                if e.code not in (429, 502, 503, 504) or wait is None:
+                    raise
+                after = e.headers.get("Retry-After", "") if e.headers else ""
+                wait = min(int(after), 60) if after.isdigit() else wait
+                if DEADLINE[0] and time.time() + wait > DEADLINE[0]:
+                    raise
+                print(f"Workday: HTTP {e.code}, waiting {wait}s", file=sys.stderr)
+                time.sleep(wait)
+            finally:
+                WORKDAY_LAST[0] = time.time()
+
+
+def error_name(e):
+    return f"HTTP {e.code}" if isinstance(e, urllib.error.HTTPError) else type(e).__name__
 
 
 def workday_postings(api, search="", limit=600):
     offset, posts = 0, []
     while offset < limit:
-        d = http_json(api + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": search},
+        d = workday_json(api + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": search},
                       timeout=60)
         posts += d.get("jobPostings", [])
         offset += 20
@@ -198,7 +233,7 @@ def workday_job(org, api, site, p, intl, pharma=False):
     title, loc = p.get("title", ""), p.get("locationsText", "")
     text, deadline = "", None
     try:
-        info = http_json(api + p["externalPath"], timeout=60).get("jobPostingInfo", {})
+        info = workday_json(api + p["externalPath"]).get("jobPostingInfo", {})
         text = info.get("jobDescription", "")
         loc = info.get("location", loc)
         deadline = info.get("endDate")
@@ -243,7 +278,7 @@ def workday_company(company, searches):
         if p.get("externalPath") in seen:
             continue
         seen.add(p.get("externalPath"))
-        if plausible(p.get("title", ""), p.get("locationsText", "")):
+        if reachable(p.get("title", ""), p.get("locationsText", "")):
             out.append(workday_job(org, api, site, p, False, pharma=True))
     return out
 
@@ -257,7 +292,8 @@ def workday_search(companies, searches):
             try:
                 out += f.result()
             except Exception as e:
-                failed.append(f"{futs[f]}: {type(e).__name__}")
+                failed.append(f"{futs[f]}: {error_name(e)}")
+                FAILED_ORGS.add(futs[f])
     if len(failed) == len(companies):
         raise RuntimeError("; ".join(failed)[:200])
     if failed:
@@ -271,6 +307,13 @@ def src_pharma_companies():
 
 def src_cros():
     return workday_search(CRO_WORKDAY, CRO_SEARCHES)
+
+
+def reachable(title, location):
+    """Company jobs are only opened if they could be in Egypt or remote. Each opening is a request,
+    and Workday refuses too many, so a drug safety job in India isn't worth one."""
+    return bool(HOME.search(location) or looks_remote(title, location)
+                or re.search(r"\d+ locations", location, re.I))
 
 
 def plausible(title, location):
@@ -788,6 +831,7 @@ def merge_duplicates(ordered):
 
 def main():
     DEADLINE[0] = time.time() + RUN_LIMIT
+    FAILED_ORGS.clear()
     previous, seen, quote_index, old_links, old_health = {}, {}, 0, {}, {}
     if OUT.exists():
         try:
@@ -819,7 +863,8 @@ def main():
             except FeedSkipped as e:
                 status[name] = {"ok": e.ok, "count": 0, "kept": True, "error": str(e)[:200]}
             except Exception as e:
-                status[name] = {"ok": False, "error": str(e)[:200]}
+                status[name] = {"ok": False, "error": (str(e) if isinstance(e, RuntimeError) else
+                                                       f"{error_name(e)}: {e}")[:200]}
             print(f"{name:16} {status[name]}", file=sys.stderr)
 
     jobs = {}
@@ -852,7 +897,8 @@ def main():
     # A source that failed today keeps yesterday's jobs instead of emptying the list.
     failed = {name for name, st in status.items() if not st["ok"] or st.get("kept")}
     for k, p in previous.items():
-        if k not in jobs and p.get("feed", p["source"]) in failed and (p["deadline"] or "9") >= iso(NOW):
+        if k not in jobs and (p.get("feed", p["source"]) in failed or p["org"] in FAILED_ORGS) \
+                and (p["deadline"] or "9") >= iso(NOW):
             jobs[k] = p
 
     ordered = merge_duplicates(sorted(jobs.values(), key=lambda x: (-x["score"], x["deadline"] or "9")))

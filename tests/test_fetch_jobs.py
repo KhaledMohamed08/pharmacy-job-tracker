@@ -272,6 +272,43 @@ class TimeLimit(unittest.TestCase):
                 f.http("https://example.test/")
 
 
+class WorkdayLimits(unittest.TestCase):
+    def test_refused_requests_wait_and_retry(self):
+        calls = []
+
+        def fake(url, data=None, **kw):
+            calls.append(url)
+            if len(calls) < 3:
+                raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
+            return {"total": 0}
+        with mock.patch.object(f, "http_json", fake), mock.patch.object(f.time, "sleep", lambda s: None):
+            self.assertEqual(f.workday_json("https://x.test/jobs"), {"total": 0})
+        self.assertEqual(len(calls), 3)
+
+    def test_other_errors_are_not_retried(self):
+        def fake(url, data=None, **kw):
+            raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
+        with mock.patch.object(f, "http_json", fake), mock.patch.object(f.time, "sleep", lambda s: None):
+            with self.assertRaises(urllib.error.HTTPError):
+                f.workday_json("https://x.test/jobs")
+
+    def test_company_jobs_far_away_are_not_opened(self):
+        self.assertTrue(f.reachable("Drug Safety Associate", "Cairo, Egypt"))
+        self.assertTrue(f.reachable("Drug Safety Associate", "3 Locations"))
+        self.assertTrue(f.reachable("Drug Safety Associate", "Remote, EMEA"))
+        self.assertFalse(f.reachable("Drug Safety Associate", "Bangalore, India"))
+
+    def test_failures_name_the_http_code(self):
+        companies = [("A", "a.wd1", "a", "S"), ("B", "b.wd1", "b", "S")]
+
+        def fake(url, data=None, **kw):
+            raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
+        with mock.patch.object(f, "http_json", fake), mock.patch.object(f.time, "sleep", lambda s: None), \
+             mock.patch.object(f, "FAILED_ORGS", set()):
+            with self.assertRaisesRegex(RuntimeError, "HTTP 429"):
+                f.workday_search(companies, ["Egypt"])
+
+
 class ApplyEmail(unittest.TestCase):
     def test_only_addresses_given_for_applying(self):
         self.assertEqual(f.apply_email("Please send your CV to jobs@acme.org by Friday."), "jobs@acme.org")
@@ -303,6 +340,17 @@ class DailyRun(Run):
         self.assertEqual(len(d["jobs"]), 1)
         self.run_day(good)
         self.assertEqual(self.texts(), [])
+
+    def test_a_company_that_failed_keeps_its_jobs(self):
+        both = [job("Clinical Pharmacist", "Hospital pharmacy", org="X"),
+                job("Hospital Pharmacist", "Hospital pharmacy", org="Y")]
+        self.run_day({"A": lambda: both})
+
+        def partly():
+            f.FAILED_ORGS.add("X")
+            return both[1:]
+        d = self.run_day({"A": partly})
+        self.assertEqual(sorted(j["org"] for j in d["jobs"]), ["X", "Y"])
 
     def test_each_alert_gets_a_new_intro(self):
         intros = []
