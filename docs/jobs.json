@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:17:43Z",
+ "updated": "2026-12-13T21:34:12Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -9,25 +9,25 @@
   "Supply & procurement"
  ],
  "sources": {
-  "Jobicy": {
-   "ok": true,
-   "count": 100
-  },
   "Remotive": {
    "ok": true,
    "count": 12
+  },
+  "Jobicy": {
+   "ok": true,
+   "count": 100
   },
   "Working Nomads": {
    "ok": true,
    "count": 37
   },
-  "RemoteOK": {
-   "ok": true,
-   "count": 100
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
+  },
+  "RemoteOK": {
+   "ok": true,
+   "count": 100
   },
   "Himalayas": {
    "ok": true,
@@ -37,13 +37,13 @@
    "ok": true,
    "count": 1
   },
-  "Health companies": {
-   "ok": true,
-   "count": 1056
-  },
   "IOM": {
    "ok": true,
    "count": 1
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1056
   },
   "UN Careers": {
    "ok": true,
@@ -61,17 +61,17 @@
    "ok": true,
    "count": 86
   },
-  "Pharma companies": {
-   "ok": false,
-   "error": "GSK: OutOfTime; Pfizer: OutOfTime; Novartis: OutOfTime; AstraZeneca: OutOfTime; Sanofi: OutOfTime; Johnson & Johnson: OutOfTime; Abbott: OutOfTime; MSD: OutOfTime; Viatris: OutOfTime"
-  },
   "UNHCR, WFP": {
    "ok": false,
-   "error": "OutOfTime: run time limit reached"
+   "error": "Workday refused this server (the next run uses another one)"
+  },
+  "Pharma companies": {
+   "ok": false,
+   "error": "Workday refused this server (the next run uses another one)"
   },
   "CROs": {
    "ok": false,
-   "error": "IQVIA: OutOfTime; Thermo Fisher (PPD): OutOfTime; ICON: OutOfTime"
+   "error": "Workday refused this server (the next run uses another one)"
   }
  },
  "jobs": [
@@ -147,9 +147,9 @@
    "fails": 0
   },
   "alameda": {
-   "state": "broken",
-   "code": "URLError",
-   "fails": 1
+   "state": "ok",
+   "code": 200,
+   "fails": 0
   },
   "andalusia": {
    "state": "ok",
@@ -273,21 +273,21 @@
   }
  },
  "health": {
-  "Jobicy": 0,
   "Remotive": 0,
+  "Jobicy": 0,
   "Working Nomads": 0,
-  "RemoteOK": 0,
   "Merck KGaA": 0,
+  "RemoteOK": 0,
   "Himalayas": 0,
   "Boehringer Ingelheim": 0,
-  "Health companies": 0,
   "IOM": 0,
+  "Health companies": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
   "Impactpool": 0,
-  "Pharma companies": 1,
-  "UNHCR, WFP": 4,
-  "CROs": 1
+  "UNHCR, WFP": 5,
+  "Pharma companies": 2,
+  "CROs": 2
  }
 }
