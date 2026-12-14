@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:35:43Z",
+ "updated": "2026-12-14T21:55:22Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -14,29 +14,21 @@
    "ok": true,
    "count": 12
   },
-  "Working Nomads": {
-   "ok": true,
-   "count": 37
-  },
   "Jobicy": {
    "ok": true,
    "count": 100
+  },
+  "Working Nomads": {
+   "ok": true,
+   "count": 38
   },
   "RemoteOK": {
    "ok": true,
    "count": 100
   },
-  "Boehringer Ingelheim": {
-   "ok": true,
-   "count": 1
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
-  },
-  "Himalayas": {
-   "ok": true,
-   "count": 158
   },
   "Health companies": {
    "ok": true,
@@ -44,19 +36,27 @@
   },
   "IOM": {
    "ok": true,
-   "count": 1
+   "count": 3
   },
   "Andalusia Hospitals": {
    "ok": true,
    "count": 110
   },
-  "Workable": {
+  "Himalayas": {
    "ok": true,
-   "count": 316
+   "count": 158
   },
   "UN Careers": {
    "ok": true,
-   "count": 401
+   "count": 413
+  },
+  "Workable": {
+   "ok": true,
+   "count": 319
+  },
+  "Boehringer Ingelheim": {
+   "ok": true,
+   "count": 1
   },
   "UNDP": {
    "ok": true,
@@ -68,7 +68,7 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 86
+   "count": 84
   },
   "UNHCR, WFP": {
    "ok": false,
@@ -548,37 +548,6 @@
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
-   "id": "qualitycontrolspecialistcompany",
-   "title": "Quality Control Specialist",
-   "org": "Company",
-   "source": "Workable",
-   "feed": "Workable",
-   "url": "https://jobs.workable.com/view/6pQ9E8NFMfJaHBtgc7gqdy/quality-control-specialist-in-new-cairo-city-at-company",
-   "location": "New Cairo City, Cairo Governorate, Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": false,
-   "deadline": null,
-   "posted": null,
-   "score": 76,
-   "reasons": [
-    "Pharmacy role",
-    "Based in Greater Cairo"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "years": 2
-   },
-   "apply_email": "",
-   "snippet": "Contract On-site. About the Role Talent 360 seeking a detail-oriented and motivated Quality Control Specialist to join a leading biotechnology company specializing in molecular diagnostics and laboratory solutions. The successful candidate will be responsible for performing quality control activities, ensuring compliance with quality standards, and supporting the production of high-quality molecular diagnostic produc",
-   "details": "Contract On-site. About the Role Talent 360 seeking a detail-oriented and motivated Quality Control Specialist to join a leading biotechnology company specializing in molecular diagnostics and laboratory solutions. The successful candidate will be responsible for performing quality control activities, ensuring compliance with quality standards, and supporting the production of high-quality molecular diagnostic products. This role requires hands-on experience in DNA/RNA extraction and Real-Time PCR techniques. Key Responsibilities Perform quality control testing on raw materials, in-process samples, and finished products. Conduct DNA/RNA extraction and Real-Time PCR testing according to approved procedures and specifications. Review batch records, test results, and quality documentation to ensure accuracy and compliance. Ensure adherence to GMP requirements, Quality Management Systems (QMS), and internal quality procedures. Investigate, document, and report deviations, non-conformities, and quality-related issues. Maintain laboratory records and QC documentation in accordance with established procedures. Participate in method verification, validation, and continuous improvement initiatives. Support internal and external audits, inspections, and regulatory compliance activities. Ensure proper operation, maintenance, and calibration of laboratory equipment. Bachelor's degree in Biotechnology, Molecular Biology, Microbiology, Biochemistry, Pharmacy, Science, or a related field. 2–4 years of experience in a Quality Control role within biotechnology, molecular diagnostics, IVD, or pharmaceutical industries. Strong hands-on experience in DNA/RNA extraction and Real-Time PCR techniques is essential. Good understanding of GMP requirements and Quality Management Systems (QMS). St",
-   "first_seen": "2026-12-13T22:00:35Z"
-  },
-  {
    "id": "qcspecialistcompany",
    "title": "QC Specialist",
    "org": "Company",
@@ -608,6 +577,37 @@
    "apply_email": "",
    "snippet": "Full-time On-site. Join Reme-D at our facility in the New Cairo Industrial Area. We are looking for a qualified and detail-oriented Quality Control Specialist (2–4 years of experience) to join our team in the field of molecular diagnostics and laboratory testing. Key Responsibilities: -Perform QC testing of raw materials, in-process samples, and finished IVD products. -Perform routine DNA/RNA extraction and qPCR dete",
    "details": "Full-time On-site. Join Reme-D at our facility in the New Cairo Industrial Area. We are looking for a qualified and detail-oriented Quality Control Specialist (2–4 years of experience) to join our team in the field of molecular diagnostics and laboratory testing. Key Responsibilities: -Perform QC testing of raw materials, in-process samples, and finished IVD products. -Perform routine DNA/RNA extraction and qPCR detection runs in accordance with standard laboratory procedures. -Review batch records and ensure compliance with quality standards. -Ensure adherence to GMP and quality management systems. Requirements: -Bachelor’s degree in Science, Biotechnology, or a related field. -2–4 years of experience in QC within the IVD or molecular diagnostics field is preferred. -Strong hands-on experience with molecular techniques (Real-Time PCR preferred). -Strong attention to detail and documentation skills.",
+   "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "qualitycontrolspecialistcompany",
+   "title": "Quality Control Specialist",
+   "org": "Company",
+   "source": "Workable",
+   "feed": "Workable",
+   "url": "https://jobs.workable.com/view/6pQ9E8NFMfJaHBtgc7gqdy/quality-control-specialist-in-new-cairo-city-at-company",
+   "location": "New Cairo City, Cairo Governorate, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": false,
+   "deadline": null,
+   "posted": null,
+   "score": 76,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "years": 2
+   },
+   "apply_email": "",
+   "snippet": "Contract On-site. About the Role Reme-D is seeking for a detail-oriented and motivated Quality Control Specialist to join a leading biotechnology company specializing in molecular diagnostics and laboratory solutions. The successful candidate will be responsible for performing quality control activities, ensuring compliance with quality standards, and supporting the production of high-quality molecular diagnostic pro",
+   "details": "Contract On-site. About the Role Reme-D is seeking for a detail-oriented and motivated Quality Control Specialist to join a leading biotechnology company specializing in molecular diagnostics and laboratory solutions. The successful candidate will be responsible for performing quality control activities, ensuring compliance with quality standards, and supporting the production of high-quality molecular diagnostic products. This role requires hands-on experience in DNA/RNA extraction and Real-Time PCR techniques. Key Responsibilities Perform quality control testing on raw materials, in-process samples, and finished products. Conduct DNA/RNA extraction and Real-Time PCR testing according to approved procedures and specifications. Review batch records, test results, and quality documentation to ensure accuracy and compliance. Ensure adherence to GMP requirements, Quality Management Systems (QMS), and internal quality procedures. Investigate, document, and report deviations, non-conformities, and quality-related issues. Maintain laboratory records and QC documentation in accordance with established procedures. Participate in method verification, validation, and continuous improvement initiatives. Support internal and external audits, inspections, and regulatory compliance activities. Ensure proper operation, maintenance, and calibration of laboratory equipment. Bachelor's degree in Biotechnology, Molecular Biology, Microbiology, Biochemistry, Pharmacy, Science, or a related field. 2–4 years of experience in a Quality Control role within biotechnology, molecular diagnostics, IVD, or pharmaceutical industries. Strong hands-on experience in DNA/RNA extraction and Real-Time PCR techniques is essential. Good understanding of GMP requirements and Quality Management Systems (QMS).",
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
@@ -968,8 +968,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "unknown",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "forasna": {
@@ -1112,22 +1112,22 @@
  },
  "health": {
   "Remotive": 0,
-  "Working Nomads": 0,
   "Jobicy": 0,
+  "Working Nomads": 0,
   "RemoteOK": 0,
-  "Boehringer Ingelheim": 0,
   "Merck KGaA": 0,
-  "Himalayas": 0,
   "Health companies": 0,
   "IOM": 0,
   "Andalusia Hospitals": 0,
-  "Workable": 0,
+  "Himalayas": 0,
   "UN Careers": 0,
+  "Workable": 0,
+  "Boehringer Ingelheim": 0,
   "UNDP": 0,
   "ICRC": 0,
   "Impactpool": 0,
-  "UNHCR, WFP": 8,
-  "CROs": 5,
-  "Pharma companies": 5
+  "UNHCR, WFP": 9,
+  "CROs": 6,
+  "Pharma companies": 6
  }
 }
