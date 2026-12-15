@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:55:22Z",
+ "updated": "2026-12-15T08:23:44Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -30,45 +30,45 @@
    "ok": true,
    "count": 10
   },
-  "Health companies": {
-   "ok": true,
-   "count": 1056
-  },
-  "IOM": {
-   "ok": true,
-   "count": 3
-  },
-  "Andalusia Hospitals": {
-   "ok": true,
-   "count": 110
-  },
   "Himalayas": {
    "ok": true,
    "count": 158
   },
-  "UN Careers": {
+  "Health companies": {
    "ok": true,
-   "count": 413
-  },
-  "Workable": {
-   "ok": true,
-   "count": 319
+   "count": 1060
   },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
   },
-  "UNDP": {
+  "Andalusia Hospitals": {
+   "ok": true,
+   "count": 110
+  },
+  "IOM": {
    "ok": true,
    "count": 3
+  },
+  "Workable": {
+   "ok": true,
+   "count": 321
+  },
+  "UN Careers": {
+   "ok": true,
+   "count": 378
+  },
+  "UNDP": {
+   "ok": true,
+   "count": 2
   },
   "ICRC": {
    "ok": true,
    "count": 0
   },
   "Impactpool": {
-   "ok": true,
-   "count": 84
+   "ok": false,
+   "error": "HTTP 522: HTTP Error 522: <none>"
   },
   "UNHCR, WFP": {
    "ok": false,
@@ -953,9 +953,9 @@
    "fails": 0
   },
   "nextcare": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "TimeoutError",
+   "fails": 1
   },
   "wuzzuf": {
    "state": "unknown",
@@ -968,8 +968,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -1116,18 +1116,18 @@
   "Working Nomads": 0,
   "RemoteOK": 0,
   "Merck KGaA": 0,
-  "Health companies": 0,
-  "IOM": 0,
-  "Andalusia Hospitals": 0,
   "Himalayas": 0,
-  "UN Careers": 0,
-  "Workable": 0,
+  "Health companies": 0,
   "Boehringer Ingelheim": 0,
+  "Andalusia Hospitals": 0,
+  "IOM": 0,
+  "Workable": 0,
+  "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "Impactpool": 0,
-  "UNHCR, WFP": 9,
-  "CROs": 6,
-  "Pharma companies": 6
+  "Impactpool": 1,
+  "UNHCR, WFP": 10,
+  "CROs": 7,
+  "Pharma companies": 7
  }
 }
