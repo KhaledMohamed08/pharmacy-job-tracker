@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:23:44Z",
+ "updated": "2026-12-15T13:05:08Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -12,7 +12,7 @@
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "Jobicy": {
    "ok": true,
@@ -20,11 +20,15 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 38
+   "count": 39
   },
   "RemoteOK": {
    "ok": true,
    "count": 100
+  },
+  "Boehringer Ingelheim": {
+   "ok": true,
+   "count": 2
   },
   "Merck KGaA": {
    "ok": true,
@@ -34,14 +38,6 @@
    "ok": true,
    "count": 158
   },
-  "Health companies": {
-   "ok": true,
-   "count": 1060
-  },
-  "Boehringer Ingelheim": {
-   "ok": true,
-   "count": 1
-  },
   "Andalusia Hospitals": {
    "ok": true,
    "count": 110
@@ -50,27 +46,31 @@
    "ok": true,
    "count": 3
   },
-  "Workable": {
+  "Health companies": {
    "ok": true,
-   "count": 321
+   "count": 1062
   },
   "UN Careers": {
    "ok": true,
-   "count": 378
+   "count": 391
   },
   "UNDP": {
    "ok": true,
    "count": 2
   },
+  "Workable": {
+   "ok": true,
+   "count": 320
+  },
   "ICRC": {
    "ok": true,
    "count": 0
   },
-  "Impactpool": {
-   "ok": false,
-   "error": "HTTP 522: HTTP Error 522: <none>"
-  },
   "UNHCR, WFP": {
+   "ok": false,
+   "error": "Workday refused this server (the next run uses another one)"
+  },
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
@@ -78,9 +78,9 @@
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
-   "ok": false,
-   "error": "Workday refused this server (the next run uses another one)"
+  "Impactpool": {
+   "ok": true,
+   "count": 89
   }
  },
  "jobs": [
@@ -953,9 +953,9 @@
    "fails": 0
   },
   "nextcare": {
-   "state": "broken",
-   "code": "TimeoutError",
-   "fails": 1
+   "state": "ok",
+   "code": 200,
+   "fails": 0
   },
   "wuzzuf": {
    "state": "unknown",
@@ -1115,19 +1115,19 @@
   "Jobicy": 0,
   "Working Nomads": 0,
   "RemoteOK": 0,
+  "Boehringer Ingelheim": 0,
   "Merck KGaA": 0,
   "Himalayas": 0,
-  "Health companies": 0,
-  "Boehringer Ingelheim": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
-  "Workable": 0,
+  "Health companies": 0,
   "UN Careers": 0,
   "UNDP": 0,
+  "Workable": 0,
   "ICRC": 0,
-  "Impactpool": 1,
-  "UNHCR, WFP": 10,
-  "CROs": 7,
-  "Pharma companies": 7
+  "UNHCR, WFP": 11,
+  "Pharma companies": 8,
+  "CROs": 8,
+  "Impactpool": 0
  }
 }
