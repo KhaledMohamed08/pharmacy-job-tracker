@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:05:08Z",
+ "updated": "2026-12-16T00:53:26Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -14,29 +14,33 @@
    "ok": true,
    "count": 11
   },
+  "Working Nomads": {
+   "ok": true,
+   "count": 40
+  },
   "Jobicy": {
    "ok": true,
    "count": 100
-  },
-  "Working Nomads": {
-   "ok": true,
-   "count": 39
   },
   "RemoteOK": {
    "ok": true,
    "count": 100
   },
-  "Boehringer Ingelheim": {
-   "ok": true,
-   "count": 2
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
   },
+  "Boehringer Ingelheim": {
+   "ok": true,
+   "count": 2
+  },
   "Himalayas": {
    "ok": true,
-   "count": 158
+   "count": 159
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1061
   },
   "Andalusia Hospitals": {
    "ok": true,
@@ -46,25 +50,25 @@
    "ok": true,
    "count": 3
   },
-  "Health companies": {
-   "ok": true,
-   "count": 1062
-  },
   "UN Careers": {
    "ok": true,
-   "count": 391
-  },
-  "UNDP": {
-   "ok": true,
-   "count": 2
+   "count": 425
   },
   "Workable": {
    "ok": true,
-   "count": 320
+   "count": 321
+  },
+  "UNDP": {
+   "ok": true,
+   "count": 3
   },
   "ICRC": {
    "ok": true,
    "count": 0
+  },
+  "Impactpool": {
+   "ok": true,
+   "count": 85
   },
   "UNHCR, WFP": {
    "ok": false,
@@ -77,46 +81,9 @@
   "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
-  },
-  "Impactpool": {
-   "ok": true,
-   "count": 89
   }
  },
  "jobs": [
-  {
-   "id": "qualitycontrolprofessionalrawmaterialspackagingsanofi",
-   "title": "Quality Control Professional - Raw Materials & Packaging",
-   "org": "Sanofi",
-   "source": "Sanofi",
-   "feed": "Pharma companies",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cairo/Quality-Control-Professional---Raw-Materials---Packaging_R2864536",
-   "location": "Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "pharma": true,
-   "deadline": "2026-12-16T00:00:00Z",
-   "posted": "2026-12-02T20:45:15Z",
-   "score": 91,
-   "reasons": [
-    "Pharmacy role",
-    "Arabic is a plus",
-    "Based in Greater Cairo"
-   ],
-   "areas": [
-    "Quality"
-   ],
-   "role": true,
-   "facts": {
-    "quals": "B.Pharm",
-    "years": 1
-   },
-   "apply_email": "",
-   "snippet": "Summary for the Job: - This position is responsible to execute daily the approved method of analysis for Raw and Auxiliary Materials & supervise the sampling processes as well as Nitrogen Analysis & analysis of primary packaging materials.. Main responsibilities: · Conduct sampling operations for raw, auxiliary & Packaging materials and supervise sampling operations insuring its full compliance with relevant SOPs pro",
-   "details": "Summary for the Job: - This position is responsible to execute daily the approved method of analysis for Raw and Auxiliary Materials & supervise the sampling processes as well as Nitrogen Analysis & analysis of primary packaging materials.. Main responsibilities: · Conduct sampling operations for raw, auxiliary & Packaging materials and supervise sampling operations insuring its full compliance with relevant SOPs procedures and analysis for Raw and auxiliary materials and ensures that all sampling operations are carried out following approved written instructions (each batch) of material. · Performs all necessary approved testing procedures of the raw and auxiliary materials, and packaging materials issues certificates of analysis required and to ensure that all obtained results are within the specified approved limit, using valid method of analysis. · Immediate reporting of out of specification test results or batch deviation reports whenever needed to the lab head and the Q.C manager. · Issues and updates materials specifications, method of analysis. · Analysis of Nitrogen according to method of analysis of pharmacopeia. · Preparation and Standardization of Volumetric solutions used in lab. · Release of Raw, Auxiliary & packaging materials on SAP · Participates in product analysis as assigned · Sampling of semi-finished products , and ensures that sampling are conducting in full compliance with GLP and according to the instructions as per the SOP. · Assisting in Printed packaging materials testing · Prepares relevant SOPs and follows up the update according to requirements · Prepare relevant batch deviation whenever needed to be approved by Q.C. Manager. · Assures that all activities carried on in are complying with the safety measures. HSE Responsibilities: 1. Follow",
-   "first_seen": "2026-12-13T20:45:15Z"
-  },
   {
    "id": "pharmacovigilancespecialistevapharma",
    "title": "Pharmacovigilance Specialist",
@@ -918,9 +885,9 @@
    "fails": 0
   },
   "unicef": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "URLError",
+   "fails": 1
   },
   "nida-gcp": {
    "state": "ok",
@@ -968,8 +935,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "unknown",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "forasna": {
@@ -1112,22 +1079,22 @@
  },
  "health": {
   "Remotive": 0,
-  "Jobicy": 0,
   "Working Nomads": 0,
+  "Jobicy": 0,
   "RemoteOK": 0,
-  "Boehringer Ingelheim": 0,
   "Merck KGaA": 0,
+  "Boehringer Ingelheim": 0,
   "Himalayas": 0,
+  "Health companies": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
-  "Health companies": 0,
   "UN Careers": 0,
-  "UNDP": 0,
   "Workable": 0,
+  "UNDP": 0,
   "ICRC": 0,
-  "UNHCR, WFP": 11,
-  "Pharma companies": 8,
-  "CROs": 8,
-  "Impactpool": 0
+  "Impactpool": 0,
+  "UNHCR, WFP": 12,
+  "Pharma companies": 9,
+  "CROs": 9
  }
 }
