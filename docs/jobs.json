@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:53:26Z",
+ "updated": "2026-12-16T04:58:13Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -14,13 +14,13 @@
    "ok": true,
    "count": 11
   },
-  "Working Nomads": {
-   "ok": true,
-   "count": 40
-  },
   "Jobicy": {
    "ok": true,
    "count": 100
+  },
+  "Working Nomads": {
+   "ok": true,
+   "count": 40
   },
   "RemoteOK": {
    "ok": true,
@@ -30,25 +30,25 @@
    "ok": true,
    "count": 10
   },
+  "Health companies": {
+   "ok": true,
+   "count": 1061
+  },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 2
   },
   "Himalayas": {
    "ok": true,
-   "count": 159
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1061
-  },
-  "Andalusia Hospitals": {
-   "ok": true,
-   "count": 110
+   "count": 158
   },
   "IOM": {
    "ok": true,
    "count": 3
+  },
+  "Andalusia Hospitals": {
+   "ok": true,
+   "count": 110
   },
   "UN Careers": {
    "ok": true,
@@ -56,7 +56,7 @@
   },
   "Workable": {
    "ok": true,
-   "count": 321
+   "count": 319
   },
   "UNDP": {
    "ok": true,
@@ -67,18 +67,18 @@
    "count": 0
   },
   "Impactpool": {
-   "ok": true,
-   "count": 85
+   "ok": false,
+   "error": "HTTP 522: HTTP Error 522: <none>"
   },
   "UNHCR, WFP": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -887,7 +887,7 @@
   "unicef": {
    "state": "broken",
    "code": "URLError",
-   "fails": 1
+   "fails": 2
   },
   "nida-gcp": {
    "state": "ok",
@@ -920,9 +920,9 @@
    "fails": 0
   },
   "nextcare": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "TimeoutError",
+   "fails": 1
   },
   "wuzzuf": {
    "state": "unknown",
@@ -1079,22 +1079,22 @@
  },
  "health": {
   "Remotive": 0,
-  "Working Nomads": 0,
   "Jobicy": 0,
+  "Working Nomads": 0,
   "RemoteOK": 0,
   "Merck KGaA": 0,
+  "Health companies": 0,
   "Boehringer Ingelheim": 0,
   "Himalayas": 0,
-  "Health companies": 0,
-  "Andalusia Hospitals": 0,
   "IOM": 0,
+  "Andalusia Hospitals": 0,
   "UN Careers": 0,
   "Workable": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "Impactpool": 0,
-  "UNHCR, WFP": 12,
-  "Pharma companies": 9,
-  "CROs": 9
+  "Impactpool": 1,
+  "UNHCR, WFP": 13,
+  "CROs": 10,
+  "Pharma companies": 10
  }
 }
