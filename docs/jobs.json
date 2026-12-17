@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:25:07Z",
+ "updated": "2026-12-17T17:08:03Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -10,45 +10,45 @@
   "Supply & procurement"
  ],
  "sources": {
-  "Jobicy": {
-   "ok": true,
-   "count": 100
-  },
   "Remotive": {
    "ok": true,
    "count": 12
-  },
-  "RemoteOK": {
-   "ok": true,
-   "count": 100
   },
   "Working Nomads": {
    "ok": true,
    "count": 43
   },
+  "Jobicy": {
+   "ok": true,
+   "count": 100
+  },
+  "RemoteOK": {
+   "ok": true,
+   "count": 100
+  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1054
-  },
-  "Himalayas": {
-   "ok": true,
-   "count": 158
   },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 2
   },
-  "IOM": {
+  "Health companies": {
    "ok": true,
-   "count": 4
+   "count": 1065
+  },
+  "Himalayas": {
+   "ok": true,
+   "count": 158
   },
   "Andalusia Hospitals": {
    "ok": true,
    "count": 110
+  },
+  "IOM": {
+   "ok": true,
+   "count": 5
   },
   "UN Careers": {
    "ok": true,
@@ -56,7 +56,7 @@
   },
   "UNDP": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "ICRC": {
    "ok": true,
@@ -68,7 +68,7 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 98
+   "count": 86
   },
   "UNHCR, WFP": {
    "ok": false,
@@ -812,7 +812,7 @@
   "alameda": {
    "state": "broken",
    "code": "URLError",
-   "fails": 2
+   "fails": 3
   },
   "andalusia": {
    "state": "ok",
@@ -845,8 +845,8 @@
    "fails": 0
   },
   "novartis": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 403,
    "fails": 0
   },
   "astrazeneca": {
@@ -920,9 +920,9 @@
    "fails": 0
   },
   "nextcare": {
-   "state": "broken",
-   "code": "TimeoutError",
-   "fails": 1
+   "state": "ok",
+   "code": 200,
+   "fails": 0
   },
   "wuzzuf": {
    "state": "unknown",
@@ -1078,23 +1078,23 @@
   }
  },
  "health": {
-  "Jobicy": 0,
   "Remotive": 0,
-  "RemoteOK": 0,
   "Working Nomads": 0,
+  "Jobicy": 0,
+  "RemoteOK": 0,
   "Merck KGaA": 0,
+  "Boehringer Ingelheim": 0,
   "Health companies": 0,
   "Himalayas": 0,
-  "Boehringer Ingelheim": 0,
-  "IOM": 0,
   "Andalusia Hospitals": 0,
+  "IOM": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "Workable": 1,
+  "Workable": 2,
   "Impactpool": 0,
-  "UNHCR, WFP": 18,
-  "CROs": 15,
-  "Pharma companies": 15
+  "UNHCR, WFP": 19,
+  "CROs": 16,
+  "Pharma companies": 16
  }
 }
