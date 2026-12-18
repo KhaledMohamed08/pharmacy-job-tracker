@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:39:35Z",
+ "updated": "2026-12-18T20:52:06Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -14,17 +14,21 @@
    "ok": true,
    "count": 13
   },
-  "Working Nomads": {
-   "ok": true,
-   "count": 43
-  },
   "Jobicy": {
    "ok": true,
    "count": 100
   },
+  "Working Nomads": {
+   "ok": true,
+   "count": 42
+  },
   "RemoteOK": {
    "ok": true,
    "count": 100
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1056
   },
   "Merck KGaA": {
    "ok": true,
@@ -48,15 +52,11 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 455
+   "count": 482
   },
   "UNDP": {
    "ok": true,
    "count": 6
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1055
   },
   "ICRC": {
    "ok": true,
@@ -74,11 +74,11 @@
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -1079,9 +1079,10 @@
  },
  "health": {
   "Remotive": 0,
-  "Working Nomads": 0,
   "Jobicy": 0,
+  "Working Nomads": 0,
   "RemoteOK": 0,
+  "Health companies": 0,
   "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
   "Himalayas": 0,
@@ -1089,12 +1090,11 @@
   "IOM": 0,
   "UN Careers": 0,
   "UNDP": 0,
-  "Health companies": 0,
   "ICRC": 0,
-  "Workable": 5,
+  "Workable": 6,
   "Impactpool": 0,
-  "UNHCR, WFP": 22,
-  "CROs": 19,
-  "Pharma companies": 19
+  "UNHCR, WFP": 23,
+  "Pharma companies": 20,
+  "CROs": 20
  }
 }
