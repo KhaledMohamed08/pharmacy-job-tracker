@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:51:11Z",
+ "updated": "2026-12-18T10:54:57Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -12,7 +12,7 @@
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 12
+   "count": 13
   },
   "Jobicy": {
    "ok": true,
@@ -32,31 +32,31 @@
   },
   "Health companies": {
    "ok": true,
-   "count": 1064
+   "count": 1055
   },
   "Himalayas": {
    "ok": true,
-   "count": 158
+   "count": 159
   },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 2
   },
-  "IOM": {
-   "ok": true,
-   "count": 5
-  },
   "Andalusia Hospitals": {
    "ok": true,
    "count": 110
   },
+  "IOM": {
+   "ok": true,
+   "count": 5
+  },
   "UN Careers": {
    "ok": true,
-   "count": 457
+   "count": 444
   },
   "UNDP": {
    "ok": true,
-   "count": 4
+   "count": 5
   },
   "ICRC": {
    "ok": true,
@@ -68,17 +68,17 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 99
+   "count": 100
   },
   "UNHCR, WFP": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -935,8 +935,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -1086,15 +1086,15 @@
   "Health companies": 0,
   "Himalayas": 0,
   "Boehringer Ingelheim": 0,
-  "IOM": 0,
   "Andalusia Hospitals": 0,
+  "IOM": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "Workable": 3,
+  "Workable": 4,
   "Impactpool": 0,
-  "UNHCR, WFP": 20,
-  "Pharma companies": 17,
-  "CROs": 17
+  "UNHCR, WFP": 21,
+  "CROs": 18,
+  "Pharma companies": 18
  }
 }
