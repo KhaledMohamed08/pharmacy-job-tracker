@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:59:11Z",
+ "updated": "2026-12-20T20:21:29Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -10,10 +10,6 @@
   "Supply & procurement"
  ],
  "sources": {
-  "Remotive": {
-   "ok": true,
-   "count": 14
-  },
   "Jobicy": {
    "ok": true,
    "count": 100
@@ -21,6 +17,10 @@
   "Working Nomads": {
    "ok": true,
    "count": 38
+  },
+  "Remotive": {
+   "ok": true,
+   "count": 14
   },
   "RemoteOK": {
    "ok": true,
@@ -30,17 +30,17 @@
    "ok": true,
    "count": 10
   },
-  "Health companies": {
+  "Himalayas": {
    "ok": true,
-   "count": 1054
+   "count": 160
   },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 2
   },
-  "Himalayas": {
+  "Health companies": {
    "ok": true,
-   "count": 159
+   "count": 1054
   },
   "Andalusia Hospitals": {
    "ok": true,
@@ -68,17 +68,17 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 87
+   "count": 88
   },
   "UNHCR, WFP": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -935,8 +935,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -1078,23 +1078,23 @@
   }
  },
  "health": {
-  "Remotive": 0,
   "Jobicy": 0,
   "Working Nomads": 0,
+  "Remotive": 0,
   "RemoteOK": 0,
   "Merck KGaA": 0,
-  "Health companies": 0,
-  "Boehringer Ingelheim": 0,
   "Himalayas": 0,
+  "Boehringer Ingelheim": 0,
+  "Health companies": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
   "ICRC": 0,
   "UN Careers": 0,
   "UNDP": 0,
-  "Workable": 11,
+  "Workable": 12,
   "Impactpool": 0,
-  "UNHCR, WFP": 28,
-  "CROs": 25,
-  "Pharma companies": 25
+  "UNHCR, WFP": 29,
+  "Pharma companies": 26,
+  "CROs": 26
  }
 }
