@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:59:03Z",
+ "updated": "2026-12-20T10:32:35Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -12,7 +12,7 @@
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "Jobicy": {
    "ok": true,
@@ -29,10 +29,6 @@
   "Merck KGaA": {
    "ok": true,
    "count": 10
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1055
   },
   "Boehringer Ingelheim": {
    "ok": true,
@@ -52,23 +48,27 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 475
-  },
-  "ICRC": {
-   "ok": true,
-   "count": 0
+   "count": 467
   },
   "UNDP": {
    "ok": true,
    "count": 6
   },
+  "ICRC": {
+   "ok": true,
+   "count": 0
+  },
   "Workable": {
    "ok": false,
    "error": "HTTP 429: HTTP Error 429: Too Many Requests"
   },
+  "Health companies": {
+   "ok": true,
+   "count": 1054
+  },
   "Impactpool": {
    "ok": true,
-   "count": 86
+   "count": 87
   },
   "UNHCR, WFP": {
    "ok": false,
@@ -920,9 +920,9 @@
    "fails": 0
   },
   "nextcare": {
-   "state": "broken",
-   "code": "TimeoutError",
-   "fails": 2
+   "state": "ok",
+   "code": 200,
+   "fails": 0
   },
   "wuzzuf": {
    "state": "unknown",
@@ -1083,18 +1083,18 @@
   "Working Nomads": 0,
   "RemoteOK": 0,
   "Merck KGaA": 0,
-  "Health companies": 0,
   "Boehringer Ingelheim": 0,
   "Himalayas": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
   "UN Careers": 0,
-  "ICRC": 0,
   "UNDP": 0,
-  "Workable": 9,
+  "ICRC": 0,
+  "Workable": 10,
+  "Health companies": 0,
   "Impactpool": 0,
-  "UNHCR, WFP": 26,
-  "CROs": 23,
-  "Pharma companies": 23
+  "UNHCR, WFP": 27,
+  "CROs": 24,
+  "Pharma companies": 24
  }
 }
