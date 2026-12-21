@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:06:45Z",
+ "updated": "2026-12-21T23:19:47Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -26,21 +26,21 @@
    "ok": true,
    "count": 99
   },
-  "Health companies": {
+  "Merck KGaA": {
    "ok": true,
-   "count": 1051
+   "count": 10
   },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 2
   },
+  "Health companies": {
+   "ok": true,
+   "count": 1056
+  },
   "Himalayas": {
    "ok": true,
    "count": 159
-  },
-  "Merck KGaA": {
-   "ok": true,
-   "count": 10
   },
   "Andalusia Hospitals": {
    "ok": true,
@@ -48,15 +48,15 @@
   },
   "IOM": {
    "ok": true,
-   "count": 6
-  },
-  "UN Careers": {
-   "ok": true,
-   "count": 475
+   "count": 5
   },
   "ICRC": {
    "ok": true,
    "count": 2
+  },
+  "UN Careers": {
+   "ok": true,
+   "count": 489
   },
   "UNDP": {
    "ok": true,
@@ -1082,19 +1082,19 @@
   "Jobicy": 0,
   "Working Nomads": 0,
   "RemoteOK": 0,
-  "Health companies": 0,
-  "Boehringer Ingelheim": 0,
-  "Himalayas": 0,
   "Merck KGaA": 0,
+  "Boehringer Ingelheim": 0,
+  "Health companies": 0,
+  "Himalayas": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
-  "UN Careers": 0,
   "ICRC": 0,
+  "UN Careers": 0,
   "UNDP": 0,
-  "Workable": 14,
+  "Workable": 15,
   "Impactpool": 0,
-  "UNHCR, WFP": 31,
-  "CROs": 28,
-  "Pharma companies": 28
+  "UNHCR, WFP": 32,
+  "CROs": 29,
+  "Pharma companies": 29
  }
 }
