@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:21:58Z",
+ "updated": "2026-12-22T17:53:17Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -22,21 +22,25 @@
    "ok": true,
    "count": 100
   },
-  "RemoteOK": {
-   "ok": true,
-   "count": 99
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
   },
-  "Health companies": {
+  "RemoteOK": {
    "ok": true,
-   "count": 1056
+   "count": 99
   },
   "Himalayas": {
    "ok": true,
-   "count": 159
+   "count": 158
+  },
+  "Boehringer Ingelheim": {
+   "ok": true,
+   "count": 2
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1049
   },
   "Andalusia Hospitals": {
    "ok": true,
@@ -46,21 +50,17 @@
    "ok": true,
    "count": 5
   },
-  "Boehringer Ingelheim": {
+  "ICRC": {
    "ok": true,
    "count": 2
   },
   "UN Careers": {
    "ok": true,
-   "count": 469
-  },
-  "ICRC": {
-   "ok": true,
-   "count": 2
+   "count": 494
   },
   "UNDP": {
    "ok": true,
-   "count": 9
+   "count": 8
   },
   "Workable": {
    "ok": false,
@@ -68,7 +68,7 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 92
+   "count": 86
   },
   "UNHCR, WFP": {
    "ok": false,
@@ -810,9 +810,9 @@
    "fails": 0
   },
   "alameda": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "URLError",
+   "fails": 1
   },
   "andalusia": {
    "state": "ok",
@@ -1081,20 +1081,20 @@
   "Remotive": 0,
   "Working Nomads": 0,
   "Jobicy": 0,
-  "RemoteOK": 0,
   "Merck KGaA": 0,
-  "Health companies": 0,
+  "RemoteOK": 0,
   "Himalayas": 0,
+  "Boehringer Ingelheim": 0,
+  "Health companies": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
-  "Boehringer Ingelheim": 0,
-  "UN Careers": 0,
   "ICRC": 0,
+  "UN Careers": 0,
   "UNDP": 0,
-  "Workable": 16,
+  "Workable": 17,
   "Impactpool": 0,
-  "UNHCR, WFP": 33,
-  "CROs": 30,
-  "Pharma companies": 30
+  "UNHCR, WFP": 34,
+  "CROs": 31,
+  "Pharma companies": 31
  }
 }
