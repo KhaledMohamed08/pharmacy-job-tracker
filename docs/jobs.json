@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:47:32Z",
+ "updated": "2026-12-23T21:41:06Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -26,17 +26,17 @@
    "ok": true,
    "count": 37
   },
-  "Merck KGaA": {
-   "ok": true,
-   "count": 10
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1051
-  },
   "Himalayas": {
    "ok": true,
    "count": 159
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1054
+  },
+  "Merck KGaA": {
+   "ok": true,
+   "count": 10
   },
   "Boehringer Ingelheim": {
    "ok": true,
@@ -50,17 +50,17 @@
    "ok": true,
    "count": 5
   },
-  "UN Careers": {
-   "ok": true,
-   "count": 519
-  },
   "ICRC": {
    "ok": true,
    "count": 2
   },
+  "UN Careers": {
+   "ok": true,
+   "count": 519
+  },
   "UNDP": {
    "ok": true,
-   "count": 9
+   "count": 10
   },
   "Workable": {
    "ok": false,
@@ -74,11 +74,11 @@
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -810,9 +810,9 @@
    "fails": 0
   },
   "alameda": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "URLError",
+   "fails": 1
   },
   "andalusia": {
    "state": "ok",
@@ -935,8 +935,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "unknown",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "forasna": {
@@ -1082,19 +1082,19 @@
   "Jobicy": 0,
   "RemoteOK": 0,
   "Working Nomads": 0,
-  "Merck KGaA": 0,
-  "Health companies": 0,
   "Himalayas": 0,
+  "Health companies": 0,
+  "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
-  "UN Careers": 0,
   "ICRC": 0,
+  "UN Careers": 0,
   "UNDP": 0,
-  "Workable": 20,
+  "Workable": 21,
   "Impactpool": 0,
-  "UNHCR, WFP": 37,
-  "CROs": 34,
-  "Pharma companies": 34
+  "UNHCR, WFP": 38,
+  "Pharma companies": 35,
+  "CROs": 35
  }
 }
