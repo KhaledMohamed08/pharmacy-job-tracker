@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:57:32Z",
+ "updated": "2026-12-23T17:47:32Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -18,13 +18,13 @@
    "ok": true,
    "count": 100
   },
-  "Working Nomads": {
-   "ok": true,
-   "count": 37
-  },
   "RemoteOK": {
    "ok": true,
    "count": 100
+  },
+  "Working Nomads": {
+   "ok": true,
+   "count": 37
   },
   "Merck KGaA": {
    "ok": true,
@@ -32,7 +32,7 @@
   },
   "Health companies": {
    "ok": true,
-   "count": 1048
+   "count": 1051
   },
   "Himalayas": {
    "ok": true,
@@ -50,17 +50,17 @@
    "ok": true,
    "count": 5
   },
+  "UN Careers": {
+   "ok": true,
+   "count": 519
+  },
   "ICRC": {
    "ok": true,
    "count": 2
   },
-  "UN Careers": {
-   "ok": true,
-   "count": 501
-  },
   "UNDP": {
    "ok": true,
-   "count": 8
+   "count": 9
   },
   "Workable": {
    "ok": false,
@@ -935,8 +935,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -1080,21 +1080,21 @@
  "health": {
   "Remotive": 0,
   "Jobicy": 0,
-  "Working Nomads": 0,
   "RemoteOK": 0,
+  "Working Nomads": 0,
   "Merck KGaA": 0,
   "Health companies": 0,
   "Himalayas": 0,
   "Boehringer Ingelheim": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
-  "ICRC": 0,
   "UN Careers": 0,
+  "ICRC": 0,
   "UNDP": 0,
-  "Workable": 19,
+  "Workable": 20,
   "Impactpool": 0,
-  "UNHCR, WFP": 36,
-  "CROs": 33,
-  "Pharma companies": 33
+  "UNHCR, WFP": 37,
+  "CROs": 34,
+  "Pharma companies": 34
  }
 }
