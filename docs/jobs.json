@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:35:45Z",
+ "updated": "2026-12-24T21:43:06Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -26,21 +26,21 @@
    "ok": true,
    "count": 100
   },
-  "Merck KGaA": {
-   "ok": true,
-   "count": 10
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1053
-  },
   "Himalayas": {
    "ok": true,
    "count": 160
   },
+  "Merck KGaA": {
+   "ok": true,
+   "count": 10
+  },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 2
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1053
   },
   "Andalusia Hospitals": {
    "ok": true,
@@ -50,13 +50,13 @@
    "ok": true,
    "count": 5
   },
-  "ICRC": {
-   "ok": true,
-   "count": 2
-  },
   "UN Careers": {
    "ok": true,
    "count": 522
+  },
+  "ICRC": {
+   "ok": true,
+   "count": 2
   },
   "UNDP": {
    "ok": true,
@@ -68,17 +68,17 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 84
+   "count": 85
   },
   "UNHCR, WFP": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -920,8 +920,8 @@
    "fails": 0
   },
   "nextcare": {
-   "state": "unknown",
-   "code": 500,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "wuzzuf": {
@@ -1082,19 +1082,19 @@
   "Jobicy": 0,
   "Working Nomads": 0,
   "RemoteOK": 0,
-  "Merck KGaA": 0,
-  "Health companies": 0,
   "Himalayas": 0,
+  "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
+  "Health companies": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
-  "ICRC": 0,
   "UN Careers": 0,
+  "ICRC": 0,
   "UNDP": 0,
-  "Workable": 23,
+  "Workable": 24,
   "Impactpool": 0,
-  "UNHCR, WFP": 40,
-  "Pharma companies": 37,
-  "CROs": 37
+  "UNHCR, WFP": 41,
+  "CROs": 38,
+  "Pharma companies": 38
  }
 }
