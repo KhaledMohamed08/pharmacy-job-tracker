@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:24:22Z",
+ "updated": "2026-12-26T16:48:12Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -26,13 +26,13 @@
    "ok": true,
    "count": 100
   },
-  "Himalayas": {
-   "ok": true,
-   "count": 160
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
+  },
+  "Himalayas": {
+   "ok": true,
+   "count": 160
   },
   "Boehringer Ingelheim": {
    "ok": true,
@@ -64,7 +64,7 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 90
+   "count": 88
   },
   "Andalusia Hospitals": {
    "ok": false,
@@ -74,11 +74,11 @@
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -817,7 +817,7 @@
   "andalusia": {
    "state": "broken",
    "code": "URLError",
-   "fails": 1
+   "fails": 2
   },
   "eva-pharma": {
    "state": "ok",
@@ -920,9 +920,9 @@
    "fails": 0
   },
   "nextcare": {
-   "state": "broken",
-   "code": "TimeoutError",
-   "fails": 1
+   "state": "ok",
+   "code": 200,
+   "fails": 0
   },
   "wuzzuf": {
    "state": "unknown",
@@ -1082,19 +1082,19 @@
   "Jobicy": 0,
   "Working Nomads": 0,
   "RemoteOK": 0,
-  "Himalayas": 0,
   "Merck KGaA": 0,
+  "Himalayas": 0,
   "Boehringer Ingelheim": 0,
   "Health companies": 0,
   "IOM": 0,
   "UN Careers": 0,
   "ICRC": 0,
   "UNDP": 0,
-  "Workable": 28,
+  "Workable": 29,
   "Impactpool": 0,
-  "Andalusia Hospitals": 1,
-  "UNHCR, WFP": 45,
-  "Pharma companies": 42,
-  "CROs": 42
+  "Andalusia Hospitals": 2,
+  "UNHCR, WFP": 46,
+  "CROs": 43,
+  "Pharma companies": 43
  }
 }
