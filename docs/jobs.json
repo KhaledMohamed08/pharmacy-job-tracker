@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:43:25Z",
+ "updated": "2026-12-26T11:24:22Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -12,7 +12,7 @@
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "Jobicy": {
    "ok": true,
@@ -26,21 +26,17 @@
    "ok": true,
    "count": 100
   },
-  "Merck KGaA": {
-   "ok": true,
-   "count": 10
-  },
   "Himalayas": {
    "ok": true,
    "count": 160
   },
+  "Merck KGaA": {
+   "ok": true,
+   "count": 10
+  },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 2
-  },
-  "Andalusia Hospitals": {
-   "ok": true,
-   "count": 110
   },
   "Health companies": {
    "ok": true,
@@ -52,7 +48,7 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 490
+   "count": 476
   },
   "ICRC": {
    "ok": true,
@@ -60,7 +56,7 @@
   },
   "UNDP": {
    "ok": true,
-   "count": 9
+   "count": 8
   },
   "Workable": {
    "ok": false,
@@ -68,17 +64,21 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 86
+   "count": 90
+  },
+  "Andalusia Hospitals": {
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   "UNHCR, WFP": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -815,9 +815,9 @@
    "fails": 0
   },
   "andalusia": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "URLError",
+   "fails": 1
   },
   "eva-pharma": {
    "state": "ok",
@@ -920,9 +920,9 @@
    "fails": 0
   },
   "nextcare": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "TimeoutError",
+   "fails": 1
   },
   "wuzzuf": {
    "state": "unknown",
@@ -1082,19 +1082,19 @@
   "Jobicy": 0,
   "Working Nomads": 0,
   "RemoteOK": 0,
-  "Merck KGaA": 0,
   "Himalayas": 0,
+  "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
-  "Andalusia Hospitals": 0,
   "Health companies": 0,
   "IOM": 0,
   "UN Careers": 0,
   "ICRC": 0,
   "UNDP": 0,
-  "Workable": 27,
+  "Workable": 28,
   "Impactpool": 0,
-  "UNHCR, WFP": 44,
-  "CROs": 41,
-  "Pharma companies": 41
+  "Andalusia Hospitals": 1,
+  "UNHCR, WFP": 45,
+  "Pharma companies": 42,
+  "CROs": 42
  }
 }
