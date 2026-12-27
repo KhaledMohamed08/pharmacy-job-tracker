@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:18:15Z",
+ "updated": "2026-12-27T21:09:53Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -810,9 +810,9 @@
    "fails": 0
   },
   "alameda": {
-   "state": "broken",
-   "code": "URLError",
-   "fails": 1
+   "state": "ok",
+   "code": 200,
+   "fails": 0
   },
   "andalusia": {
    "state": "ok",
@@ -935,8 +935,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 429,
    "fails": 0
   },
   "forasna": {
@@ -1091,10 +1091,10 @@
   "UN Careers": 0,
   "ICRC": 0,
   "UNDP": 0,
-  "Workable": 32,
+  "Workable": 33,
   "Impactpool": 0,
-  "UNHCR, WFP": 49,
-  "CROs": 46,
-  "Pharma companies": 46
+  "UNHCR, WFP": 50,
+  "CROs": 47,
+  "Pharma companies": 47
  }
 }
