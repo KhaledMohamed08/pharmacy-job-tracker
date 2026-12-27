@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:32:58Z",
+ "updated": "2026-12-27T17:18:15Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -20,27 +20,27 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 35
+   "count": 34
   },
   "RemoteOK": {
    "ok": true,
    "count": 100
   },
-  "Himalayas": {
-   "ok": true,
-   "count": 160
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1052
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
   },
+  "Himalayas": {
+   "ok": true,
+   "count": 160
+  },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 2
+  },
+  "Health companies": {
+   "ok": true,
+   "count": 1052
   },
   "Andalusia Hospitals": {
    "ok": true,
@@ -52,7 +52,7 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 469
+   "count": 468
   },
   "ICRC": {
    "ok": true,
@@ -68,17 +68,17 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 89
+   "count": 84
   },
   "UNHCR, WFP": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -810,9 +810,9 @@
    "fails": 0
   },
   "alameda": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "URLError",
+   "fails": 1
   },
   "andalusia": {
    "state": "ok",
@@ -1082,19 +1082,19 @@
   "Jobicy": 0,
   "Working Nomads": 0,
   "RemoteOK": 0,
-  "Himalayas": 0,
-  "Health companies": 0,
   "Merck KGaA": 0,
+  "Himalayas": 0,
   "Boehringer Ingelheim": 0,
+  "Health companies": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
   "UN Careers": 0,
   "ICRC": 0,
   "UNDP": 0,
-  "Workable": 31,
+  "Workable": 32,
   "Impactpool": 0,
-  "UNHCR, WFP": 48,
-  "Pharma companies": 45,
-  "CROs": 45
+  "UNHCR, WFP": 49,
+  "CROs": 46,
+  "Pharma companies": 46
  }
 }
