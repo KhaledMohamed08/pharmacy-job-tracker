@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:09:53Z",
+ "updated": "2026-12-28T13:51:36Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -10,17 +10,17 @@
   "Supply & procurement"
  ],
  "sources": {
+  "Working Nomads": {
+   "ok": true,
+   "count": 34
+  },
   "Remotive": {
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "Jobicy": {
    "ok": true,
    "count": 100
-  },
-  "Working Nomads": {
-   "ok": true,
-   "count": 34
   },
   "RemoteOK": {
    "ok": true,
@@ -50,17 +50,17 @@
    "ok": true,
    "count": 5
   },
-  "UN Careers": {
-   "ok": true,
-   "count": 468
-  },
   "ICRC": {
    "ok": true,
    "count": 2
   },
+  "UN Careers": {
+   "ok": true,
+   "count": 443
+  },
   "UNDP": {
    "ok": true,
-   "count": 8
+   "count": 7
   },
   "Workable": {
    "ok": false,
@@ -935,8 +935,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "unknown",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "forasna": {
@@ -1078,9 +1078,9 @@
   }
  },
  "health": {
+  "Working Nomads": 0,
   "Remotive": 0,
   "Jobicy": 0,
-  "Working Nomads": 0,
   "RemoteOK": 0,
   "Merck KGaA": 0,
   "Himalayas": 0,
@@ -1088,13 +1088,13 @@
   "Health companies": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
-  "UN Careers": 0,
   "ICRC": 0,
+  "UN Careers": 0,
   "UNDP": 0,
-  "Workable": 33,
+  "Workable": 34,
   "Impactpool": 0,
-  "UNHCR, WFP": 50,
-  "CROs": 47,
-  "Pharma companies": 47
+  "UNHCR, WFP": 51,
+  "CROs": 48,
+  "Pharma companies": 48
  }
 }
