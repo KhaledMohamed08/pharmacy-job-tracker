@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:30:08Z",
+ "updated": "2026-12-30T12:29:49Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -10,13 +10,13 @@
   "Supply & procurement"
  ],
  "sources": {
-  "Jobicy": {
-   "ok": true,
-   "count": 100
-  },
   "Remotive": {
    "ok": true,
    "count": 10
+  },
+  "Jobicy": {
+   "ok": true,
+   "count": 100
   },
   "Working Nomads": {
    "ok": true,
@@ -26,41 +26,41 @@
    "ok": true,
    "count": 100
   },
-  "Merck KGaA": {
-   "ok": true,
-   "count": 10
-  },
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
   },
-  "Health companies": {
+  "Merck KGaA": {
    "ok": true,
-   "count": 1045
+   "count": 10
   },
   "Himalayas": {
    "ok": true,
    "count": 160
   },
+  "Health companies": {
+   "ok": true,
+   "count": 1045
+  },
   "Andalusia Hospitals": {
    "ok": true,
    "count": 110
-  },
-  "UN Careers": {
-   "ok": true,
-   "count": 441
-  },
-  "ICRC": {
-   "ok": true,
-   "count": 2
   },
   "IOM": {
    "ok": true,
    "count": 2
   },
+  "ICRC": {
+   "ok": true,
+   "count": 2
+  },
+  "UN Careers": {
+   "ok": true,
+   "count": 442
+  },
   "UNDP": {
    "ok": true,
-   "count": 8
+   "count": 7
   },
   "Workable": {
    "ok": false,
@@ -68,19 +68,19 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 80
+   "count": 78
+  },
+  "Pharma companies": {
+   "ok": true,
+   "count": 3
   },
   "UNHCR, WFP": {
    "ok": false,
-   "error": "Workday refused this server (the next run uses another one)"
+   "error": "OutOfTime: run time limit reached"
   },
   "CROs": {
    "ok": false,
-   "error": "Workday refused this server (the next run uses another one)"
-  },
-  "Pharma companies": {
-   "ok": false,
-   "error": "Workday refused this server (the next run uses another one)"
+   "error": "IQVIA: OutOfTime; Thermo Fisher (PPD): OutOfTime; ICON: OutOfTime"
   }
  },
  "jobs": [
@@ -920,9 +920,9 @@
    "fails": 0
   },
   "nextcare": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "TimeoutError",
+   "fails": 1
   },
   "wuzzuf": {
    "state": "unknown",
@@ -935,8 +935,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "unknown",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "forasna": {
@@ -950,9 +950,9 @@
    "fails": 0
   },
   "eda": {
-   "state": "broken",
-   "code": "TimeoutError",
-   "fails": 1
+   "state": "ok",
+   "code": 200,
+   "fails": 0
   }
  },
  "watch": {
@@ -1078,23 +1078,23 @@
   }
  },
  "health": {
-  "Jobicy": 0,
   "Remotive": 0,
+  "Jobicy": 0,
   "Working Nomads": 0,
   "RemoteOK": 0,
-  "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
-  "Health companies": 0,
+  "Merck KGaA": 0,
   "Himalayas": 0,
+  "Health companies": 0,
   "Andalusia Hospitals": 0,
-  "UN Careers": 0,
-  "ICRC": 0,
   "IOM": 0,
+  "ICRC": 0,
+  "UN Careers": 0,
   "UNDP": 0,
-  "Workable": 39,
+  "Workable": 40,
   "Impactpool": 0,
-  "UNHCR, WFP": 56,
-  "CROs": 53,
-  "Pharma companies": 53
+  "Pharma companies": 0,
+  "UNHCR, WFP": 57,
+  "CROs": 54
  }
 }
