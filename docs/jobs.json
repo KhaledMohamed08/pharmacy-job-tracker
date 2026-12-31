@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:51:07Z",
+ "updated": "2026-12-31T18:29:44Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -50,17 +50,17 @@
    "ok": true,
    "count": 5
   },
-  "UN Careers": {
-   "ok": true,
-   "count": 413
-  },
   "ICRC": {
    "ok": true,
    "count": 2
   },
+  "UN Careers": {
+   "ok": true,
+   "count": 416
+  },
   "UNDP": {
    "ok": true,
-   "count": 6
+   "count": 7
   },
   "Workable": {
    "ok": false,
@@ -68,7 +68,7 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 82
+   "count": 83
   },
   "UNHCR, WFP": {
    "ok": false,
@@ -1088,13 +1088,13 @@
   "Health companies": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
-  "UN Careers": 0,
   "ICRC": 0,
+  "UN Careers": 0,
   "UNDP": 0,
-  "Workable": 43,
+  "Workable": 44,
   "Impactpool": 0,
-  "UNHCR, WFP": 60,
-  "Pharma companies": 3,
-  "CROs": 57
+  "UNHCR, WFP": 61,
+  "Pharma companies": 4,
+  "CROs": 58
  }
 }
