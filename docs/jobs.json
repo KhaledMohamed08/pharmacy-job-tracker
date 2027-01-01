@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:22:51Z",
+ "updated": "2027-01-01T13:21:49Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -16,7 +16,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 36
+   "count": 35
   },
   "Jobicy": {
    "ok": true,
@@ -26,10 +26,6 @@
    "ok": true,
    "count": 100
   },
-  "Himalayas": {
-   "ok": true,
-   "count": 160
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
@@ -37,6 +33,10 @@
   "Boehringer Ingelheim": {
    "ok": true,
    "count": 1
+  },
+  "Himalayas": {
+   "ok": true,
+   "count": 160
   },
   "Health companies": {
    "ok": true,
@@ -52,11 +52,11 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 416
+   "count": 396
   },
   "UNDP": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "ICRC": {
    "ok": true,
@@ -68,17 +68,17 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 83
+   "count": 85
   },
   "UNHCR, WFP": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "Pharma companies": {
+  "CROs": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   },
-  "CROs": {
+  "Pharma companies": {
    "ok": false,
    "error": "Workday refused this server (the next run uses another one)"
   }
@@ -1056,10 +1056,13 @@
     "FAQs",
     "PRIVACY POLICY & TERMS OF USE",
     "Contact Us",
+    "Copyright © 2027 GlobeMed Egypt. All Rights Reserved.",
     "Copyright © 2026 GlobeMed Egypt. All Rights Reserved."
    ],
-   "changed": null,
-   "new": []
+   "changed": "2027-01-01T13:21:49Z",
+   "new": [
+    "Copyright © 2027 GlobeMed Egypt. All Rights Reserved."
+   ]
   },
   "eda": {
    "known": [
@@ -1082,19 +1085,19 @@
   "Working Nomads": 0,
   "Jobicy": 0,
   "RemoteOK": 0,
-  "Himalayas": 0,
   "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
+  "Himalayas": 0,
   "Health companies": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "Workable": 45,
+  "Workable": 46,
   "Impactpool": 0,
-  "UNHCR, WFP": 62,
-  "Pharma companies": 5,
-  "CROs": 59
+  "UNHCR, WFP": 63,
+  "CROs": 60,
+  "Pharma companies": 6
  }
 }
