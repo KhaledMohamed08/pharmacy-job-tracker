@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:46:31Z",
+ "updated": "2027-01-01T22:29:12Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -18,17 +18,13 @@
    "ok": true,
    "count": 100
   },
-  "RemoteOK": {
-   "ok": true,
-   "count": 100
-  },
   "Working Nomads": {
    "ok": true,
    "count": 35
   },
-  "Health companies": {
+  "RemoteOK": {
    "ok": true,
-   "count": 1045
+   "count": 100
   },
   "Merck KGaA": {
    "ok": true,
@@ -38,17 +34,21 @@
    "ok": true,
    "count": 1
   },
+  "Health companies": {
+   "ok": true,
+   "count": 1045
+  },
   "Himalayas": {
    "ok": true,
    "count": 160
   },
-  "IOM": {
-   "ok": true,
-   "count": 4
-  },
   "Andalusia Hospitals": {
    "ok": true,
    "count": 110
+  },
+  "IOM": {
+   "ok": true,
+   "count": 4
   },
   "UN Careers": {
    "ok": true,
@@ -70,17 +70,17 @@
    "ok": true,
    "count": 85
   },
+  "Pharma companies": {
+   "ok": true,
+   "count": 9
+  },
   "UNHCR, WFP": {
    "ok": false,
-   "error": "Workday refused this server (the next run uses another one)"
-  },
-  "Pharma companies": {
-   "ok": false,
-   "error": "Workday refused this server (the next run uses another one)"
+   "error": "OutOfTime: run time limit reached"
   },
   "CROs": {
    "ok": false,
-   "error": "Workday refused this server (the next run uses another one)"
+   "error": "IQVIA: OutOfTime; Thermo Fisher (PPD): OutOfTime; ICON: OutOfTime"
   }
  },
  "jobs": [
@@ -810,9 +810,9 @@
    "fails": 0
   },
   "alameda": {
-   "state": "broken",
-   "code": "URLError",
-   "fails": 1
+   "state": "ok",
+   "code": 200,
+   "fails": 0
   },
   "andalusia": {
    "state": "ok",
@@ -827,7 +827,7 @@
   "eipico": {
    "state": "broken",
    "code": "URLError",
-   "fails": 1
+   "fails": 2
   },
   "amoun": {
    "state": "ok",
@@ -1083,21 +1083,21 @@
  "health": {
   "Remotive": 0,
   "Jobicy": 0,
-  "RemoteOK": 0,
   "Working Nomads": 0,
-  "Health companies": 0,
+  "RemoteOK": 0,
   "Merck KGaA": 0,
   "Boehringer Ingelheim": 0,
+  "Health companies": 0,
   "Himalayas": 0,
-  "IOM": 0,
   "Andalusia Hospitals": 0,
+  "IOM": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "Workable": 47,
+  "Workable": 48,
   "Impactpool": 0,
-  "UNHCR, WFP": 64,
-  "Pharma companies": 7,
-  "CROs": 61
+  "Pharma companies": 0,
+  "UNHCR, WFP": 65,
+  "CROs": 62
  }
 }
