@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:29:12Z",
+ "updated": "2027-01-02T11:54:57Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -18,29 +18,25 @@
    "ok": true,
    "count": 100
   },
-  "Working Nomads": {
-   "ok": true,
-   "count": 35
-  },
   "RemoteOK": {
    "ok": true,
    "count": 100
+  },
+  "Working Nomads": {
+   "ok": true,
+   "count": 35
   },
   "Merck KGaA": {
    "ok": true,
    "count": 10
   },
-  "Boehringer Ingelheim": {
-   "ok": true,
-   "count": 1
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1045
-  },
   "Himalayas": {
    "ok": true,
    "count": 160
+  },
+  "Boehringer Ingelheim": {
+   "ok": true,
+   "count": 1
   },
   "Andalusia Hospitals": {
    "ok": true,
@@ -50,9 +46,13 @@
    "ok": true,
    "count": 4
   },
+  "Health companies": {
+   "ok": true,
+   "count": 1042
+  },
   "UN Careers": {
    "ok": true,
-   "count": 397
+   "count": 377
   },
   "UNDP": {
    "ok": true,
@@ -68,22 +68,87 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 85
+   "count": 80
   },
   "Pharma companies": {
    "ok": true,
-   "count": 9
+   "count": 34
+  },
+  "CROs": {
+   "ok": true,
+   "count": 4
   },
   "UNHCR, WFP": {
    "ok": false,
-   "error": "OutOfTime: run time limit reached"
-  },
-  "CROs": {
-   "ok": false,
-   "error": "IQVIA: OutOfTime; Thermo Fisher (PPD): OutOfTime; ICON: OutOfTime"
+   "error": "Workday refused this server (the next run uses another one)"
   }
  },
  "jobs": [
+  {
+   "id": "regulatoryaffairsspecialistjohnsonjohnsonmedtechcairoegyptjohnsonjohnson",
+   "title": "Regulatory Affairs Specialist - Johnson & Johnson MedTech - Cairo, Egypt",
+   "org": "Johnson & Johnson",
+   "source": "Johnson & Johnson",
+   "feed": "Pharma companies",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cairo-Egypt/Regulatory-Affairs-Specialist---Johnson---Johnson-MedTech---Cairo--Egypt_R-116425",
+   "location": "Cairo, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2027-01-07T00:00:00Z",
+   "posted": "2026-12-24T11:54:57Z",
+   "score": 93,
+   "reasons": [
+    "Pharmacy role",
+    "Arabic is a plus",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Regulatory"
+   ],
+   "role": true,
+   "facts": {
+    "years": 3
+   },
+   "apply_email": "",
+   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver t",
+   "details": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn more at jnj.com . As guided by Our Credo, Johnson & Johnson is responsible to our employees who work with us throughout the world. We provide an inclusive work environment where each person is considered as an individual. At Johnson & Johnson, we respect the diversity and dignity of our employees and recognize their merit. Job Function: Regulatory Affairs Group Job Sub Function: Regulatory Affairs Job Category: Professional All Job Posting Locations: Cairo, Egypt Job Description: About Surgery Fuelled by innovation at the intersection of biology and technology, we’re developing the next generation of smarter, less invasive, more personalized treatments. Are you passionate about improving and expanding the possibilities of surgery? Ready to join a team that’s reimagining how we heal? Our Surgery team will give you the chance to deliver surgical technologies and solutions to surgeons and healthcare professionals around the world. Your contributions will help effectively treat some of the world’s most prevalent conditions such as obesity, cardiovascular disease and cancer. Patients are waiting. Your unique talents will help patients on their journey to wellness. Learn more at https://www.jnj.com/medtech We are searching for the best talent for Regulatory Affairs Specialist. Purpose: ",
+   "first_seen": "2027-01-02T11:54:57Z"
+  },
+  {
+   "id": "qacoordinatorqualificationvalidationviatris",
+   "title": "QA Coordinator (Qualification & Validation)",
+   "org": "Viatris",
+   "source": "Viatris",
+   "feed": "Pharma companies",
+   "url": "https://viatris.wd5.myworkdayjobs.com/External/job/Cairo-Cairo-Egypt/QA-Coordinator--Qualification---Validation-_R5677266",
+   "location": "Cairo, Cairo, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2027-01-10T00:00:00Z",
+   "posted": "2026-12-30T11:54:57Z",
+   "score": 89,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 1
+   },
+   "apply_email": "",
+   "snippet": "Viatris Egypt S.A.E Viatris is a global healthcare company uniquely positioned to bridge the traditional divide between generics and brands, combining the best of both to more holistically address healthcare needs globally. With a mission to empower people worldwide to live healthier at every stage of life, we provide access at scale, currently supplying high-quality medicines to approximately 1 billion patients arou",
+   "details": "Viatris Egypt S.A.E Viatris is a global healthcare company uniquely positioned to bridge the traditional divide between generics and brands, combining the best of both to more holistically address healthcare needs globally. With a mission to empower people worldwide to live healthier at every stage of life, we provide access at scale, currently supplying high-quality medicines to approximately 1 billion patients around the world annually and touching all of life's moments, from birth to the end of life, acute conditions to chronic diseases. We have been included on number of award lists that demonstrate the impact we are making. Every day, we rise to the challenge to make a difference and here’s how the “QA Coordinator (Qualification & Validation)” role will make an impact: Key responsibilities for this role include: Position summary: Revision & Approval of master batch records to ensure compliance with validated processes. Responsible for preparation, execution and reporting of site validation activities. Responsible for preparation, execution and reporting of Thermal Mapping activities. Liaise Site Validation activities with Supply Chain to ensure supply & avoid out of stock Job Description: Validation/Qualification activities: Ensure compliance with latest Viatris Policies for Validation and Qualification activities. Ensure integration of validation schedule in production schedule for implementation of validation activities. Conduct Continued Process Verifications (CPVs) to ensure products are in a validated state of control. Responsible for execution and reporting of validation/qualification activities: § Process Validation. § Packaging Validation. § Cleaning Validation. § Qualification of Controlled Temperature Units (CTUs) and Temperature Mapping. § Conduct proces",
+   "first_seen": "2027-01-02T11:54:57Z"
+  },
   {
    "id": "pharmacovigilancespecialistevapharma",
    "title": "Pharmacovigilance Specialist",
@@ -484,6 +549,36 @@
    "first_seen": "2026-12-13T22:12:29Z"
   },
   {
+   "id": "liquidsproductionpharmacistsanofi",
+   "title": "Liquids Production Pharmacist",
+   "org": "Sanofi",
+   "source": "Sanofi",
+   "feed": "Pharma companies",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cairo/Liquids-Production-Pharmacist_R2858734",
+   "location": "Cairo",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2027-01-17T00:00:00Z",
+   "posted": "2026-12-15T11:54:57Z",
+   "score": 81,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": true,
+   "facts": {},
+   "apply_email": "",
+   "snippet": "About Sanofi: We’re an R&D-driven, AI-powered biopharma company committed to improving people’s lives and delivering compelling growth. Our deep understanding of the immune system – and innovative pipeline – enables us to invent medicines and vaccines that treat and protect millions of people around the world. Together, we chase the miracles of science to improve people’s lives. About the job Job Purpose: Supervise d",
+   "details": "About Sanofi: We’re an R&D-driven, AI-powered biopharma company committed to improving people’s lives and delivering compelling growth. Our deep understanding of the immune system – and innovative pipeline – enables us to invent medicines and vaccines that treat and protect millions of people around the world. Together, we chase the miracles of science to improve people’s lives. About the job Job Purpose: Supervise day to day activities of the production process in the liquid Area with ensuring strict implementation of the GMP & HSE rules and fulfill the production plan. Main Responsibilities: Supervising operators in liquid Area during the production process, assuring the process flow according to cGMP rules. Coaching of the pharmacists and Supervisors Responsible for new projects and Validation processes Aligning with Quality team and Engineering all the calibration and preventive maintenance activities in liquid Area Ensure implementation of measures for fulfillment of liquids department weekly production plan. Prevention of mix-up and cross contamination during manufacturing processes. Updating / Creating SOPs. Reporting any deviation occurring during manufacturing processes. Training new operators on different operations. Collection and Review of the batch manufacturing records. Reporting any problems in utilities /machines during the production process Assuring complied environmental monitoring to start manufacturing (differential pressures, temperature, and humidity) during the process. Check cleaning, disinfecting and clearance of machines, utensils and rooms according to SOPs approved by the Quality Assurance Department. Respect of company values, code of ethics and Social charter. HSE & Energy Role: 1. Applying the machine safety checklist on regular basis. 2.",
+   "first_seen": "2026-11-19T14:04:00Z"
+  },
+  {
    "id": "qualitycontrolspecialistevapharma",
    "title": "Quality Control Specialist",
    "org": "Eva Pharma",
@@ -578,6 +673,67 @@
    "first_seen": "2026-12-13T22:00:35Z"
   },
   {
+   "id": "productionpharmacistspecialistnonsterilesolidsliquidssanofi",
+   "title": "Production Pharmacist Specialist (Non-Sterile Solids /Liquids)",
+   "org": "Sanofi",
+   "source": "Sanofi",
+   "feed": "Pharma companies",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cairo/Production-Pharmacist-Specialist--Non-Sterile-Solids--Liquids-_R2873370",
+   "location": "Cairo",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2027-01-10T00:00:00Z",
+   "posted": "2026-12-14T11:54:57Z",
+   "score": 73,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 2
+   },
+   "apply_email": "",
+   "snippet": "About the job Join our Manufacturing team as a Production Pharmacist Specialist in the Non-Sterile Solids and Liquids area, where you'll make sure monthly and weekly production plans are delivered in line with Sanofi and GMP requirements. You will supervise operators and workers in coordination with the section head, while driving KPIs, team capability, and compliance across the production and packaging areas. Main r",
+   "details": "About the job Join our Manufacturing team as a Production Pharmacist Specialist in the Non-Sterile Solids and Liquids area, where you'll make sure monthly and weekly production plans are delivered in line with Sanofi and GMP requirements. You will supervise operators and workers in coordination with the section head, while driving KPIs, team capability, and compliance across the production and packaging areas. Main responsibilities: Implement GMP concepts through daily work Keep the division KPIs within objectives Improve personnel capabilities Fulfill the monthly and weekly production plans according to the schedule Supervise the duties of subordinates, operators, and other workers, in coordination with the section head Monitor product activities in compliance with Sanofi and GMP requirements Ensure that all standard yields are maintained by production lines Ensure general cleanliness and hygienic conditions of the packaging area and personnel Ensure that all production equipment is maintained in good working condition Make sure the on-the-job training of production personnel is up to date Respect standard labor and machine hours Ensure production personnel follow the gowning procedure before entering production areas Check the availability of adequate materials and utilities in the department Decide whether to reject or use materials, either before use upon trials or when discovered in process Update SOPs used in the production areas Train subordinates, operators, and workers on GMP and HSE guides Local specificities: Perform other duties as assigned Respect company values, code of ethics, and Social Charter Respect the personal data protection charter Apply the HSE-related requirements of the company in all related working procedures About you Education Bachelor's de",
+   "first_seen": "2026-11-18T12:34:06Z"
+  },
+  {
+   "id": "productionpharmacistspecialistsanofi",
+   "title": "Production Pharmacist Specialist",
+   "org": "Sanofi",
+   "source": "Sanofi",
+   "feed": "Pharma companies",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cairo/Production-Pharmacist-Specialist_R2870600-1",
+   "location": "Cairo",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2027-01-17T00:00:00Z",
+   "posted": "2026-12-15T11:54:57Z",
+   "score": 73,
+   "reasons": [
+    "Pharmacy role",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality"
+   ],
+   "role": true,
+   "facts": {},
+   "apply_email": "",
+   "snippet": "Job Purpose: * Supervise day to day activities of the production process in the liquid Area with ensuring strict implementation of the GMP & HSE rules and fulfill the production plan 1. Supervising operators in liquid Area during the production process, assuring the process flow according to cGMP rules. 2. Coaching of the pharmacists and Supervisors 3. Responsible for new projects and Validation processes 4. Aligning",
+   "details": "Job Purpose: * Supervise day to day activities of the production process in the liquid Area with ensuring strict implementation of the GMP & HSE rules and fulfill the production plan 1. Supervising operators in liquid Area during the production process, assuring the process flow according to cGMP rules. 2. Coaching of the pharmacists and Supervisors 3. Responsible for new projects and Validation processes 4. Aligning with Quality team and engineering all the calibration and preventive maintenance activities in liquid Area 5. Ensure implementation of measures for fulfillment of liquids department weekly production plan. 6. Prevention of mix-up and cross contamination during manufacturing processes. 7. Updating / Creating SOPs. 8. Reporting any deviation occurring during manufacturing processes. 9. Training new operators on different operations. 10. Collection and Review of the batch manufacturing records. 11. Reporting any problems in utilities /machines during the production process 12. Assuring complied environmental monitoring to start manufacturing (differential pressures, temperature, and humidity) during the process. 13. Check cleaning, disinfecting and clearance of machines, utensils and rooms according to SOPs approved by the Quality Assurance Department. 14. Respect of company values, code of ethics and Social charter. HSE & Energy Role: 1. Applying the machine safety checklist on regular basis. 2. Ergonomics training on regular basis. 3. Commitment to the appropriate PPE use Years of Experience : 3-5 years Pursue progress , discover extraordinary Better is out there. Better medications, better outcomes, better science. But progress doesn’t happen without people – people from different backgrounds, in different locations, doing different roles, all united by one",
+   "first_seen": "2027-01-02T11:54:57Z"
+  },
+  {
    "id": "botsupportspecialistglobalremotetjmlabs",
    "title": "Bot Support Specialist - Global, Remote",
    "org": "TJM Labs",
@@ -644,6 +800,71 @@
    "snippet": "Remote. Company: AllCare.ai | Healthcare Concierge (Care Partner) | Remote (Egypt-based) The Mission AllCare.ai is an AI-powered healthcare delivery platform that acts as the easy button for Assisted Living operators. We combine advanced artificial intelligence with compassionate onsite care to eliminate the logistical chaos of senior living healthcare. Instead of operators coordinating appointments, transport, and v",
    "details": "Remote. Company: AllCare.ai | Healthcare Concierge (Care Partner) | Remote (Egypt-based) The Mission AllCare.ai is an AI-powered healthcare delivery platform that acts as the easy button for Assisted Living operators. We combine advanced artificial intelligence with compassionate onsite care to eliminate the logistical chaos of senior living healthcare. Instead of operators coordinating appointments, transport, and vendors, our technology and field teams bring the entire clinic directly to the resident's doorstep. We don't just coordinate care — we deliver care. The Growth We are in a phase of exponential expansion driven by urgent market demand. Today, we support care delivery for over 5,000 residents across California, and we have been doubling our resident base every three months. We're building a remote Healthcare Concierge team in Egypt to serve as the relationship backbone of our business as we scale. The Opportunity This role is for a pharmacist who believes customer service is a craft — not a call queue. Internally, Healthcare Concierges at AllCare are called Care Partners — the single point of contact for every facility, resident, and family we serve. You'll be assigned a portfolio of Assisted Living facilities in California and become their Care Partner: the one person they call when something matters, and the one person they hear from when we're getting ahead of a problem they didn't know they had yet. Every facility in AllCare's network gets a Primary and Secondary Care Partner. You'll be one or the other. Administrators, nurses, and families will know your name. You'll know their residents by name. Your pharmacy background is core to this role — medication reconciliation, pharmacy coordination, and clinical judgment on drug-related questions run through you",
    "first_seen": "2026-12-13T22:00:35Z"
+  },
+  {
+   "id": "raprofessionallabelinggccjohnsonjohnson",
+   "title": "RA Professional Labeling - GCC",
+   "org": "Johnson & Johnson",
+   "source": "Johnson & Johnson",
+   "feed": "Pharma companies",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cairo-Egypt/RA-Professional-Labeling---GCC_R-116879",
+   "location": "Cairo, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2027-01-11T00:00:00Z",
+   "posted": "2026-12-21T11:54:57Z",
+   "score": 58,
+   "reasons": [
+    "Asks for a pharmacy background",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Regulatory",
+    "Supply & procurement"
+   ],
+   "role": false,
+   "facts": {
+    "quals": "B.Pharm",
+    "years": 2
+   },
+   "apply_email": "",
+   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver t",
+   "details": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn more at jnj.com . As guided by Our Credo, Johnson & Johnson is responsible to our employees who work with us throughout the world. We provide an inclusive work environment where each person is considered as an individual. At Johnson & Johnson, we respect the diversity and dignity of our employees and recognize their merit. Job Function: Regulatory Affairs Group Job Sub Function: Regulatory Product Submissions and Registration Job Category: Professional All Job Posting Locations: Cairo, Egypt Job Description: We are searching for the best talent for an RA Professional Labeling to be based in Cairo, Egypt. About Innovative Medicine Our expertise in Innovative Medicine is informed and inspired by patients, whose insights fuel our science-based advancements. Visionaries like you work on teams that save lives by developing the medicines of tomorrow! Join us in developing treatments, finding cures, and pioneering the path from lab to life while championing patients every step of the way. Learn more at https://www.jnj.com/innovative-medicine Perform labeling and artwork activities: create and update labeling documents, annotate artworks, perform proofreading, coordinate labeling submission and implementation, follow-up on approvals and implementation internally with all involved function",
+   "first_seen": "2027-01-02T11:54:57Z"
+  },
+  {
+   "id": "analyticaltechnicalservicesanalystgsk",
+   "title": "Analytical Technical Services Analyst",
+   "org": "GSK",
+   "source": "GSK",
+   "feed": "Pharma companies",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Egypt---Cairo/Analytical-Technical-Services-Analyst_452817",
+   "location": "Egypt - Cairo",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "pharma": true,
+   "deadline": "2027-01-04T00:00:00Z",
+   "posted": "2026-12-30T11:54:57Z",
+   "score": 56,
+   "reasons": [
+    "Asks for a pharmacy background",
+    "Based in Greater Cairo"
+   ],
+   "areas": [
+    "Quality",
+    "Supply & procurement"
+   ],
+   "role": false,
+   "facts": {
+    "quals": "B.Pharm"
+   },
+   "apply_email": "",
+   "snippet": "GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver £40 billion in annual sales, leveraging our existing strong performance momentum to significantly increase our positive impact on the health of billions of patients globally. Our Ahead Together strategy is centred on early intervention to prevent and alter the course of disease, thereby protecting people and suppor",
+   "details": "GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver £40 billion in annual sales, leveraging our existing strong performance momentum to significantly increase our positive impact on the health of billions of patients globally. Our Ahead Together strategy is centred on early intervention to prevent and alter the course of disease, thereby protecting people and supporting healthcare systems. Our diverse portfolio consists of vaccines, specialty medicines, and general medicines.Through continuous innovation and a dedicated focus on scientific and technical excellence, we strive to develop and launch new, groundbreaking treatments that address critical health challenges. Analytical Technical Services Analyst Join a team where your work makes a real difference in ensuring product quality and safety. As a QC/Stability Analyst, you will perform important analytical testing and manage stability samples to meet high standards and regulations. You will collaborate closely with laboratory colleagues and other teams, growing your technical skills while supporting GSK’s mission to unite science, technology, and talent to get ahead of disease together. We welcome curious, accurate, and team-oriented individuals ready to build a meaningful career and contribute to patient wellbeing. Responsibilities: This role will provide YOU the opportunity to lead key activities to progress YOUR career. These responsibilities include some of the following: - Perform routine analytical testing of raw materials, packaging, intermediates, finished products, and stability samples using validated methods. - Operate, maintain, and troubleshoot laboratory instruments such as HPLC (High Performance Liquid Chromatography), GC (Gas Chromatography), UV/Vis s",
+   "first_seen": "2027-01-02T11:54:57Z"
   },
   {
    "id": "productionplannerevapharma",
@@ -795,9 +1016,14 @@
   "pspteleeducatorlimitlesscare": "2026-12-13T22:00:35Z",
   "omnichannelengagementspecialistevapharma": "2026-12-13T22:00:35Z",
   "medicalapprovallimitlesscare": "2026-12-13T22:12:29Z",
-  "outpatientpharmacistandalusiahospitals": "2026-12-13T22:35:43Z"
+  "outpatientpharmacistandalusiahospitals": "2026-12-13T22:35:43Z",
+  "regulatoryaffairsspecialistjohnsonjohnsonmedtechcairoegyptjohnsonjohnson": "2027-01-02T11:54:57Z",
+  "qacoordinatorqualificationvalidationviatris": "2027-01-02T11:54:57Z",
+  "productionpharmacistspecialistsanofi": "2027-01-02T11:54:57Z",
+  "raprofessionallabelinggccjohnsonjohnson": "2027-01-02T11:54:57Z",
+  "analyticaltechnicalservicesanalystgsk": "2027-01-02T11:54:57Z"
  },
- "quote_index": 14,
+ "quote_index": 15,
  "links": {
   "57357": {
    "state": "unknown",
@@ -810,9 +1036,9 @@
    "fails": 0
   },
   "alameda": {
-   "state": "ok",
-   "code": 200,
-   "fails": 0
+   "state": "broken",
+   "code": "URLError",
+   "fails": 1
   },
   "andalusia": {
    "state": "ok",
@@ -827,7 +1053,7 @@
   "eipico": {
    "state": "broken",
    "code": "URLError",
-   "fails": 2
+   "fails": 3
   },
   "amoun": {
    "state": "ok",
@@ -935,8 +1161,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "unknown",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "forasna": {
@@ -1083,21 +1309,21 @@
  "health": {
   "Remotive": 0,
   "Jobicy": 0,
-  "Working Nomads": 0,
   "RemoteOK": 0,
+  "Working Nomads": 0,
   "Merck KGaA": 0,
-  "Boehringer Ingelheim": 0,
-  "Health companies": 0,
   "Himalayas": 0,
+  "Boehringer Ingelheim": 0,
   "Andalusia Hospitals": 0,
   "IOM": 0,
+  "Health companies": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "Workable": 48,
+  "Workable": 49,
   "Impactpool": 0,
   "Pharma companies": 0,
-  "UNHCR, WFP": 65,
-  "CROs": 62
+  "CROs": 0,
+  "UNHCR, WFP": 66
  }
 }
