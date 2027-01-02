@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:16:42Z",
+ "updated": "2027-01-02T21:17:41Z",
  "areas": [
   "Hospital & clinical",
   "Drug safety",
@@ -14,37 +14,41 @@
    "ok": true,
    "count": 9
   },
-  "Working Nomads": {
-   "ok": true,
-   "count": 34
-  },
   "Jobicy": {
    "ok": true,
    "count": 100
+  },
+  "Working Nomads": {
+   "ok": true,
+   "count": 34
   },
   "RemoteOK": {
    "ok": true,
    "count": 100
   },
-  "Boehringer Ingelheim": {
-   "ok": true,
-   "count": 1
-  },
   "Merck KGaA": {
    "ok": true,
    "count": 10
+  },
+  "Boehringer Ingelheim": {
+   "ok": true,
+   "count": 1
   },
   "Himalayas": {
    "ok": true,
    "count": 160
   },
-  "Andalusia Hospitals": {
+  "Health companies": {
    "ok": true,
-   "count": 110
+   "count": 1042
   },
   "IOM": {
    "ok": true,
    "count": 4
+  },
+  "Andalusia Hospitals": {
+   "ok": true,
+   "count": 110
   },
   "UN Careers": {
    "ok": true,
@@ -61,10 +65,6 @@
   "Workable": {
    "ok": false,
    "error": "HTTP 429: HTTP Error 429: Too Many Requests"
-  },
-  "Health companies": {
-   "ok": true,
-   "count": 1042
   },
   "Impactpool": {
    "ok": true,
@@ -1053,7 +1053,7 @@
   "eipico": {
    "state": "broken",
    "code": "URLError",
-   "fails": 4
+   "fails": 5
   },
   "amoun": {
    "state": "ok",
@@ -1161,8 +1161,8 @@
    "fails": 0
   },
   "linkedin": {
-   "state": "unknown",
-   "code": 429,
+   "state": "ok",
+   "code": 200,
    "fails": 0
   },
   "forasna": {
@@ -1308,22 +1308,22 @@
  },
  "health": {
   "Remotive": 0,
-  "Working Nomads": 0,
   "Jobicy": 0,
+  "Working Nomads": 0,
   "RemoteOK": 0,
-  "Boehringer Ingelheim": 0,
   "Merck KGaA": 0,
+  "Boehringer Ingelheim": 0,
   "Himalayas": 0,
-  "Andalusia Hospitals": 0,
+  "Health companies": 0,
   "IOM": 0,
+  "Andalusia Hospitals": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "Workable": 50,
-  "Health companies": 0,
+  "Workable": 51,
   "Impactpool": 0,
-  "UNHCR, WFP": 67,
-  "CROs": 1,
-  "Pharma companies": 1
+  "UNHCR, WFP": 68,
+  "CROs": 2,
+  "Pharma companies": 2
  }
 }
